@@ -1,21 +1,21 @@
 {
   "meta": {
-    "snapshot": "2026-12-21T121505",
-    "snapshotLabel": "Dec 21, 2026 · 12:15 PM CT",
-    "priceAsOf": "2026-12-21T121505",
-    "priceAsOfLabel": "Dec 21, 2026 · 12:15 PM CT",
+    "snapshot": "2026-12-21T181505",
+    "snapshotLabel": "Dec 21, 2026 · 6:15 PM CT",
+    "priceAsOf": "2026-12-21T181505",
+    "priceAsOfLabel": "Dec 21, 2026 · 6:15 PM CT",
     "labelsAsOf": "2026-12-16T181502",
     "labelsAsOfLabel": "Dec 16, 2026 · 6:15 PM CT",
-    "total": 941,
-    "readable": 902,
-    "verified": 438,
-    "fixedVerified": 394,
+    "total": 944,
+    "readable": 905,
+    "verified": 435,
+    "fixedVerified": 391,
     "allIn": 5,
     "mismatch": 27,
-    "timeOfUse": 37,
+    "timeOfUse": 31,
     "tiered": 6,
     "noEnergy": 34,
-    "stale": 140,
+    "stale": 152,
     "ambiguous": 0,
     "unreadable": 36,
     "unverified": 218,
@@ -37,12 +37,12 @@
       "monthlyUsd": 4.06,
       "agreement": 84.5,
       "plans": 170,
-      "verified": 90,
-      "fixedVerified": 82,
+      "verified": 89,
+      "fixedVerified": 81,
       "energyMin": 2.23,
-      "energyMedian": 5.88,
+      "energyMedian": 5.87,
       "energyMax": 15.5,
-      "advertisedMedian": 12.75,
+      "advertisedMedian": 12.8,
       "coop": false
     },
     {
@@ -53,12 +53,12 @@
       "monthlyUsd": 4.9,
       "agreement": 89.9,
       "plans": 172,
-      "verified": 91,
-      "fixedVerified": 82,
+      "verified": 89,
+      "fixedVerified": 80,
       "energyMin": 2.68,
       "energyMedian": 6.05,
       "energyMax": 14.3,
-      "advertisedMedian": 12.3,
+      "advertisedMedian": 12.45,
       "coop": false
     },
     {
@@ -84,7 +84,7 @@
       "deliveryCents": 5.5751,
       "monthlyUsd": 3.24,
       "agreement": 87.7,
-      "plans": 162,
+      "plans": 165,
       "verified": 78,
       "fixedVerified": 69,
       "energyMin": 3.2,
@@ -5101,6 +5101,218 @@
       "noExitFee": false
     },
     {
+      "planKey": "b781d735756c",
+      "rep": "Budget Power",
+      "name": "No Gimmicks 12",
+      "tduSlug": "centerpoint-houston",
+      "fixed": true,
+      "tou": false,
+      "term": 12,
+      "renewable": 24,
+      "minUsage": false,
+      "prepaid": false,
+      "newCustomer": true,
+      "advertised1000": 11.9,
+      "energy": null,
+      "allIn": null,
+      "delivery": null,
+      "deliveryMonthly": null,
+      "deliveryStated": null,
+      "deliverySource": null,
+      "base": null,
+      "oneTimeFees": 0,
+      "dailyFees": 0,
+      "monthlyCredit": 0,
+      "credits": [],
+      "creditsListed": [],
+      "creditApplied": false,
+      "validation": "stale",
+      "labelValidation": "match",
+      "labelMatch": "stale",
+      "priceChecked": false,
+      "labelAdvertised1000": 12,
+      "labelFailure": null,
+      "inferredTdu": false,
+      "labelDate": null,
+      "labelAgeDays": null,
+      "labelStale": false,
+      "factsUrl": "https://signup.budgetpowertx.com/Home/EFL?productId=35644&Promo=",
+      "enrollUrl": "https://signup.budgetpowertx.com/Home/index?ProductCode=RN12000543&Promo=PTC",
+      "feesCredits": "",
+      "bills": {
+        "500": null,
+        "600": null,
+        "700": null,
+        "800": null,
+        "900": null,
+        "1000": null,
+        "1100": null,
+        "1200": null,
+        "1300": null,
+        "1400": null,
+        "1500": null,
+        "1600": null,
+        "1700": null,
+        "1800": null,
+        "1900": null,
+        "2000": null
+      },
+      "standard": {
+        "schema_version": 1,
+        "energy": {
+          "centsPerKwh": 5.021,
+          "allInCentsPerKwh": null,
+          "parts": [
+            {
+              "label": "Fixed Energy Charge",
+              "amount": 5.021,
+              "unit": "cents_per_kwh"
+            }
+          ]
+        },
+        "baseMonthlyUsd": 0,
+        "delivery": {
+          "perKwhCents": 6.533,
+          "monthlyUsd": 4.9,
+          "stated": true,
+          "inferred": false
+        },
+        "credits": [],
+        "fees": {
+          "oneTimeUsd": [],
+          "dailyPerDayUsd": []
+        },
+        "timeOfUse": false,
+        "timeOfUseRule": null,
+        "tiered": false,
+        "tierRule": null,
+        "termMonths": 12,
+        "termRule": "Contract Term 12 months",
+        "termSource": "label",
+        "rateType": "fixed",
+        "rateTypeRule": "Type of Product Fixed Rate Product Contract Term 12 months",
+        "rateTypeSource": "label",
+        "exitFee": {
+          "amountUsd": 100,
+          "rule": "Yes, $100.00",
+          "source": "label",
+          "kind": "flat",
+          "perMonthUsd": null,
+          "maxUsd": 100,
+          "termMonths": 12,
+          "display": "$100.00"
+        },
+        "renewablePct": 23.8,
+        "renewableRule": "Renewable Content This product is 23.8% renewable.",
+        "renewableSource": "label",
+        "prepaid": false,
+        "prepaidRule": null,
+        "deposit": {
+          "required": null,
+          "amountUsd": null,
+          "rule": null
+        },
+        "newCustomerOnly": true,
+        "newCustomerRule": null,
+        "minimumUsage": {
+          "flagged": false,
+          "thresholdKwh": null,
+          "thresholdInclusive": false,
+          "feeUsd": null,
+          "rule": null,
+          "display": "Not stated"
+        },
+        "averages": {
+          "kwh500": 12.5,
+          "kwh1000": 12,
+          "kwh2000": 11.8
+        },
+        "source": {
+          "label_id": "569dc1074ab1",
+          "efl_url": "https://signup.budgetpowertx.com/Home/EFL?productId=35525&Promo=",
+          "pdf_date": "2026-12-07",
+          "label_source": "pdf",
+          "pages": {
+            "charges": 1,
+            "credits": null,
+            "fees": 1,
+            "terms": 1
+          }
+        }
+      },
+      "deepStatus": "unverified",
+      "deepVerified": false,
+      "deepReasons": [
+        {
+          "code": "label_stale",
+          "label": "Fact sheet no longer matches the listing",
+          "detail": "The fact sheet no longer matches the current listing price."
+        }
+      ],
+      "deepValidation": {
+        "status": "unverified",
+        "reasons": [
+          {
+            "code": "label_stale",
+            "detail": "The fact sheet no longer matches the current listing price."
+          }
+        ],
+        "averages": [],
+        "secondRead": {
+          "method": "unavailable",
+          "status": "unavailable",
+          "mismatchedFields": [],
+          "detail": "The fact sheet no longer matches the current listing price."
+        },
+        "date": {
+          "labelDate": "2026-12-07",
+          "ageDays": null,
+          "current": false
+        },
+        "advertised": {
+          "price": 12,
+          "implied": null,
+          "labelValidation": null
+        }
+      },
+      "estimateBills": {
+        "500": null,
+        "600": null,
+        "700": null,
+        "800": null,
+        "900": null,
+        "1000": null,
+        "1100": null,
+        "1200": null,
+        "1300": null,
+        "1400": null,
+        "1500": null,
+        "1600": null,
+        "1700": null,
+        "1800": null,
+        "1900": null,
+        "2000": null
+      },
+      "householdBills": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "householdYear": null,
+      "hasCredit": false,
+      "creditKnown": false,
+      "noExitFee": false
+    },
+    {
       "planKey": "28b96decbfa7",
       "rep": "AP GAS & ELECTRIC (TX) LLC",
       "name": "SimpleSaver 12",
@@ -9071,6 +9283,223 @@
       "householdYear": 2082.07,
       "hasCredit": false,
       "creditKnown": true,
+      "noExitFee": false
+    },
+    {
+      "planKey": "4717870c8fbf",
+      "rep": "CHARIOT ENERGY",
+      "name": "Bright Nights 12",
+      "tduSlug": "centerpoint-houston",
+      "fixed": true,
+      "tou": true,
+      "term": 12,
+      "renewable": 100,
+      "minUsage": false,
+      "prepaid": false,
+      "newCustomer": true,
+      "advertised1000": 12.3,
+      "energy": null,
+      "allIn": null,
+      "delivery": null,
+      "deliveryMonthly": null,
+      "deliveryStated": null,
+      "deliverySource": null,
+      "base": null,
+      "oneTimeFees": 0,
+      "dailyFees": 0,
+      "monthlyCredit": 0,
+      "credits": [],
+      "creditsListed": [],
+      "creditApplied": false,
+      "validation": "stale",
+      "labelValidation": "time_of_use",
+      "labelMatch": "stale",
+      "priceChecked": false,
+      "labelAdvertised1000": 12.4,
+      "labelFailure": null,
+      "inferredTdu": false,
+      "labelDate": null,
+      "labelAgeDays": null,
+      "labelStale": false,
+      "factsUrl": "https://signup.chariotenergy.com//Home/EFl?productId=49032",
+      "enrollUrl": "https://signup.chariotenergy.com//Home/index?ProductCode=RNR12002708&Promo=GqAtunAVIGY=",
+      "feesCredits": "",
+      "bills": {
+        "500": null,
+        "600": null,
+        "700": null,
+        "800": null,
+        "900": null,
+        "1000": null,
+        "1100": null,
+        "1200": null,
+        "1300": null,
+        "1400": null,
+        "1500": null,
+        "1600": null,
+        "1700": null,
+        "1800": null,
+        "1900": null,
+        "2000": null
+      },
+      "standard": {
+        "schema_version": 1,
+        "energy": {
+          "centsPerKwh": null,
+          "allInCentsPerKwh": null,
+          "parts": [
+            {
+              "label": "Chariot Energy Daytime Energy Charge",
+              "amount": 6.74,
+              "unit": "cents_per_kwh"
+            },
+            {
+              "label": "Chariot Energy Bright Nights Energy Charge",
+              "amount": 0,
+              "unit": "cents_per_kwh"
+            }
+          ]
+        },
+        "baseMonthlyUsd": 9.95,
+        "delivery": {
+          "perKwhCents": 6.5611,
+          "monthlyUsd": 4.9,
+          "stated": true,
+          "inferred": false
+        },
+        "credits": [],
+        "fees": {
+          "oneTimeUsd": [],
+          "dailyPerDayUsd": []
+        },
+        "timeOfUse": true,
+        "timeOfUseRule": null,
+        "tiered": false,
+        "tierRule": null,
+        "termMonths": 12,
+        "termRule": "Contract Term 12 months Disclosure Chart",
+        "termSource": "label",
+        "rateType": "fixed",
+        "rateTypeRule": "Type of Product Fixed Rate Contract Term 12 months",
+        "rateTypeSource": "label",
+        "exitFee": {
+          "amountUsd": 15,
+          "rule": "Yes, $15.00 multiplied by the number of months remaining on the term of your contract, determined at the time of termination.",
+          "source": "label",
+          "kind": "per_month",
+          "perMonthUsd": 15,
+          "maxUsd": 180,
+          "termMonths": 12,
+          "display": "$15 for each month left (up to $180)"
+        },
+        "renewablePct": 100,
+        "renewableRule": "Renewable Content This product is 100% renewable.",
+        "renewableSource": "label",
+        "prepaid": false,
+        "prepaidRule": null,
+        "deposit": {
+          "required": null,
+          "amountUsd": null,
+          "rule": null
+        },
+        "newCustomerOnly": true,
+        "newCustomerRule": null,
+        "minimumUsage": {
+          "flagged": false,
+          "thresholdKwh": null,
+          "thresholdInclusive": false,
+          "feeUsd": null,
+          "rule": null,
+          "display": "Not stated"
+        },
+        "averages": {
+          "kwh500": 13.9,
+          "kwh1000": 12.4,
+          "kwh2000": 11.7
+        },
+        "source": {
+          "label_id": "3e55ebd62882",
+          "efl_url": "https://signup.chariotenergy.com//Home/EFl?productId=48939",
+          "pdf_date": "2026-12-15",
+          "label_source": "pdf",
+          "pages": {
+            "charges": 1,
+            "credits": null,
+            "fees": 1,
+            "terms": 1
+          }
+        }
+      },
+      "deepStatus": "unverified",
+      "deepVerified": false,
+      "deepReasons": [
+        {
+          "code": "label_stale",
+          "label": "Fact sheet no longer matches the listing",
+          "detail": "The fact sheet no longer matches the current listing price."
+        }
+      ],
+      "deepValidation": {
+        "status": "unverified",
+        "reasons": [
+          {
+            "code": "label_stale",
+            "detail": "The fact sheet no longer matches the current listing price."
+          }
+        ],
+        "averages": [],
+        "secondRead": {
+          "method": "unavailable",
+          "status": "unavailable",
+          "mismatchedFields": [],
+          "detail": "The fact sheet no longer matches the current listing price."
+        },
+        "date": {
+          "labelDate": "2026-12-15",
+          "ageDays": null,
+          "current": false
+        },
+        "advertised": {
+          "price": 12.4,
+          "implied": null,
+          "labelValidation": null
+        }
+      },
+      "estimateBills": {
+        "500": null,
+        "600": null,
+        "700": null,
+        "800": null,
+        "900": null,
+        "1000": null,
+        "1100": null,
+        "1200": null,
+        "1300": null,
+        "1400": null,
+        "1500": null,
+        "1600": null,
+        "1700": null,
+        "1800": null,
+        "1900": null,
+        "2000": null
+      },
+      "householdBills": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "householdYear": null,
+      "hasCredit": false,
+      "creditKnown": false,
       "noExitFee": false
     },
     {
@@ -31171,6 +31600,231 @@
       "noExitFee": false
     },
     {
+      "planKey": "6f0b74acc375",
+      "rep": "AP GAS & ELECTRIC (TX) LLC",
+      "name": "SimpleSaver 12",
+      "tduSlug": "centerpoint-houston",
+      "fixed": true,
+      "tou": false,
+      "term": 12,
+      "renewable": 6,
+      "minUsage": true,
+      "prepaid": false,
+      "newCustomer": true,
+      "advertised1000": 6.2,
+      "energy": null,
+      "allIn": null,
+      "delivery": null,
+      "deliveryMonthly": null,
+      "deliveryStated": null,
+      "deliverySource": null,
+      "base": null,
+      "oneTimeFees": 0,
+      "dailyFees": 0,
+      "monthlyCredit": 0,
+      "credits": [],
+      "creditsListed": [],
+      "creditApplied": false,
+      "validation": "stale",
+      "labelValidation": "match_with_credit",
+      "labelMatch": "stale",
+      "priceChecked": false,
+      "labelAdvertised1000": 6.3,
+      "labelFailure": null,
+      "inferredTdu": false,
+      "labelDate": null,
+      "labelAgeDays": null,
+      "labelStale": false,
+      "factsUrl": "https://artemis-api.apge.com/api/v1/document?documentId=73&offerCode=SRBBUC_CTP_NA_NA_RES_F125M_SD0_T12_NEW",
+      "enrollUrl": "https://www.apge.com/enroll#/offer?offerCode=SRBBUC_CTP_NA_NA_RES_F125M_SD0_T12_NEW&deploymentName=TX%20State%20Rate%20Board",
+      "feesCredits": "$125 bill credit when usage is at least 1000 kWh for the next 12 months.",
+      "bills": {
+        "500": null,
+        "600": null,
+        "700": null,
+        "800": null,
+        "900": null,
+        "1000": null,
+        "1100": null,
+        "1200": null,
+        "1300": null,
+        "1400": null,
+        "1500": null,
+        "1600": null,
+        "1700": null,
+        "1800": null,
+        "1900": null,
+        "2000": null
+      },
+      "standard": {
+        "schema_version": 1,
+        "energy": {
+          "centsPerKwh": 11.749,
+          "allInCentsPerKwh": null,
+          "parts": [
+            {
+              "label": "1) Energy Rate (¢) per kWh",
+              "amount": 11.749,
+              "unit": "cents_per_kwh"
+            }
+          ]
+        },
+        "baseMonthlyUsd": 0,
+        "delivery": {
+          "perKwhCents": 6.5611,
+          "monthlyUsd": 4.9,
+          "stated": true,
+          "inferred": false
+        },
+        "credits": [
+          {
+            "kind": "usage",
+            "amountUsd": 125,
+            "thresholdKwh": 1000,
+            "thresholdStrict": false,
+            "frequency": "per_cycle",
+            "rule": "4) $125 credit when usage is >= 1,000 kWh in a billing cycle",
+            "whenPaid": "Each billing cycle",
+            "cancels": null,
+            "page": 1,
+            "display": "$125 bill credit when you use 1,000 kWh or more each billing cycle"
+          }
+        ],
+        "fees": {
+          "oneTimeUsd": [],
+          "dailyPerDayUsd": []
+        },
+        "timeOfUse": false,
+        "timeOfUseRule": null,
+        "tiered": false,
+        "tierRule": null,
+        "termMonths": 12,
+        "termRule": "Contract Term 12 months Yes; $150.00",
+        "termSource": "label",
+        "rateType": "fixed",
+        "rateTypeRule": "Type of Product Fixed Rate Contract Term 12 months",
+        "rateTypeSource": "label",
+        "exitFee": {
+          "amountUsd": 150,
+          "rule": "Yes; $150.00",
+          "source": "label",
+          "kind": "flat",
+          "perMonthUsd": null,
+          "maxUsd": 150,
+          "termMonths": 12,
+          "display": "$150.00"
+        },
+        "renewablePct": 5.85,
+        "renewableRule": "Renewable Content This product is 5.85 % renewable.",
+        "renewableSource": "label",
+        "prepaid": false,
+        "prepaidRule": null,
+        "deposit": {
+          "required": null,
+          "amountUsd": null,
+          "rule": null
+        },
+        "newCustomerOnly": true,
+        "newCustomerRule": null,
+        "minimumUsage": {
+          "flagged": true,
+          "thresholdKwh": null,
+          "thresholdInclusive": false,
+          "feeUsd": null,
+          "rule": null,
+          "display": "Not stated"
+        },
+        "averages": {
+          "kwh500": 19.3,
+          "kwh1000": 6.3,
+          "kwh2000": 12.3
+        },
+        "source": {
+          "label_id": "e50cbb20a9dc",
+          "efl_url": "https://artemis-api.apge.com/api/v1/document?documentId=73&offerCode=SRBBUC_CTP_NA_NA_RES_F125M_SD0_T12_NEW",
+          "pdf_date": "2026-12-16",
+          "label_source": "pdf",
+          "pages": {
+            "charges": 1,
+            "credits": 1,
+            "fees": 1,
+            "terms": 1
+          }
+        }
+      },
+      "deepStatus": "unverified",
+      "deepVerified": false,
+      "deepReasons": [
+        {
+          "code": "label_stale",
+          "label": "Fact sheet no longer matches the listing",
+          "detail": "The fact sheet no longer matches the current listing price."
+        }
+      ],
+      "deepValidation": {
+        "status": "unverified",
+        "reasons": [
+          {
+            "code": "label_stale",
+            "detail": "The fact sheet no longer matches the current listing price."
+          }
+        ],
+        "averages": [],
+        "secondRead": {
+          "method": "unavailable",
+          "status": "unavailable",
+          "mismatchedFields": [],
+          "detail": "The fact sheet no longer matches the current listing price."
+        },
+        "date": {
+          "labelDate": "2026-12-16",
+          "ageDays": null,
+          "current": false
+        },
+        "advertised": {
+          "price": 6.3,
+          "implied": null,
+          "labelValidation": null
+        }
+      },
+      "estimateBills": {
+        "500": null,
+        "600": null,
+        "700": null,
+        "800": null,
+        "900": null,
+        "1000": null,
+        "1100": null,
+        "1200": null,
+        "1300": null,
+        "1400": null,
+        "1500": null,
+        "1600": null,
+        "1700": null,
+        "1800": null,
+        "1900": null,
+        "2000": null
+      },
+      "householdBills": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "householdYear": null,
+      "hasCredit": true,
+      "creditKnown": false,
+      "noExitFee": false
+    },
+    {
       "planKey": "e0a1be3f4f32",
       "rep": "Octopus Energy",
       "name": "Octo Simple 3",
@@ -36334,251 +36988,6 @@
         86.28
       ],
       "householdYear": 2016.86,
-      "hasCredit": false,
-      "creditKnown": true,
-      "noExitFee": false
-    },
-    {
-      "planKey": "5d3b12adc763",
-      "rep": "CHARIOT ENERGY",
-      "name": "Bright Nights 12",
-      "tduSlug": "oncor",
-      "fixed": true,
-      "tou": true,
-      "term": 12,
-      "renewable": 100,
-      "minUsage": false,
-      "prepaid": false,
-      "newCustomer": true,
-      "advertised1000": 12.3,
-      "energy": null,
-      "allIn": null,
-      "delivery": 6.8673,
-      "deliveryMonthly": 4.06,
-      "deliveryStated": 6.8673,
-      "deliverySource": "stated",
-      "base": 9.95,
-      "oneTimeFees": 0,
-      "dailyFees": 0,
-      "monthlyCredit": 0,
-      "credits": [],
-      "creditsListed": [],
-      "creditApplied": false,
-      "validation": "time_of_use",
-      "labelValidation": "time_of_use",
-      "labelMatch": "current",
-      "priceChecked": false,
-      "labelAdvertised1000": 12.3,
-      "labelFailure": null,
-      "inferredTdu": false,
-      "labelDate": "2026-12-15",
-      "labelAgeDays": 6,
-      "labelStale": false,
-      "factsUrl": "https://signup.chariotenergy.com//Home/EFl?productId=48940",
-      "enrollUrl": "https://signup.chariotenergy.com//Home/index?ProductCode=RNR12002706&Promo=GqAtunAVIGY=",
-      "feesCredits": "",
-      "bills": {
-        "500": null,
-        "600": null,
-        "700": null,
-        "800": null,
-        "900": null,
-        "1000": null,
-        "1100": null,
-        "1200": null,
-        "1300": null,
-        "1400": null,
-        "1500": null,
-        "1600": null,
-        "1700": null,
-        "1800": null,
-        "1900": null,
-        "2000": null
-      },
-      "standard": {
-        "schema_version": 1,
-        "energy": {
-          "centsPerKwh": null,
-          "allInCentsPerKwh": null,
-          "parts": [
-            {
-              "label": "Chariot Energy Daytime Energy Charge",
-              "amount": 6.25,
-              "unit": "cents_per_kwh"
-            },
-            {
-              "label": "Chariot Energy Bright Nights Energy Charge",
-              "amount": 0,
-              "unit": "cents_per_kwh"
-            }
-          ]
-        },
-        "baseMonthlyUsd": 9.95,
-        "delivery": {
-          "perKwhCents": 6.8673,
-          "monthlyUsd": 4.06,
-          "stated": true,
-          "inferred": false
-        },
-        "credits": [],
-        "fees": {
-          "oneTimeUsd": [],
-          "dailyPerDayUsd": []
-        },
-        "timeOfUse": true,
-        "timeOfUseRule": null,
-        "tiered": false,
-        "tierRule": null,
-        "termMonths": 12,
-        "termRule": "Contract Term 12 months Disclosure Chart",
-        "termSource": "label",
-        "rateType": "fixed",
-        "rateTypeRule": "Type of Product Fixed Rate Contract Term 12 months",
-        "rateTypeSource": "label",
-        "exitFee": {
-          "amountUsd": 15,
-          "rule": "Yes, $15.00 multiplied by the number of months remaining on the term of your contract, determined at the time of termination.",
-          "source": "label",
-          "kind": "per_month",
-          "perMonthUsd": 15,
-          "maxUsd": 180,
-          "termMonths": 12,
-          "display": "$15 for each month left (up to $180)"
-        },
-        "renewablePct": 100,
-        "renewableRule": "Renewable Content This product is 100% renewable.",
-        "renewableSource": "label",
-        "prepaid": false,
-        "prepaidRule": null,
-        "deposit": {
-          "required": null,
-          "amountUsd": null,
-          "rule": null
-        },
-        "newCustomerOnly": true,
-        "newCustomerRule": null,
-        "minimumUsage": {
-          "flagged": false,
-          "thresholdKwh": null,
-          "thresholdInclusive": false,
-          "feeUsd": null,
-          "rule": null,
-          "display": "Not stated"
-        },
-        "averages": {
-          "kwh500": 13.7,
-          "kwh1000": 12.3,
-          "kwh2000": 11.6
-        },
-        "source": {
-          "label_id": "24c8b10088a1",
-          "efl_url": "https://signup.chariotenergy.com//Home/EFl?productId=48940",
-          "pdf_date": "2026-12-15",
-          "label_source": "pdf",
-          "pages": {
-            "charges": 1,
-            "credits": null,
-            "fees": 1,
-            "terms": 1
-          }
-        }
-      },
-      "deepStatus": "unverified",
-      "deepVerified": false,
-      "deepReasons": [
-        {
-          "code": "time_of_use",
-          "label": "Time-of-use rates (no single rate)",
-          "detail": "The label is time-of-use, so no single energy rate describes the bill."
-        }
-      ],
-      "deepValidation": {
-        "status": "unverified",
-        "reasons": [
-          {
-            "code": "time_of_use",
-            "detail": "The label is time-of-use, so no single energy rate describes the bill."
-          }
-        ],
-        "averages": [
-          {
-            "usageKwh": 500,
-            "stated": 13.7,
-            "computedNoCredit": null,
-            "computedWithCredit": null,
-            "diff": null,
-            "pass": null,
-            "usedCredit": false
-          },
-          {
-            "usageKwh": 1000,
-            "stated": 12.3,
-            "computedNoCredit": null,
-            "computedWithCredit": null,
-            "diff": null,
-            "pass": null,
-            "usedCredit": false
-          },
-          {
-            "usageKwh": 2000,
-            "stated": 11.6,
-            "computedNoCredit": null,
-            "computedWithCredit": null,
-            "diff": null,
-            "pass": null,
-            "usedCredit": false
-          }
-        ],
-        "secondRead": {
-          "method": "pdftotext-fixed",
-          "status": "agree",
-          "mismatchedFields": [],
-          "detail": null
-        },
-        "date": {
-          "labelDate": "2026-12-15",
-          "ageDays": 1,
-          "current": true
-        },
-        "advertised": {
-          "price": 12.3,
-          "implied": null,
-          "labelValidation": "time_of_use"
-        }
-      },
-      "estimateBills": {
-        "500": null,
-        "600": null,
-        "700": null,
-        "800": null,
-        "900": null,
-        "1000": null,
-        "1100": null,
-        "1200": null,
-        "1300": null,
-        "1400": null,
-        "1500": null,
-        "1600": null,
-        "1700": null,
-        "1800": null,
-        "1900": null,
-        "2000": null
-      },
-      "householdBills": [
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null
-      ],
-      "householdYear": null,
       "hasCredit": false,
       "creditKnown": true,
       "noExitFee": false
@@ -48666,6 +49075,218 @@
       "noExitFee": false
     },
     {
+      "planKey": "220bee5b7844",
+      "rep": "Budget Power",
+      "name": "No Gimmicks 18",
+      "tduSlug": "aep-north",
+      "fixed": true,
+      "tou": false,
+      "term": 18,
+      "renewable": 24,
+      "minUsage": false,
+      "prepaid": false,
+      "newCustomer": true,
+      "advertised1000": 11.1,
+      "energy": null,
+      "allIn": null,
+      "delivery": null,
+      "deliveryMonthly": null,
+      "deliveryStated": null,
+      "deliverySource": null,
+      "base": null,
+      "oneTimeFees": 0,
+      "dailyFees": 0,
+      "monthlyCredit": 0,
+      "credits": [],
+      "creditsListed": [],
+      "creditApplied": false,
+      "validation": "stale",
+      "labelValidation": "match",
+      "labelMatch": "stale",
+      "priceChecked": false,
+      "labelAdvertised1000": 11.7,
+      "labelFailure": null,
+      "inferredTdu": false,
+      "labelDate": null,
+      "labelAgeDays": null,
+      "labelStale": false,
+      "factsUrl": "https://signup.budgetpowertx.com/Home/EFL?productId=35611&Promo=",
+      "enrollUrl": "https://signup.budgetpowertx.com/Home/index?ProductCode=RN18000008&Promo=PTC",
+      "feesCredits": "",
+      "bills": {
+        "500": null,
+        "600": null,
+        "700": null,
+        "800": null,
+        "900": null,
+        "1000": null,
+        "1100": null,
+        "1200": null,
+        "1300": null,
+        "1400": null,
+        "1500": null,
+        "1600": null,
+        "1700": null,
+        "1800": null,
+        "1900": null,
+        "2000": null
+      },
+      "standard": {
+        "schema_version": 1,
+        "energy": {
+          "centsPerKwh": 5.579,
+          "allInCentsPerKwh": null,
+          "parts": [
+            {
+              "label": "Fixed Energy Charge",
+              "amount": 5.579,
+              "unit": "cents_per_kwh"
+            }
+          ]
+        },
+        "baseMonthlyUsd": 0,
+        "delivery": {
+          "perKwhCents": 5.751,
+          "monthlyUsd": 3.24,
+          "stated": true,
+          "inferred": false
+        },
+        "credits": [],
+        "fees": {
+          "oneTimeUsd": [],
+          "dailyPerDayUsd": []
+        },
+        "timeOfUse": false,
+        "timeOfUseRule": null,
+        "tiered": false,
+        "tierRule": null,
+        "termMonths": 18,
+        "termRule": "Contract Term 18 months",
+        "termSource": "label",
+        "rateType": "fixed",
+        "rateTypeRule": "Type of Product Fixed Rate Product Contract Term 18 months",
+        "rateTypeSource": "label",
+        "exitFee": {
+          "amountUsd": 125,
+          "rule": "Yes, $125.00",
+          "source": "label",
+          "kind": "flat",
+          "perMonthUsd": null,
+          "maxUsd": 125,
+          "termMonths": 18,
+          "display": "$125.00"
+        },
+        "renewablePct": 23.8,
+        "renewableRule": "Renewable Content This product is 23.8% renewable.",
+        "renewableSource": "label",
+        "prepaid": false,
+        "prepaidRule": null,
+        "deposit": {
+          "required": null,
+          "amountUsd": null,
+          "rule": null
+        },
+        "newCustomerOnly": true,
+        "newCustomerRule": null,
+        "minimumUsage": {
+          "flagged": false,
+          "thresholdKwh": null,
+          "thresholdInclusive": false,
+          "feeUsd": null,
+          "rule": null,
+          "display": "Not stated"
+        },
+        "averages": {
+          "kwh500": 12,
+          "kwh1000": 11.7,
+          "kwh2000": 11.5
+        },
+        "source": {
+          "label_id": "96ca17c64311",
+          "efl_url": "https://signup.budgetpowertx.com/Home/EFL?productId=35221",
+          "pdf_date": "2026-09-30",
+          "label_source": "pdf",
+          "pages": {
+            "charges": 1,
+            "credits": null,
+            "fees": 1,
+            "terms": 1
+          }
+        }
+      },
+      "deepStatus": "unverified",
+      "deepVerified": false,
+      "deepReasons": [
+        {
+          "code": "label_stale",
+          "label": "Fact sheet no longer matches the listing",
+          "detail": "The fact sheet no longer matches the current listing price."
+        }
+      ],
+      "deepValidation": {
+        "status": "unverified",
+        "reasons": [
+          {
+            "code": "label_stale",
+            "detail": "The fact sheet no longer matches the current listing price."
+          }
+        ],
+        "averages": [],
+        "secondRead": {
+          "method": "unavailable",
+          "status": "unavailable",
+          "mismatchedFields": [],
+          "detail": "The fact sheet no longer matches the current listing price."
+        },
+        "date": {
+          "labelDate": "2026-09-30",
+          "ageDays": null,
+          "current": false
+        },
+        "advertised": {
+          "price": 11.7,
+          "implied": null,
+          "labelValidation": null
+        }
+      },
+      "estimateBills": {
+        "500": null,
+        "600": null,
+        "700": null,
+        "800": null,
+        "900": null,
+        "1000": null,
+        "1100": null,
+        "1200": null,
+        "1300": null,
+        "1400": null,
+        "1500": null,
+        "1600": null,
+        "1700": null,
+        "1800": null,
+        "1900": null,
+        "2000": null
+      },
+      "householdBills": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "householdYear": null,
+      "hasCredit": false,
+      "creditKnown": false,
+      "noExitFee": false
+    },
+    {
       "planKey": "05606b651c39",
       "rep": "PRONTO POWER",
       "name": "Power to Choose",
@@ -59748,251 +60369,6 @@
       "noExitFee": false
     },
     {
-      "planKey": "4717870c8fbf",
-      "rep": "CHARIOT ENERGY",
-      "name": "Bright Nights 12",
-      "tduSlug": "centerpoint-houston",
-      "fixed": true,
-      "tou": true,
-      "term": 12,
-      "renewable": 100,
-      "minUsage": false,
-      "prepaid": false,
-      "newCustomer": true,
-      "advertised1000": 12.4,
-      "energy": null,
-      "allIn": null,
-      "delivery": 6.5611,
-      "deliveryMonthly": 4.9,
-      "deliveryStated": 6.5611,
-      "deliverySource": "stated",
-      "base": 9.95,
-      "oneTimeFees": 0,
-      "dailyFees": 0,
-      "monthlyCredit": 0,
-      "credits": [],
-      "creditsListed": [],
-      "creditApplied": false,
-      "validation": "time_of_use",
-      "labelValidation": "time_of_use",
-      "labelMatch": "current",
-      "priceChecked": false,
-      "labelAdvertised1000": 12.4,
-      "labelFailure": null,
-      "inferredTdu": false,
-      "labelDate": "2026-12-15",
-      "labelAgeDays": 6,
-      "labelStale": false,
-      "factsUrl": "https://signup.chariotenergy.com//Home/EFl?productId=48939",
-      "enrollUrl": "https://signup.chariotenergy.com//Home/index?ProductCode=RNR12002708&Promo=GqAtunAVIGY=",
-      "feesCredits": "",
-      "bills": {
-        "500": null,
-        "600": null,
-        "700": null,
-        "800": null,
-        "900": null,
-        "1000": null,
-        "1100": null,
-        "1200": null,
-        "1300": null,
-        "1400": null,
-        "1500": null,
-        "1600": null,
-        "1700": null,
-        "1800": null,
-        "1900": null,
-        "2000": null
-      },
-      "standard": {
-        "schema_version": 1,
-        "energy": {
-          "centsPerKwh": null,
-          "allInCentsPerKwh": null,
-          "parts": [
-            {
-              "label": "Chariot Energy Daytime Energy Charge",
-              "amount": 6.74,
-              "unit": "cents_per_kwh"
-            },
-            {
-              "label": "Chariot Energy Bright Nights Energy Charge",
-              "amount": 0,
-              "unit": "cents_per_kwh"
-            }
-          ]
-        },
-        "baseMonthlyUsd": 9.95,
-        "delivery": {
-          "perKwhCents": 6.5611,
-          "monthlyUsd": 4.9,
-          "stated": true,
-          "inferred": false
-        },
-        "credits": [],
-        "fees": {
-          "oneTimeUsd": [],
-          "dailyPerDayUsd": []
-        },
-        "timeOfUse": true,
-        "timeOfUseRule": null,
-        "tiered": false,
-        "tierRule": null,
-        "termMonths": 12,
-        "termRule": "Contract Term 12 months Disclosure Chart",
-        "termSource": "label",
-        "rateType": "fixed",
-        "rateTypeRule": "Type of Product Fixed Rate Contract Term 12 months",
-        "rateTypeSource": "label",
-        "exitFee": {
-          "amountUsd": 15,
-          "rule": "Yes, $15.00 multiplied by the number of months remaining on the term of your contract, determined at the time of termination.",
-          "source": "label",
-          "kind": "per_month",
-          "perMonthUsd": 15,
-          "maxUsd": 180,
-          "termMonths": 12,
-          "display": "$15 for each month left (up to $180)"
-        },
-        "renewablePct": 100,
-        "renewableRule": "Renewable Content This product is 100% renewable.",
-        "renewableSource": "label",
-        "prepaid": false,
-        "prepaidRule": null,
-        "deposit": {
-          "required": null,
-          "amountUsd": null,
-          "rule": null
-        },
-        "newCustomerOnly": true,
-        "newCustomerRule": null,
-        "minimumUsage": {
-          "flagged": false,
-          "thresholdKwh": null,
-          "thresholdInclusive": false,
-          "feeUsd": null,
-          "rule": null,
-          "display": "Not stated"
-        },
-        "averages": {
-          "kwh500": 13.9,
-          "kwh1000": 12.4,
-          "kwh2000": 11.7
-        },
-        "source": {
-          "label_id": "3e55ebd62882",
-          "efl_url": "https://signup.chariotenergy.com//Home/EFl?productId=48939",
-          "pdf_date": "2026-12-15",
-          "label_source": "pdf",
-          "pages": {
-            "charges": 1,
-            "credits": null,
-            "fees": 1,
-            "terms": 1
-          }
-        }
-      },
-      "deepStatus": "unverified",
-      "deepVerified": false,
-      "deepReasons": [
-        {
-          "code": "time_of_use",
-          "label": "Time-of-use rates (no single rate)",
-          "detail": "The label is time-of-use, so no single energy rate describes the bill."
-        }
-      ],
-      "deepValidation": {
-        "status": "unverified",
-        "reasons": [
-          {
-            "code": "time_of_use",
-            "detail": "The label is time-of-use, so no single energy rate describes the bill."
-          }
-        ],
-        "averages": [
-          {
-            "usageKwh": 500,
-            "stated": 13.9,
-            "computedNoCredit": null,
-            "computedWithCredit": null,
-            "diff": null,
-            "pass": null,
-            "usedCredit": false
-          },
-          {
-            "usageKwh": 1000,
-            "stated": 12.4,
-            "computedNoCredit": null,
-            "computedWithCredit": null,
-            "diff": null,
-            "pass": null,
-            "usedCredit": false
-          },
-          {
-            "usageKwh": 2000,
-            "stated": 11.7,
-            "computedNoCredit": null,
-            "computedWithCredit": null,
-            "diff": null,
-            "pass": null,
-            "usedCredit": false
-          }
-        ],
-        "secondRead": {
-          "method": "pdftotext-fixed",
-          "status": "agree",
-          "mismatchedFields": [],
-          "detail": null
-        },
-        "date": {
-          "labelDate": "2026-12-15",
-          "ageDays": 1,
-          "current": true
-        },
-        "advertised": {
-          "price": 12.4,
-          "implied": null,
-          "labelValidation": "time_of_use"
-        }
-      },
-      "estimateBills": {
-        "500": null,
-        "600": null,
-        "700": null,
-        "800": null,
-        "900": null,
-        "1000": null,
-        "1100": null,
-        "1200": null,
-        "1300": null,
-        "1400": null,
-        "1500": null,
-        "1600": null,
-        "1700": null,
-        "1800": null,
-        "1900": null,
-        "2000": null
-      },
-      "householdBills": [
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null
-      ],
-      "householdYear": null,
-      "hasCredit": false,
-      "creditKnown": true,
-      "noExitFee": false
-    },
-    {
       "planKey": "b192fabef4bb",
       "rep": "Discount Power",
       "name": "Saver 7",
@@ -61403,18 +61779,18 @@
       "noExitFee": false
     },
     {
-      "planKey": "345cb65b3061",
-      "rep": "Budget Power",
-      "name": "Prime 12",
-      "tduSlug": "centerpoint-houston",
+      "planKey": "80dd487e6382",
+      "rep": "CHARIOT ENERGY",
+      "name": "Bright Nights 6",
+      "tduSlug": "oncor",
       "fixed": true,
-      "tou": false,
-      "term": 12,
-      "renewable": 24,
-      "minUsage": true,
+      "tou": true,
+      "term": 6,
+      "renewable": 100,
+      "minUsage": false,
       "prepaid": false,
       "newCustomer": true,
-      "advertised1000": 6.2,
+      "advertised1000": 11.5,
       "energy": null,
       "allIn": null,
       "delivery": null,
@@ -61428,19 +61804,19 @@
       "credits": [],
       "creditsListed": [],
       "creditApplied": false,
-      "validation": null,
-      "labelValidation": null,
-      "labelMatch": "missing",
+      "validation": "stale",
+      "labelValidation": "time_of_use",
+      "labelMatch": "stale",
       "priceChecked": false,
-      "labelAdvertised1000": null,
+      "labelAdvertised1000": 11.6,
       "labelFailure": null,
       "inferredTdu": false,
       "labelDate": null,
       "labelAgeDays": null,
       "labelStale": false,
-      "factsUrl": "https://signup.budgetpowertx.com/Home/EFL?productId=35606&Promo=",
-      "enrollUrl": "https://signup.budgetpowertx.com/Home/index?ProductCode=RN12001215&Promo=PTC",
-      "feesCredits": "If your usage exceeds 999 kWh in a billing cycle you will receive a bill credit of $125",
+      "factsUrl": "https://signup.chariotenergy.com//Home/EFl?productId=49036",
+      "enrollUrl": "https://signup.chariotenergy.com//Home/index?ProductCode=RNR06000898&Promo=GqAtunAVIGY=",
+      "feesCredits": "",
       "bills": {
         "500": null,
         "600": null,
@@ -61464,13 +61840,24 @@
         "energy": {
           "centsPerKwh": null,
           "allInCentsPerKwh": null,
-          "parts": []
+          "parts": [
+            {
+              "label": "Chariot Energy Daytime Energy Charge",
+              "amount": 5.17,
+              "unit": "cents_per_kwh"
+            },
+            {
+              "label": "Chariot Energy Bright Nights Energy Charge",
+              "amount": 0,
+              "unit": "cents_per_kwh"
+            }
+          ]
         },
-        "baseMonthlyUsd": null,
+        "baseMonthlyUsd": 9.95,
         "delivery": {
-          "perKwhCents": null,
-          "monthlyUsd": null,
-          "stated": false,
+          "perKwhCents": 6.8673,
+          "monthlyUsd": 4.06,
+          "stated": true,
           "inferred": false
         },
         "credits": [],
@@ -61478,29 +61865,29 @@
           "oneTimeUsd": [],
           "dailyPerDayUsd": []
         },
-        "timeOfUse": false,
+        "timeOfUse": true,
         "timeOfUseRule": null,
         "tiered": false,
         "tierRule": null,
-        "termMonths": 12,
-        "termRule": null,
-        "termSource": "listing",
+        "termMonths": 6,
+        "termRule": "Contract Term 6 months Disclosure Chart",
+        "termSource": "label",
         "rateType": "fixed",
-        "rateTypeRule": null,
-        "rateTypeSource": "listing",
+        "rateTypeRule": "Type of Product Fixed Rate Contract Term 6 months",
+        "rateTypeSource": "label",
         "exitFee": {
-          "amountUsd": 75,
-          "rule": null,
-          "source": "listing",
-          "kind": "flat",
-          "perMonthUsd": null,
-          "maxUsd": 75,
-          "termMonths": 12,
-          "display": "$75.00"
+          "amountUsd": 15,
+          "rule": "Yes, $15.00 multiplied by the number of months remaining on the term of your contract, determined at the time of termination.",
+          "source": "label",
+          "kind": "per_month",
+          "perMonthUsd": 15,
+          "maxUsd": 90,
+          "termMonths": 6,
+          "display": "$15 for each month left (up to $90)"
         },
-        "renewablePct": 24,
-        "renewableRule": null,
-        "renewableSource": "listing",
+        "renewablePct": 100,
+        "renewableRule": "Renewable Content This product is 100% renewable.",
+        "renewableSource": "label",
         "prepaid": false,
         "prepaidRule": null,
         "deposit": {
@@ -61511,7 +61898,7 @@
         "newCustomerOnly": true,
         "newCustomerRule": null,
         "minimumUsage": {
-          "flagged": true,
+          "flagged": false,
           "thresholdKwh": null,
           "thresholdInclusive": false,
           "feeUsd": null,
@@ -61519,20 +61906,20 @@
           "display": "Not stated"
         },
         "averages": {
-          "kwh500": null,
-          "kwh1000": null,
-          "kwh2000": null
+          "kwh500": 13,
+          "kwh1000": 11.6,
+          "kwh2000": 10.9
         },
         "source": {
-          "label_id": "3f8c392663a6",
-          "efl_url": "https://signup.budgetpowertx.com/Home/EFL?productId=35606&Promo=",
-          "pdf_date": null,
-          "label_source": null,
+          "label_id": "8b775102b614",
+          "efl_url": "https://signup.chariotenergy.com//Home/EFl?productId=48935",
+          "pdf_date": "2026-12-11",
+          "label_source": "pdf",
           "pages": {
-            "charges": null,
+            "charges": 1,
             "credits": null,
-            "fees": null,
-            "terms": null
+            "fees": 1,
+            "terms": 1
           }
         }
       },
@@ -61540,17 +61927,17 @@
       "deepVerified": false,
       "deepReasons": [
         {
-          "code": "label_unreadable",
-          "label": "Fact sheet could not be read",
-          "detail": "No fact sheet was read for this listing."
+          "code": "label_stale",
+          "label": "Fact sheet no longer matches the listing",
+          "detail": "The fact sheet no longer matches the current listing price."
         }
       ],
       "deepValidation": {
         "status": "unverified",
         "reasons": [
           {
-            "code": "label_unreadable",
-            "detail": "No fact sheet was read for this listing."
+            "code": "label_stale",
+            "detail": "The fact sheet no longer matches the current listing price."
           }
         ],
         "averages": [],
@@ -61558,15 +61945,15 @@
           "method": "unavailable",
           "status": "unavailable",
           "mismatchedFields": [],
-          "detail": "No fact sheet was read for this listing."
+          "detail": "The fact sheet no longer matches the current listing price."
         },
         "date": {
-          "labelDate": null,
+          "labelDate": "2026-12-11",
           "ageDays": null,
           "current": false
         },
         "advertised": {
-          "price": 6.2,
+          "price": 11.6,
           "implied": null,
           "labelValidation": null
         }
@@ -62499,6 +62886,218 @@
       "noExitFee": false
     },
     {
+      "planKey": "ccf21541f41e",
+      "rep": "Budget Power",
+      "name": "No Gimmicks 18",
+      "tduSlug": "centerpoint-houston",
+      "fixed": true,
+      "tou": false,
+      "term": 18,
+      "renewable": 24,
+      "minUsage": false,
+      "prepaid": false,
+      "newCustomer": true,
+      "advertised1000": 11.9,
+      "energy": null,
+      "allIn": null,
+      "delivery": null,
+      "deliveryMonthly": null,
+      "deliveryStated": null,
+      "deliverySource": null,
+      "base": null,
+      "oneTimeFees": 0,
+      "dailyFees": 0,
+      "monthlyCredit": 0,
+      "credits": [],
+      "creditsListed": [],
+      "creditApplied": false,
+      "validation": "stale",
+      "labelValidation": "match",
+      "labelMatch": "stale",
+      "priceChecked": false,
+      "labelAdvertised1000": 12.1,
+      "labelFailure": null,
+      "inferredTdu": false,
+      "labelDate": null,
+      "labelAgeDays": null,
+      "labelStale": false,
+      "factsUrl": "https://signup.budgetpowertx.com/Home/EFL?productId=35645&Promo=",
+      "enrollUrl": "https://signup.budgetpowertx.com/Home/index?ProductCode=RN18000613&Promo=PTC",
+      "feesCredits": "",
+      "bills": {
+        "500": null,
+        "600": null,
+        "700": null,
+        "800": null,
+        "900": null,
+        "1000": null,
+        "1100": null,
+        "1200": null,
+        "1300": null,
+        "1400": null,
+        "1500": null,
+        "1600": null,
+        "1700": null,
+        "1800": null,
+        "1900": null,
+        "2000": null
+      },
+      "standard": {
+        "schema_version": 1,
+        "energy": {
+          "centsPerKwh": 5.121,
+          "allInCentsPerKwh": null,
+          "parts": [
+            {
+              "label": "Fixed Energy Charge",
+              "amount": 5.121,
+              "unit": "cents_per_kwh"
+            }
+          ]
+        },
+        "baseMonthlyUsd": 0,
+        "delivery": {
+          "perKwhCents": 6.533,
+          "monthlyUsd": 4.9,
+          "stated": true,
+          "inferred": false
+        },
+        "credits": [],
+        "fees": {
+          "oneTimeUsd": [],
+          "dailyPerDayUsd": []
+        },
+        "timeOfUse": false,
+        "timeOfUseRule": null,
+        "tiered": false,
+        "tierRule": null,
+        "termMonths": 18,
+        "termRule": "Contract Term 18 months",
+        "termSource": "label",
+        "rateType": "fixed",
+        "rateTypeRule": "Type of Product Fixed Rate Product Contract Term 18 months",
+        "rateTypeSource": "label",
+        "exitFee": {
+          "amountUsd": 125,
+          "rule": "Yes, $125.00",
+          "source": "label",
+          "kind": "flat",
+          "perMonthUsd": null,
+          "maxUsd": 125,
+          "termMonths": 18,
+          "display": "$125.00"
+        },
+        "renewablePct": 23.8,
+        "renewableRule": "Renewable Content This product is 23.8% renewable.",
+        "renewableSource": "label",
+        "prepaid": false,
+        "prepaidRule": null,
+        "deposit": {
+          "required": null,
+          "amountUsd": null,
+          "rule": null
+        },
+        "newCustomerOnly": true,
+        "newCustomerRule": null,
+        "minimumUsage": {
+          "flagged": false,
+          "thresholdKwh": null,
+          "thresholdInclusive": false,
+          "feeUsd": null,
+          "rule": null,
+          "display": "Not stated"
+        },
+        "averages": {
+          "kwh500": 12.6,
+          "kwh1000": 12.1,
+          "kwh2000": 11.9
+        },
+        "source": {
+          "label_id": "64996809be24",
+          "efl_url": "https://signup.budgetpowertx.com/Home/EFL?productId=35573&Promo=",
+          "pdf_date": "2026-12-14",
+          "label_source": "pdf",
+          "pages": {
+            "charges": 1,
+            "credits": null,
+            "fees": 1,
+            "terms": 1
+          }
+        }
+      },
+      "deepStatus": "unverified",
+      "deepVerified": false,
+      "deepReasons": [
+        {
+          "code": "label_stale",
+          "label": "Fact sheet no longer matches the listing",
+          "detail": "The fact sheet no longer matches the current listing price."
+        }
+      ],
+      "deepValidation": {
+        "status": "unverified",
+        "reasons": [
+          {
+            "code": "label_stale",
+            "detail": "The fact sheet no longer matches the current listing price."
+          }
+        ],
+        "averages": [],
+        "secondRead": {
+          "method": "unavailable",
+          "status": "unavailable",
+          "mismatchedFields": [],
+          "detail": "The fact sheet no longer matches the current listing price."
+        },
+        "date": {
+          "labelDate": "2026-12-14",
+          "ageDays": null,
+          "current": false
+        },
+        "advertised": {
+          "price": 12.1,
+          "implied": null,
+          "labelValidation": null
+        }
+      },
+      "estimateBills": {
+        "500": null,
+        "600": null,
+        "700": null,
+        "800": null,
+        "900": null,
+        "1000": null,
+        "1100": null,
+        "1200": null,
+        "1300": null,
+        "1400": null,
+        "1500": null,
+        "1600": null,
+        "1700": null,
+        "1800": null,
+        "1900": null,
+        "2000": null
+      },
+      "householdBills": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "householdYear": null,
+      "hasCredit": false,
+      "creditKnown": false,
+      "noExitFee": false
+    },
+    {
       "planKey": "2c76a6a15955",
       "rep": "Texans Choice Power LLC",
       "name": "Choose 6",
@@ -62724,260 +63323,6 @@
       ],
       "householdYear": 1694.3,
       "hasCredit": false,
-      "creditKnown": true,
-      "noExitFee": false
-    },
-    {
-      "planKey": "ef45c8346330",
-      "rep": "AP GAS & ELECTRIC (TX) LLC",
-      "name": "SimpleSaver 12",
-      "tduSlug": "oncor",
-      "fixed": true,
-      "tou": false,
-      "term": 12,
-      "renewable": 6,
-      "minUsage": true,
-      "prepaid": false,
-      "newCustomer": true,
-      "advertised1000": 6.3,
-      "energy": 11.527,
-      "allIn": null,
-      "delivery": 6.8673,
-      "deliveryMonthly": 4.06,
-      "deliveryStated": 6.8673,
-      "deliverySource": "stated",
-      "base": 0,
-      "oneTimeFees": 0,
-      "dailyFees": 0,
-      "monthlyCredit": 0,
-      "credits": [
-        {
-          "amountUsd": 125,
-          "thresholdKwh": 1000,
-          "thresholdStrict": false
-        }
-      ],
-      "creditsListed": [
-        {
-          "amountUsd": 125,
-          "thresholdKwh": 1000,
-          "thresholdStrict": false
-        }
-      ],
-      "creditApplied": true,
-      "validation": "match_with_credit",
-      "labelValidation": "match_with_credit",
-      "labelMatch": "current",
-      "priceChecked": true,
-      "labelAdvertised1000": 6.3,
-      "labelFailure": null,
-      "inferredTdu": false,
-      "labelDate": "2026-12-16",
-      "labelAgeDays": 5,
-      "labelStale": false,
-      "factsUrl": "https://artemis-api.apge.com/api/v1/document?documentId=73&offerCode=SRBBUC_ONC_NA_NA_RES_F125M_SD0_T12_NEW",
-      "enrollUrl": "https://www.apge.com/enroll#/offer?offerCode=SRBBUC_ONC_NA_NA_RES_F125M_SD0_T12_NEW&deploymentName=TX%20State%20Rate%20Board",
-      "feesCredits": "$125 bill credit when usage is at least 1000 kWh for the next 12 months.",
-      "bills": {
-        "500": 96.03,
-        "600": 114.43,
-        "700": 132.82,
-        "800": 151.21,
-        "900": 169.61,
-        "1000": 63,
-        "1100": 81.4,
-        "1200": 99.79,
-        "1300": 118.19,
-        "1400": 136.58,
-        "1500": 154.97,
-        "1600": 173.37,
-        "1700": 191.76,
-        "1800": 210.16,
-        "1900": 228.55,
-        "2000": 246.95
-      },
-      "standard": {
-        "schema_version": 1,
-        "energy": {
-          "centsPerKwh": 11.527,
-          "allInCentsPerKwh": null,
-          "parts": [
-            {
-              "label": "1) Energy Rate (¢) per kWh",
-              "amount": 11.527,
-              "unit": "cents_per_kwh"
-            }
-          ]
-        },
-        "baseMonthlyUsd": 0,
-        "delivery": {
-          "perKwhCents": 6.8673,
-          "monthlyUsd": 4.06,
-          "stated": true,
-          "inferred": false
-        },
-        "credits": [
-          {
-            "kind": "usage",
-            "amountUsd": 125,
-            "thresholdKwh": 1000,
-            "thresholdStrict": false,
-            "frequency": "per_cycle",
-            "rule": "4) $125 credit when usage is >= 1,000 kWh in a billing cycle",
-            "whenPaid": "Each billing cycle",
-            "cancels": null,
-            "page": 1,
-            "display": "$125 bill credit when you use 1,000 kWh or more each billing cycle"
-          }
-        ],
-        "fees": {
-          "oneTimeUsd": [],
-          "dailyPerDayUsd": []
-        },
-        "timeOfUse": false,
-        "timeOfUseRule": null,
-        "tiered": false,
-        "tierRule": null,
-        "termMonths": 12,
-        "termRule": "Contract Term 12 months Yes; $150.00",
-        "termSource": "label",
-        "rateType": "fixed",
-        "rateTypeRule": "Type of Product Fixed Rate Contract Term 12 months",
-        "rateTypeSource": "label",
-        "exitFee": {
-          "amountUsd": 150,
-          "rule": "Yes; $150.00",
-          "source": "label",
-          "kind": "flat",
-          "perMonthUsd": null,
-          "maxUsd": 150,
-          "termMonths": 12,
-          "display": "$150.00"
-        },
-        "renewablePct": 5.85,
-        "renewableRule": "Renewable Content This product is 5.85 % renewable.",
-        "renewableSource": "label",
-        "prepaid": false,
-        "prepaidRule": null,
-        "deposit": {
-          "required": null,
-          "amountUsd": null,
-          "rule": null
-        },
-        "newCustomerOnly": true,
-        "newCustomerRule": null,
-        "minimumUsage": {
-          "flagged": true,
-          "thresholdKwh": null,
-          "thresholdInclusive": false,
-          "feeUsd": null,
-          "rule": null,
-          "display": "Not stated"
-        },
-        "averages": {
-          "kwh500": 19.2,
-          "kwh1000": 6.3,
-          "kwh2000": 12.3
-        },
-        "source": {
-          "label_id": "4182f9fda4fd",
-          "efl_url": "https://artemis-api.apge.com/api/v1/document?documentId=73&offerCode=SRBBUC_ONC_NA_NA_RES_F125M_SD0_T12_NEW",
-          "pdf_date": "2026-12-16",
-          "label_source": "pdf",
-          "pages": {
-            "charges": 1,
-            "credits": 1,
-            "fees": 1,
-            "terms": 1
-          }
-        }
-      },
-      "deepStatus": "verified",
-      "deepVerified": true,
-      "deepReasons": [],
-      "deepValidation": {
-        "status": "verified",
-        "reasons": [],
-        "averages": [
-          {
-            "usageKwh": 500,
-            "stated": 19.2,
-            "computedNoCredit": 19.206,
-            "computedWithCredit": 19.206,
-            "diff": 0.006,
-            "pass": true,
-            "usedCredit": false
-          },
-          {
-            "usageKwh": 1000,
-            "stated": 6.3,
-            "computedNoCredit": 18.8,
-            "computedWithCredit": 6.3,
-            "diff": 0,
-            "pass": true,
-            "usedCredit": true
-          },
-          {
-            "usageKwh": 2000,
-            "stated": 12.3,
-            "computedNoCredit": 18.597,
-            "computedWithCredit": 12.347,
-            "diff": 0.047,
-            "pass": true,
-            "usedCredit": true
-          }
-        ],
-        "secondRead": {
-          "method": "pdftotext-fixed",
-          "status": "agree",
-          "mismatchedFields": [],
-          "detail": null
-        },
-        "date": {
-          "labelDate": "2026-12-16",
-          "ageDays": 0,
-          "current": true
-        },
-        "advertised": {
-          "price": 6.3,
-          "implied": 18.8003,
-          "labelValidation": "match_with_credit"
-        }
-      },
-      "estimateBills": {
-        "500": 96.03,
-        "600": 114.43,
-        "700": 132.82,
-        "800": 151.21,
-        "900": 169.61,
-        "1000": 63,
-        "1100": 81.4,
-        "1200": 99.79,
-        "1300": 118.19,
-        "1400": 136.58,
-        "1500": 154.97,
-        "1600": 173.37,
-        "1700": 191.76,
-        "1800": 210.16,
-        "1900": 228.55,
-        "2000": 246.95
-      },
-      "householdBills": [
-        62,
-        120.13,
-        102.65,
-        156.18,
-        124.36,
-        89.67,
-        216.23,
-        287.78,
-        383.25,
-        324.57,
-        185.24,
-        119.94
-      ],
-      "householdYear": 2172,
-      "hasCredit": true,
       "creditKnown": true,
       "noExitFee": false
     },
@@ -68391,6 +68736,218 @@
       "noExitFee": false
     },
     {
+      "planKey": "befc9a0b869c",
+      "rep": "Budget Power",
+      "name": "No Gimmicks 24",
+      "tduSlug": "aep-north",
+      "fixed": true,
+      "tou": false,
+      "term": 24,
+      "renewable": 24,
+      "minUsage": false,
+      "prepaid": false,
+      "newCustomer": true,
+      "advertised1000": 11.7,
+      "energy": null,
+      "allIn": null,
+      "delivery": null,
+      "deliveryMonthly": null,
+      "deliveryStated": null,
+      "deliverySource": null,
+      "base": null,
+      "oneTimeFees": 0,
+      "dailyFees": 0,
+      "monthlyCredit": 0,
+      "credits": [],
+      "creditsListed": [],
+      "creditApplied": false,
+      "validation": "stale",
+      "labelValidation": "match",
+      "labelMatch": "stale",
+      "priceChecked": false,
+      "labelAdvertised1000": 12.5,
+      "labelFailure": null,
+      "inferredTdu": false,
+      "labelDate": null,
+      "labelAgeDays": null,
+      "labelStale": false,
+      "factsUrl": "https://signup.budgetpowertx.com/Home/EFL?productId=35503&Promo=",
+      "enrollUrl": "https://signup.budgetpowertx.com/Home/index?ProductCode=RN24001078&Promo=PTC",
+      "feesCredits": "",
+      "bills": {
+        "500": null,
+        "600": null,
+        "700": null,
+        "800": null,
+        "900": null,
+        "1000": null,
+        "1100": null,
+        "1200": null,
+        "1300": null,
+        "1400": null,
+        "1500": null,
+        "1600": null,
+        "1700": null,
+        "1800": null,
+        "1900": null,
+        "2000": null
+      },
+      "standard": {
+        "schema_version": 1,
+        "energy": {
+          "centsPerKwh": 6.379,
+          "allInCentsPerKwh": null,
+          "parts": [
+            {
+              "label": "Fixed Energy Charge",
+              "amount": 6.379,
+              "unit": "cents_per_kwh"
+            }
+          ]
+        },
+        "baseMonthlyUsd": 0,
+        "delivery": {
+          "perKwhCents": 5.751,
+          "monthlyUsd": 3.24,
+          "stated": true,
+          "inferred": false
+        },
+        "credits": [],
+        "fees": {
+          "oneTimeUsd": [],
+          "dailyPerDayUsd": []
+        },
+        "timeOfUse": false,
+        "timeOfUseRule": null,
+        "tiered": false,
+        "tierRule": null,
+        "termMonths": 24,
+        "termRule": "Contract Term 24 months",
+        "termSource": "label",
+        "rateType": "fixed",
+        "rateTypeRule": "Type of Product Fixed Rate Product Contract Term 24 months",
+        "rateTypeSource": "label",
+        "exitFee": {
+          "amountUsd": 150,
+          "rule": "Yes, $150.00",
+          "source": "label",
+          "kind": "flat",
+          "perMonthUsd": null,
+          "maxUsd": 150,
+          "termMonths": 24,
+          "display": "$150.00"
+        },
+        "renewablePct": 23.8,
+        "renewableRule": "Renewable Content This product is 23.8% renewable.",
+        "renewableSource": "label",
+        "prepaid": false,
+        "prepaidRule": null,
+        "deposit": {
+          "required": null,
+          "amountUsd": null,
+          "rule": null
+        },
+        "newCustomerOnly": true,
+        "newCustomerRule": null,
+        "minimumUsage": {
+          "flagged": false,
+          "thresholdKwh": null,
+          "thresholdInclusive": false,
+          "feeUsd": null,
+          "rule": null,
+          "display": "Not stated"
+        },
+        "averages": {
+          "kwh500": 12.8,
+          "kwh1000": 12.5,
+          "kwh2000": 12.3
+        },
+        "source": {
+          "label_id": "c559e9d6f346",
+          "efl_url": "https://signup.budgetpowertx.com/Home/EFL?productId=35503&Promo=",
+          "pdf_date": "2026-12-09",
+          "label_source": "pdf",
+          "pages": {
+            "charges": 1,
+            "credits": null,
+            "fees": 1,
+            "terms": 1
+          }
+        }
+      },
+      "deepStatus": "unverified",
+      "deepVerified": false,
+      "deepReasons": [
+        {
+          "code": "label_stale",
+          "label": "Fact sheet no longer matches the listing",
+          "detail": "The fact sheet no longer matches the current listing price."
+        }
+      ],
+      "deepValidation": {
+        "status": "unverified",
+        "reasons": [
+          {
+            "code": "label_stale",
+            "detail": "The fact sheet no longer matches the current listing price."
+          }
+        ],
+        "averages": [],
+        "secondRead": {
+          "method": "unavailable",
+          "status": "unavailable",
+          "mismatchedFields": [],
+          "detail": "The fact sheet no longer matches the current listing price."
+        },
+        "date": {
+          "labelDate": "2026-12-09",
+          "ageDays": null,
+          "current": false
+        },
+        "advertised": {
+          "price": 12.5,
+          "implied": null,
+          "labelValidation": null
+        }
+      },
+      "estimateBills": {
+        "500": null,
+        "600": null,
+        "700": null,
+        "800": null,
+        "900": null,
+        "1000": null,
+        "1100": null,
+        "1200": null,
+        "1300": null,
+        "1400": null,
+        "1500": null,
+        "1600": null,
+        "1700": null,
+        "1800": null,
+        "1900": null,
+        "2000": null
+      },
+      "householdBills": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "householdYear": null,
+      "hasCredit": false,
+      "creditKnown": false,
+      "noExitFee": false
+    },
+    {
       "planKey": "22660f113e20",
       "rep": "SMARTENERGY HOLDINGS LLC",
       "name": "SmartGreen 9 $200 Bill Credit",
@@ -68616,218 +69173,6 @@
       ],
       "householdYear": null,
       "hasCredit": true,
-      "creditKnown": false,
-      "noExitFee": false
-    },
-    {
-      "planKey": "507af2cef112",
-      "rep": "Budget Power",
-      "name": "No Gimmicks 36",
-      "tduSlug": "centerpoint-houston",
-      "fixed": true,
-      "tou": false,
-      "term": 36,
-      "renewable": 24,
-      "minUsage": false,
-      "prepaid": false,
-      "newCustomer": true,
-      "advertised1000": 13,
-      "energy": null,
-      "allIn": null,
-      "delivery": null,
-      "deliveryMonthly": null,
-      "deliveryStated": null,
-      "deliverySource": null,
-      "base": null,
-      "oneTimeFees": 0,
-      "dailyFees": 0,
-      "monthlyCredit": 0,
-      "credits": [],
-      "creditsListed": [],
-      "creditApplied": false,
-      "validation": "stale",
-      "labelValidation": "match",
-      "labelMatch": "stale",
-      "priceChecked": false,
-      "labelAdvertised1000": 13.1,
-      "labelFailure": null,
-      "inferredTdu": false,
-      "labelDate": null,
-      "labelAgeDays": null,
-      "labelStale": false,
-      "factsUrl": "https://signup.budgetpowertx.com/Home/EFL?productId=35631&Promo=",
-      "enrollUrl": "https://signup.budgetpowertx.com/Home/index?ProductCode=RN36000486&Promo=PTC",
-      "feesCredits": "",
-      "bills": {
-        "500": null,
-        "600": null,
-        "700": null,
-        "800": null,
-        "900": null,
-        "1000": null,
-        "1100": null,
-        "1200": null,
-        "1300": null,
-        "1400": null,
-        "1500": null,
-        "1600": null,
-        "1700": null,
-        "1800": null,
-        "1900": null,
-        "2000": null
-      },
-      "standard": {
-        "schema_version": 1,
-        "energy": {
-          "centsPerKwh": 6.121,
-          "allInCentsPerKwh": null,
-          "parts": [
-            {
-              "label": "Fixed Energy Charge",
-              "amount": 6.121,
-              "unit": "cents_per_kwh"
-            }
-          ]
-        },
-        "baseMonthlyUsd": 0,
-        "delivery": {
-          "perKwhCents": 6.533,
-          "monthlyUsd": 4.9,
-          "stated": true,
-          "inferred": false
-        },
-        "credits": [],
-        "fees": {
-          "oneTimeUsd": [],
-          "dailyPerDayUsd": []
-        },
-        "timeOfUse": false,
-        "timeOfUseRule": null,
-        "tiered": false,
-        "tierRule": null,
-        "termMonths": 36,
-        "termRule": "Contract Term 36 months",
-        "termSource": "label",
-        "rateType": "fixed",
-        "rateTypeRule": "Type of Product Fixed Rate Product Contract Term 36 months",
-        "rateTypeSource": "label",
-        "exitFee": {
-          "amountUsd": 200,
-          "rule": "Yes, $200.00",
-          "source": "label",
-          "kind": "flat",
-          "perMonthUsd": null,
-          "maxUsd": 200,
-          "termMonths": 36,
-          "display": "$200.00"
-        },
-        "renewablePct": 23.8,
-        "renewableRule": "Renewable Content This product is 23.8% renewable.",
-        "renewableSource": "label",
-        "prepaid": false,
-        "prepaidRule": null,
-        "deposit": {
-          "required": null,
-          "amountUsd": null,
-          "rule": null
-        },
-        "newCustomerOnly": true,
-        "newCustomerRule": null,
-        "minimumUsage": {
-          "flagged": false,
-          "thresholdKwh": null,
-          "thresholdInclusive": false,
-          "feeUsd": null,
-          "rule": null,
-          "display": "Not stated"
-        },
-        "averages": {
-          "kwh500": 13.6,
-          "kwh1000": 13.1,
-          "kwh2000": 12.9
-        },
-        "source": {
-          "label_id": "88d9c392aae2",
-          "efl_url": "https://signup.budgetpowertx.com/Home/EFL?productId=35587",
-          "pdf_date": "2026-12-16",
-          "label_source": "pdf",
-          "pages": {
-            "charges": 1,
-            "credits": null,
-            "fees": 1,
-            "terms": 1
-          }
-        }
-      },
-      "deepStatus": "unverified",
-      "deepVerified": false,
-      "deepReasons": [
-        {
-          "code": "label_stale",
-          "label": "Fact sheet no longer matches the listing",
-          "detail": "The fact sheet no longer matches the current listing price."
-        }
-      ],
-      "deepValidation": {
-        "status": "unverified",
-        "reasons": [
-          {
-            "code": "label_stale",
-            "detail": "The fact sheet no longer matches the current listing price."
-          }
-        ],
-        "averages": [],
-        "secondRead": {
-          "method": "unavailable",
-          "status": "unavailable",
-          "mismatchedFields": [],
-          "detail": "The fact sheet no longer matches the current listing price."
-        },
-        "date": {
-          "labelDate": "2026-12-16",
-          "ageDays": null,
-          "current": false
-        },
-        "advertised": {
-          "price": 13.1,
-          "implied": null,
-          "labelValidation": null
-        }
-      },
-      "estimateBills": {
-        "500": null,
-        "600": null,
-        "700": null,
-        "800": null,
-        "900": null,
-        "1000": null,
-        "1100": null,
-        "1200": null,
-        "1300": null,
-        "1400": null,
-        "1500": null,
-        "1600": null,
-        "1700": null,
-        "1800": null,
-        "1900": null,
-        "2000": null
-      },
-      "householdBills": [
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null
-      ],
-      "householdYear": null,
-      "hasCredit": false,
       "creditKnown": false,
       "noExitFee": false
     },
@@ -72980,6 +73325,231 @@
       "householdYear": 1444.1,
       "hasCredit": false,
       "creditKnown": true,
+      "noExitFee": false
+    },
+    {
+      "planKey": "ef45c8346330",
+      "rep": "AP GAS & ELECTRIC (TX) LLC",
+      "name": "SimpleSaver 12",
+      "tduSlug": "oncor",
+      "fixed": true,
+      "tou": false,
+      "term": 12,
+      "renewable": 6,
+      "minUsage": true,
+      "prepaid": false,
+      "newCustomer": true,
+      "advertised1000": 6.2,
+      "energy": null,
+      "allIn": null,
+      "delivery": null,
+      "deliveryMonthly": null,
+      "deliveryStated": null,
+      "deliverySource": null,
+      "base": null,
+      "oneTimeFees": 0,
+      "dailyFees": 0,
+      "monthlyCredit": 0,
+      "credits": [],
+      "creditsListed": [],
+      "creditApplied": false,
+      "validation": "stale",
+      "labelValidation": "match_with_credit",
+      "labelMatch": "stale",
+      "priceChecked": false,
+      "labelAdvertised1000": 6.3,
+      "labelFailure": null,
+      "inferredTdu": false,
+      "labelDate": null,
+      "labelAgeDays": null,
+      "labelStale": false,
+      "factsUrl": "https://artemis-api.apge.com/api/v1/document?documentId=73&offerCode=SRBBUC_ONC_NA_NA_RES_F125M_SD0_T12_NEW",
+      "enrollUrl": "https://www.apge.com/enroll#/offer?offerCode=SRBBUC_ONC_NA_NA_RES_F125M_SD0_T12_NEW&deploymentName=TX%20State%20Rate%20Board",
+      "feesCredits": "$125 bill credit when usage is at least 1000 kWh for the next 12 months.",
+      "bills": {
+        "500": null,
+        "600": null,
+        "700": null,
+        "800": null,
+        "900": null,
+        "1000": null,
+        "1100": null,
+        "1200": null,
+        "1300": null,
+        "1400": null,
+        "1500": null,
+        "1600": null,
+        "1700": null,
+        "1800": null,
+        "1900": null,
+        "2000": null
+      },
+      "standard": {
+        "schema_version": 1,
+        "energy": {
+          "centsPerKwh": 11.527,
+          "allInCentsPerKwh": null,
+          "parts": [
+            {
+              "label": "1) Energy Rate (¢) per kWh",
+              "amount": 11.527,
+              "unit": "cents_per_kwh"
+            }
+          ]
+        },
+        "baseMonthlyUsd": 0,
+        "delivery": {
+          "perKwhCents": 6.8673,
+          "monthlyUsd": 4.06,
+          "stated": true,
+          "inferred": false
+        },
+        "credits": [
+          {
+            "kind": "usage",
+            "amountUsd": 125,
+            "thresholdKwh": 1000,
+            "thresholdStrict": false,
+            "frequency": "per_cycle",
+            "rule": "4) $125 credit when usage is >= 1,000 kWh in a billing cycle",
+            "whenPaid": "Each billing cycle",
+            "cancels": null,
+            "page": 1,
+            "display": "$125 bill credit when you use 1,000 kWh or more each billing cycle"
+          }
+        ],
+        "fees": {
+          "oneTimeUsd": [],
+          "dailyPerDayUsd": []
+        },
+        "timeOfUse": false,
+        "timeOfUseRule": null,
+        "tiered": false,
+        "tierRule": null,
+        "termMonths": 12,
+        "termRule": "Contract Term 12 months Yes; $150.00",
+        "termSource": "label",
+        "rateType": "fixed",
+        "rateTypeRule": "Type of Product Fixed Rate Contract Term 12 months",
+        "rateTypeSource": "label",
+        "exitFee": {
+          "amountUsd": 150,
+          "rule": "Yes; $150.00",
+          "source": "label",
+          "kind": "flat",
+          "perMonthUsd": null,
+          "maxUsd": 150,
+          "termMonths": 12,
+          "display": "$150.00"
+        },
+        "renewablePct": 5.85,
+        "renewableRule": "Renewable Content This product is 5.85 % renewable.",
+        "renewableSource": "label",
+        "prepaid": false,
+        "prepaidRule": null,
+        "deposit": {
+          "required": null,
+          "amountUsd": null,
+          "rule": null
+        },
+        "newCustomerOnly": true,
+        "newCustomerRule": null,
+        "minimumUsage": {
+          "flagged": true,
+          "thresholdKwh": null,
+          "thresholdInclusive": false,
+          "feeUsd": null,
+          "rule": null,
+          "display": "Not stated"
+        },
+        "averages": {
+          "kwh500": 19.2,
+          "kwh1000": 6.3,
+          "kwh2000": 12.3
+        },
+        "source": {
+          "label_id": "4182f9fda4fd",
+          "efl_url": "https://artemis-api.apge.com/api/v1/document?documentId=73&offerCode=SRBBUC_ONC_NA_NA_RES_F125M_SD0_T12_NEW",
+          "pdf_date": "2026-12-16",
+          "label_source": "pdf",
+          "pages": {
+            "charges": 1,
+            "credits": 1,
+            "fees": 1,
+            "terms": 1
+          }
+        }
+      },
+      "deepStatus": "unverified",
+      "deepVerified": false,
+      "deepReasons": [
+        {
+          "code": "label_stale",
+          "label": "Fact sheet no longer matches the listing",
+          "detail": "The fact sheet no longer matches the current listing price."
+        }
+      ],
+      "deepValidation": {
+        "status": "unverified",
+        "reasons": [
+          {
+            "code": "label_stale",
+            "detail": "The fact sheet no longer matches the current listing price."
+          }
+        ],
+        "averages": [],
+        "secondRead": {
+          "method": "unavailable",
+          "status": "unavailable",
+          "mismatchedFields": [],
+          "detail": "The fact sheet no longer matches the current listing price."
+        },
+        "date": {
+          "labelDate": "2026-12-16",
+          "ageDays": null,
+          "current": false
+        },
+        "advertised": {
+          "price": 6.3,
+          "implied": null,
+          "labelValidation": null
+        }
+      },
+      "estimateBills": {
+        "500": null,
+        "600": null,
+        "700": null,
+        "800": null,
+        "900": null,
+        "1000": null,
+        "1100": null,
+        "1200": null,
+        "1300": null,
+        "1400": null,
+        "1500": null,
+        "1600": null,
+        "1700": null,
+        "1800": null,
+        "1900": null,
+        "2000": null
+      },
+      "householdBills": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "householdYear": null,
+      "hasCredit": true,
+      "creditKnown": false,
       "noExitFee": false
     },
     {
@@ -80512,235 +81082,6 @@
       ],
       "householdYear": 2765.63,
       "hasCredit": true,
-      "creditKnown": true,
-      "noExitFee": false
-    },
-    {
-      "planKey": "b781d735756c",
-      "rep": "Budget Power",
-      "name": "No Gimmicks 12",
-      "tduSlug": "centerpoint-houston",
-      "fixed": true,
-      "tou": false,
-      "term": 12,
-      "renewable": 24,
-      "minUsage": false,
-      "prepaid": false,
-      "newCustomer": true,
-      "advertised1000": 12,
-      "energy": 5.021,
-      "allIn": null,
-      "delivery": 6.533,
-      "deliveryMonthly": 4.9,
-      "deliveryStated": 6.533,
-      "deliverySource": "stated",
-      "base": 0,
-      "oneTimeFees": 0,
-      "dailyFees": 0,
-      "monthlyCredit": 0,
-      "credits": [],
-      "creditsListed": [],
-      "creditApplied": false,
-      "validation": "match",
-      "labelValidation": "match",
-      "labelMatch": "current",
-      "priceChecked": true,
-      "labelAdvertised1000": 12,
-      "labelFailure": null,
-      "inferredTdu": false,
-      "labelDate": "2026-12-07",
-      "labelAgeDays": 14,
-      "labelStale": false,
-      "factsUrl": "https://signup.budgetpowertx.com/Home/EFL?productId=35590&Promo=",
-      "enrollUrl": "https://signup.budgetpowertx.com/Home/index?ProductCode=RN12000543&Promo=PTC",
-      "feesCredits": "",
-      "bills": {
-        "500": 62.67,
-        "600": 74.22,
-        "700": 85.78,
-        "800": 97.33,
-        "900": 108.89,
-        "1000": 120.44,
-        "1100": 131.99,
-        "1200": 143.55,
-        "1300": 155.1,
-        "1400": 166.66,
-        "1500": 178.21,
-        "1600": 189.76,
-        "1700": 201.32,
-        "1800": 212.87,
-        "1900": 224.43,
-        "2000": 235.98
-      },
-      "standard": {
-        "schema_version": 1,
-        "energy": {
-          "centsPerKwh": 5.021,
-          "allInCentsPerKwh": null,
-          "parts": [
-            {
-              "label": "Fixed Energy Charge",
-              "amount": 5.021,
-              "unit": "cents_per_kwh"
-            }
-          ]
-        },
-        "baseMonthlyUsd": 0,
-        "delivery": {
-          "perKwhCents": 6.533,
-          "monthlyUsd": 4.9,
-          "stated": true,
-          "inferred": false
-        },
-        "credits": [],
-        "fees": {
-          "oneTimeUsd": [],
-          "dailyPerDayUsd": []
-        },
-        "timeOfUse": false,
-        "timeOfUseRule": null,
-        "tiered": false,
-        "tierRule": null,
-        "termMonths": 12,
-        "termRule": "Contract Term 12 months",
-        "termSource": "label",
-        "rateType": "fixed",
-        "rateTypeRule": "Type of Product Fixed Rate Product Contract Term 12 months",
-        "rateTypeSource": "label",
-        "exitFee": {
-          "amountUsd": 100,
-          "rule": "Yes, $100.00",
-          "source": "label",
-          "kind": "flat",
-          "perMonthUsd": null,
-          "maxUsd": 100,
-          "termMonths": 12,
-          "display": "$100.00"
-        },
-        "renewablePct": 23.8,
-        "renewableRule": "Renewable Content This product is 23.8% renewable.",
-        "renewableSource": "label",
-        "prepaid": false,
-        "prepaidRule": null,
-        "deposit": {
-          "required": null,
-          "amountUsd": null,
-          "rule": null
-        },
-        "newCustomerOnly": true,
-        "newCustomerRule": null,
-        "minimumUsage": {
-          "flagged": false,
-          "thresholdKwh": null,
-          "thresholdInclusive": false,
-          "feeUsd": null,
-          "rule": null,
-          "display": "Not stated"
-        },
-        "averages": {
-          "kwh500": 12.5,
-          "kwh1000": 12,
-          "kwh2000": 11.8
-        },
-        "source": {
-          "label_id": "569dc1074ab1",
-          "efl_url": "https://signup.budgetpowertx.com/Home/EFL?productId=35525&Promo=",
-          "pdf_date": "2026-12-07",
-          "label_source": "pdf",
-          "pages": {
-            "charges": 1,
-            "credits": null,
-            "fees": 1,
-            "terms": 1
-          }
-        }
-      },
-      "deepStatus": "verified",
-      "deepVerified": true,
-      "deepReasons": [],
-      "deepValidation": {
-        "status": "verified",
-        "reasons": [],
-        "averages": [
-          {
-            "usageKwh": 500,
-            "stated": 12.5,
-            "computedNoCredit": 12.534,
-            "computedWithCredit": 12.534,
-            "diff": 0.034,
-            "pass": true,
-            "usedCredit": false
-          },
-          {
-            "usageKwh": 1000,
-            "stated": 12,
-            "computedNoCredit": 12.044,
-            "computedWithCredit": 12.044,
-            "diff": 0.044,
-            "pass": true,
-            "usedCredit": false
-          },
-          {
-            "usageKwh": 2000,
-            "stated": 11.8,
-            "computedNoCredit": 11.799,
-            "computedWithCredit": 11.799,
-            "diff": 0.001,
-            "pass": true,
-            "usedCredit": false
-          }
-        ],
-        "secondRead": {
-          "method": "pdftotext-fixed",
-          "status": "agree",
-          "mismatchedFields": [],
-          "detail": null
-        },
-        "date": {
-          "labelDate": "2026-12-07",
-          "ageDays": 9,
-          "current": true
-        },
-        "advertised": {
-          "price": 12,
-          "implied": 12.044,
-          "labelValidation": "match"
-        }
-      },
-      "estimateBills": {
-        "500": 62.67,
-        "600": 74.22,
-        "700": 85.78,
-        "800": 97.33,
-        "900": 108.89,
-        "1000": 120.44,
-        "1100": 131.99,
-        "1200": 143.55,
-        "1300": 155.1,
-        "1400": 166.66,
-        "1500": 178.21,
-        "1600": 189.76,
-        "1700": 201.32,
-        "1800": 212.87,
-        "1900": 224.43,
-        "2000": 235.98
-      },
-      "householdBills": [
-        41.3,
-        77.81,
-        66.83,
-        100.45,
-        80.46,
-        137.19,
-        216.68,
-        261.63,
-        321.6,
-        284.74,
-        118.71,
-        77.69
-      ],
-      "householdYear": 1785.09,
-      "hasCredit": false,
       "creditKnown": true,
       "noExitFee": false
     },
@@ -98230,6 +98571,223 @@
       "noExitFee": false
     },
     {
+      "planKey": "c400f93dd6ed",
+      "rep": "CHARIOT ENERGY",
+      "name": "Bright Nights 24",
+      "tduSlug": "tnmp",
+      "fixed": true,
+      "tou": true,
+      "term": 24,
+      "renewable": 100,
+      "minUsage": false,
+      "prepaid": false,
+      "newCustomer": true,
+      "advertised1000": 14.6,
+      "energy": null,
+      "allIn": null,
+      "delivery": null,
+      "deliveryMonthly": null,
+      "deliveryStated": null,
+      "deliverySource": null,
+      "base": null,
+      "oneTimeFees": 0,
+      "dailyFees": 0,
+      "monthlyCredit": 0,
+      "credits": [],
+      "creditsListed": [],
+      "creditApplied": false,
+      "validation": "stale",
+      "labelValidation": "time_of_use",
+      "labelMatch": "stale",
+      "priceChecked": false,
+      "labelAdvertised1000": 14.4,
+      "labelFailure": null,
+      "inferredTdu": false,
+      "labelDate": null,
+      "labelAgeDays": null,
+      "labelStale": false,
+      "factsUrl": "https://signup.chariotenergy.com//Home/EFl?productId=48770",
+      "enrollUrl": "https://signup.chariotenergy.com//Home/index?ProductCode=RNR24001664&Promo=GqAtunAVIGY=",
+      "feesCredits": "",
+      "bills": {
+        "500": null,
+        "600": null,
+        "700": null,
+        "800": null,
+        "900": null,
+        "1000": null,
+        "1100": null,
+        "1200": null,
+        "1300": null,
+        "1400": null,
+        "1500": null,
+        "1600": null,
+        "1700": null,
+        "1800": null,
+        "1900": null,
+        "2000": null
+      },
+      "standard": {
+        "schema_version": 1,
+        "energy": {
+          "centsPerKwh": null,
+          "allInCentsPerKwh": null,
+          "parts": [
+            {
+              "label": "Chariot Energy Daytime Energy Charge",
+              "amount": 7.55,
+              "unit": "cents_per_kwh"
+            },
+            {
+              "label": "Chariot Energy Bright Nights Energy Charge",
+              "amount": 0,
+              "unit": "cents_per_kwh"
+            }
+          ]
+        },
+        "baseMonthlyUsd": 9.95,
+        "delivery": {
+          "perKwhCents": 7.771,
+          "monthlyUsd": 7.56,
+          "stated": true,
+          "inferred": false
+        },
+        "credits": [],
+        "fees": {
+          "oneTimeUsd": [],
+          "dailyPerDayUsd": []
+        },
+        "timeOfUse": true,
+        "timeOfUseRule": null,
+        "tiered": false,
+        "tierRule": null,
+        "termMonths": 24,
+        "termRule": "Contract Term 24 months Disclosure Chart",
+        "termSource": "label",
+        "rateType": "fixed",
+        "rateTypeRule": "Type of Product Fixed Rate Contract Term 24 months",
+        "rateTypeSource": "label",
+        "exitFee": {
+          "amountUsd": 15,
+          "rule": "Yes, $15.00 multiplied by the number of months remaining on the term of your contract, determined at the time of termination.",
+          "source": "label",
+          "kind": "per_month",
+          "perMonthUsd": 15,
+          "maxUsd": 360,
+          "termMonths": 24,
+          "display": "$15 for each month left (up to $360)"
+        },
+        "renewablePct": 100,
+        "renewableRule": "Renewable Content This product is 100% renewable.",
+        "renewableSource": "label",
+        "prepaid": false,
+        "prepaidRule": null,
+        "deposit": {
+          "required": null,
+          "amountUsd": null,
+          "rule": null
+        },
+        "newCustomerOnly": true,
+        "newCustomerRule": null,
+        "minimumUsage": {
+          "flagged": false,
+          "thresholdKwh": null,
+          "thresholdInclusive": false,
+          "feeUsd": null,
+          "rule": null,
+          "display": "Not stated"
+        },
+        "averages": {
+          "kwh500": 16.2,
+          "kwh1000": 14.4,
+          "kwh2000": 13.6
+        },
+        "source": {
+          "label_id": "70199a47d030",
+          "efl_url": "https://signup.chariotenergy.com//Home/EFl?productId=48685",
+          "pdf_date": "2026-12-10",
+          "label_source": "pdf",
+          "pages": {
+            "charges": 1,
+            "credits": null,
+            "fees": 1,
+            "terms": 1
+          }
+        }
+      },
+      "deepStatus": "unverified",
+      "deepVerified": false,
+      "deepReasons": [
+        {
+          "code": "label_stale",
+          "label": "Fact sheet no longer matches the listing",
+          "detail": "The fact sheet no longer matches the current listing price."
+        }
+      ],
+      "deepValidation": {
+        "status": "unverified",
+        "reasons": [
+          {
+            "code": "label_stale",
+            "detail": "The fact sheet no longer matches the current listing price."
+          }
+        ],
+        "averages": [],
+        "secondRead": {
+          "method": "unavailable",
+          "status": "unavailable",
+          "mismatchedFields": [],
+          "detail": "The fact sheet no longer matches the current listing price."
+        },
+        "date": {
+          "labelDate": "2026-12-10",
+          "ageDays": null,
+          "current": false
+        },
+        "advertised": {
+          "price": 14.4,
+          "implied": null,
+          "labelValidation": null
+        }
+      },
+      "estimateBills": {
+        "500": null,
+        "600": null,
+        "700": null,
+        "800": null,
+        "900": null,
+        "1000": null,
+        "1100": null,
+        "1200": null,
+        "1300": null,
+        "1400": null,
+        "1500": null,
+        "1600": null,
+        "1700": null,
+        "1800": null,
+        "1900": null,
+        "2000": null
+      },
+      "householdBills": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "householdYear": null,
+      "hasCredit": false,
+      "creditKnown": false,
+      "noExitFee": false
+    },
+    {
       "planKey": "eb48eb79a8e6",
       "rep": "INFUSE ENERGY",
       "name": "PTC Green Infusion Flex",
@@ -105761,251 +106319,6 @@
       "noExitFee": false
     },
     {
-      "planKey": "c400f93dd6ed",
-      "rep": "CHARIOT ENERGY",
-      "name": "Bright Nights 24",
-      "tduSlug": "tnmp",
-      "fixed": true,
-      "tou": true,
-      "term": 24,
-      "renewable": 100,
-      "minUsage": false,
-      "prepaid": false,
-      "newCustomer": true,
-      "advertised1000": 14.4,
-      "energy": null,
-      "allIn": null,
-      "delivery": 7.771,
-      "deliveryMonthly": 7.56,
-      "deliveryStated": 7.771,
-      "deliverySource": "stated",
-      "base": 9.95,
-      "oneTimeFees": 0,
-      "dailyFees": 0,
-      "monthlyCredit": 0,
-      "credits": [],
-      "creditsListed": [],
-      "creditApplied": false,
-      "validation": "time_of_use",
-      "labelValidation": "time_of_use",
-      "labelMatch": "current",
-      "priceChecked": false,
-      "labelAdvertised1000": 14.4,
-      "labelFailure": null,
-      "inferredTdu": false,
-      "labelDate": "2026-12-10",
-      "labelAgeDays": 11,
-      "labelStale": false,
-      "factsUrl": "https://signup.chariotenergy.com//Home/EFl?productId=48685",
-      "enrollUrl": "https://signup.chariotenergy.com//Home/index?ProductCode=RNR24001664&Promo=GqAtunAVIGY=",
-      "feesCredits": "",
-      "bills": {
-        "500": null,
-        "600": null,
-        "700": null,
-        "800": null,
-        "900": null,
-        "1000": null,
-        "1100": null,
-        "1200": null,
-        "1300": null,
-        "1400": null,
-        "1500": null,
-        "1600": null,
-        "1700": null,
-        "1800": null,
-        "1900": null,
-        "2000": null
-      },
-      "standard": {
-        "schema_version": 1,
-        "energy": {
-          "centsPerKwh": null,
-          "allInCentsPerKwh": null,
-          "parts": [
-            {
-              "label": "Chariot Energy Daytime Energy Charge",
-              "amount": 7.55,
-              "unit": "cents_per_kwh"
-            },
-            {
-              "label": "Chariot Energy Bright Nights Energy Charge",
-              "amount": 0,
-              "unit": "cents_per_kwh"
-            }
-          ]
-        },
-        "baseMonthlyUsd": 9.95,
-        "delivery": {
-          "perKwhCents": 7.771,
-          "monthlyUsd": 7.56,
-          "stated": true,
-          "inferred": false
-        },
-        "credits": [],
-        "fees": {
-          "oneTimeUsd": [],
-          "dailyPerDayUsd": []
-        },
-        "timeOfUse": true,
-        "timeOfUseRule": null,
-        "tiered": false,
-        "tierRule": null,
-        "termMonths": 24,
-        "termRule": "Contract Term 24 months Disclosure Chart",
-        "termSource": "label",
-        "rateType": "fixed",
-        "rateTypeRule": "Type of Product Fixed Rate Contract Term 24 months",
-        "rateTypeSource": "label",
-        "exitFee": {
-          "amountUsd": 15,
-          "rule": "Yes, $15.00 multiplied by the number of months remaining on the term of your contract, determined at the time of termination.",
-          "source": "label",
-          "kind": "per_month",
-          "perMonthUsd": 15,
-          "maxUsd": 360,
-          "termMonths": 24,
-          "display": "$15 for each month left (up to $360)"
-        },
-        "renewablePct": 100,
-        "renewableRule": "Renewable Content This product is 100% renewable.",
-        "renewableSource": "label",
-        "prepaid": false,
-        "prepaidRule": null,
-        "deposit": {
-          "required": null,
-          "amountUsd": null,
-          "rule": null
-        },
-        "newCustomerOnly": true,
-        "newCustomerRule": null,
-        "minimumUsage": {
-          "flagged": false,
-          "thresholdKwh": null,
-          "thresholdInclusive": false,
-          "feeUsd": null,
-          "rule": null,
-          "display": "Not stated"
-        },
-        "averages": {
-          "kwh500": 16.2,
-          "kwh1000": 14.4,
-          "kwh2000": 13.6
-        },
-        "source": {
-          "label_id": "70199a47d030",
-          "efl_url": "https://signup.chariotenergy.com//Home/EFl?productId=48685",
-          "pdf_date": "2026-12-10",
-          "label_source": "pdf",
-          "pages": {
-            "charges": 1,
-            "credits": null,
-            "fees": 1,
-            "terms": 1
-          }
-        }
-      },
-      "deepStatus": "unverified",
-      "deepVerified": false,
-      "deepReasons": [
-        {
-          "code": "time_of_use",
-          "label": "Time-of-use rates (no single rate)",
-          "detail": "The label is time-of-use, so no single energy rate describes the bill."
-        }
-      ],
-      "deepValidation": {
-        "status": "unverified",
-        "reasons": [
-          {
-            "code": "time_of_use",
-            "detail": "The label is time-of-use, so no single energy rate describes the bill."
-          }
-        ],
-        "averages": [
-          {
-            "usageKwh": 500,
-            "stated": 16.2,
-            "computedNoCredit": null,
-            "computedWithCredit": null,
-            "diff": null,
-            "pass": null,
-            "usedCredit": false
-          },
-          {
-            "usageKwh": 1000,
-            "stated": 14.4,
-            "computedNoCredit": null,
-            "computedWithCredit": null,
-            "diff": null,
-            "pass": null,
-            "usedCredit": false
-          },
-          {
-            "usageKwh": 2000,
-            "stated": 13.6,
-            "computedNoCredit": null,
-            "computedWithCredit": null,
-            "diff": null,
-            "pass": null,
-            "usedCredit": false
-          }
-        ],
-        "secondRead": {
-          "method": "pdftotext-fixed",
-          "status": "agree",
-          "mismatchedFields": [],
-          "detail": null
-        },
-        "date": {
-          "labelDate": "2026-12-10",
-          "ageDays": 6,
-          "current": true
-        },
-        "advertised": {
-          "price": 14.4,
-          "implied": null,
-          "labelValidation": "time_of_use"
-        }
-      },
-      "estimateBills": {
-        "500": null,
-        "600": null,
-        "700": null,
-        "800": null,
-        "900": null,
-        "1000": null,
-        "1100": null,
-        "1200": null,
-        "1300": null,
-        "1400": null,
-        "1500": null,
-        "1600": null,
-        "1700": null,
-        "1800": null,
-        "1900": null,
-        "2000": null
-      },
-      "householdBills": [
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null
-      ],
-      "householdYear": null,
-      "hasCredit": false,
-      "creditKnown": true,
-      "noExitFee": false
-    },
-    {
       "planKey": "c635b1cb6794",
       "rep": "TARA ENERGY",
       "name": "Basics PTC - 36",
@@ -110273,6 +110586,218 @@
       "noExitFee": false
     },
     {
+      "planKey": "507af2cef112",
+      "rep": "Budget Power",
+      "name": "No Gimmicks 36",
+      "tduSlug": "centerpoint-houston",
+      "fixed": true,
+      "tou": false,
+      "term": 36,
+      "renewable": 24,
+      "minUsage": false,
+      "prepaid": false,
+      "newCustomer": true,
+      "advertised1000": 12.9,
+      "energy": null,
+      "allIn": null,
+      "delivery": null,
+      "deliveryMonthly": null,
+      "deliveryStated": null,
+      "deliverySource": null,
+      "base": null,
+      "oneTimeFees": 0,
+      "dailyFees": 0,
+      "monthlyCredit": 0,
+      "credits": [],
+      "creditsListed": [],
+      "creditApplied": false,
+      "validation": "stale",
+      "labelValidation": "match",
+      "labelMatch": "stale",
+      "priceChecked": false,
+      "labelAdvertised1000": 13.1,
+      "labelFailure": null,
+      "inferredTdu": false,
+      "labelDate": null,
+      "labelAgeDays": null,
+      "labelStale": false,
+      "factsUrl": "https://signup.budgetpowertx.com/Home/EFL?productId=35646&Promo=",
+      "enrollUrl": "https://signup.budgetpowertx.com/Home/index?ProductCode=RN36000486&Promo=PTC",
+      "feesCredits": "",
+      "bills": {
+        "500": null,
+        "600": null,
+        "700": null,
+        "800": null,
+        "900": null,
+        "1000": null,
+        "1100": null,
+        "1200": null,
+        "1300": null,
+        "1400": null,
+        "1500": null,
+        "1600": null,
+        "1700": null,
+        "1800": null,
+        "1900": null,
+        "2000": null
+      },
+      "standard": {
+        "schema_version": 1,
+        "energy": {
+          "centsPerKwh": 6.121,
+          "allInCentsPerKwh": null,
+          "parts": [
+            {
+              "label": "Fixed Energy Charge",
+              "amount": 6.121,
+              "unit": "cents_per_kwh"
+            }
+          ]
+        },
+        "baseMonthlyUsd": 0,
+        "delivery": {
+          "perKwhCents": 6.533,
+          "monthlyUsd": 4.9,
+          "stated": true,
+          "inferred": false
+        },
+        "credits": [],
+        "fees": {
+          "oneTimeUsd": [],
+          "dailyPerDayUsd": []
+        },
+        "timeOfUse": false,
+        "timeOfUseRule": null,
+        "tiered": false,
+        "tierRule": null,
+        "termMonths": 36,
+        "termRule": "Contract Term 36 months",
+        "termSource": "label",
+        "rateType": "fixed",
+        "rateTypeRule": "Type of Product Fixed Rate Product Contract Term 36 months",
+        "rateTypeSource": "label",
+        "exitFee": {
+          "amountUsd": 200,
+          "rule": "Yes, $200.00",
+          "source": "label",
+          "kind": "flat",
+          "perMonthUsd": null,
+          "maxUsd": 200,
+          "termMonths": 36,
+          "display": "$200.00"
+        },
+        "renewablePct": 23.8,
+        "renewableRule": "Renewable Content This product is 23.8% renewable.",
+        "renewableSource": "label",
+        "prepaid": false,
+        "prepaidRule": null,
+        "deposit": {
+          "required": null,
+          "amountUsd": null,
+          "rule": null
+        },
+        "newCustomerOnly": true,
+        "newCustomerRule": null,
+        "minimumUsage": {
+          "flagged": false,
+          "thresholdKwh": null,
+          "thresholdInclusive": false,
+          "feeUsd": null,
+          "rule": null,
+          "display": "Not stated"
+        },
+        "averages": {
+          "kwh500": 13.6,
+          "kwh1000": 13.1,
+          "kwh2000": 12.9
+        },
+        "source": {
+          "label_id": "88d9c392aae2",
+          "efl_url": "https://signup.budgetpowertx.com/Home/EFL?productId=35587",
+          "pdf_date": "2026-12-16",
+          "label_source": "pdf",
+          "pages": {
+            "charges": 1,
+            "credits": null,
+            "fees": 1,
+            "terms": 1
+          }
+        }
+      },
+      "deepStatus": "unverified",
+      "deepVerified": false,
+      "deepReasons": [
+        {
+          "code": "label_stale",
+          "label": "Fact sheet no longer matches the listing",
+          "detail": "The fact sheet no longer matches the current listing price."
+        }
+      ],
+      "deepValidation": {
+        "status": "unverified",
+        "reasons": [
+          {
+            "code": "label_stale",
+            "detail": "The fact sheet no longer matches the current listing price."
+          }
+        ],
+        "averages": [],
+        "secondRead": {
+          "method": "unavailable",
+          "status": "unavailable",
+          "mismatchedFields": [],
+          "detail": "The fact sheet no longer matches the current listing price."
+        },
+        "date": {
+          "labelDate": "2026-12-16",
+          "ageDays": null,
+          "current": false
+        },
+        "advertised": {
+          "price": 13.1,
+          "implied": null,
+          "labelValidation": null
+        }
+      },
+      "estimateBills": {
+        "500": null,
+        "600": null,
+        "700": null,
+        "800": null,
+        "900": null,
+        "1000": null,
+        "1100": null,
+        "1200": null,
+        "1300": null,
+        "1400": null,
+        "1500": null,
+        "1600": null,
+        "1700": null,
+        "1800": null,
+        "1900": null,
+        "2000": null
+      },
+      "householdBills": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "householdYear": null,
+      "hasCredit": false,
+      "creditKnown": false,
+      "noExitFee": false
+    },
+    {
       "planKey": "38a213c217e5",
       "rep": "PRONTO POWER",
       "name": "Pronto Fall 2026",
@@ -113686,6 +114211,223 @@
         },
         "advertised": {
           "price": 12.6,
+          "implied": null,
+          "labelValidation": null
+        }
+      },
+      "estimateBills": {
+        "500": null,
+        "600": null,
+        "700": null,
+        "800": null,
+        "900": null,
+        "1000": null,
+        "1100": null,
+        "1200": null,
+        "1300": null,
+        "1400": null,
+        "1500": null,
+        "1600": null,
+        "1700": null,
+        "1800": null,
+        "1900": null,
+        "2000": null
+      },
+      "householdBills": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "householdYear": null,
+      "hasCredit": false,
+      "creditKnown": false,
+      "noExitFee": false
+    },
+    {
+      "planKey": "5d3b12adc763",
+      "rep": "CHARIOT ENERGY",
+      "name": "Bright Nights 12",
+      "tduSlug": "oncor",
+      "fixed": true,
+      "tou": true,
+      "term": 12,
+      "renewable": 100,
+      "minUsage": false,
+      "prepaid": false,
+      "newCustomer": true,
+      "advertised1000": 12.2,
+      "energy": null,
+      "allIn": null,
+      "delivery": null,
+      "deliveryMonthly": null,
+      "deliveryStated": null,
+      "deliverySource": null,
+      "base": null,
+      "oneTimeFees": 0,
+      "dailyFees": 0,
+      "monthlyCredit": 0,
+      "credits": [],
+      "creditsListed": [],
+      "creditApplied": false,
+      "validation": "stale",
+      "labelValidation": "time_of_use",
+      "labelMatch": "stale",
+      "priceChecked": false,
+      "labelAdvertised1000": 12.3,
+      "labelFailure": null,
+      "inferredTdu": false,
+      "labelDate": null,
+      "labelAgeDays": null,
+      "labelStale": false,
+      "factsUrl": "https://signup.chariotenergy.com//Home/EFl?productId=49033",
+      "enrollUrl": "https://signup.chariotenergy.com//Home/index?ProductCode=RNR12002706&Promo=GqAtunAVIGY=",
+      "feesCredits": "",
+      "bills": {
+        "500": null,
+        "600": null,
+        "700": null,
+        "800": null,
+        "900": null,
+        "1000": null,
+        "1100": null,
+        "1200": null,
+        "1300": null,
+        "1400": null,
+        "1500": null,
+        "1600": null,
+        "1700": null,
+        "1800": null,
+        "1900": null,
+        "2000": null
+      },
+      "standard": {
+        "schema_version": 1,
+        "energy": {
+          "centsPerKwh": null,
+          "allInCentsPerKwh": null,
+          "parts": [
+            {
+              "label": "Chariot Energy Daytime Energy Charge",
+              "amount": 6.25,
+              "unit": "cents_per_kwh"
+            },
+            {
+              "label": "Chariot Energy Bright Nights Energy Charge",
+              "amount": 0,
+              "unit": "cents_per_kwh"
+            }
+          ]
+        },
+        "baseMonthlyUsd": 9.95,
+        "delivery": {
+          "perKwhCents": 6.8673,
+          "monthlyUsd": 4.06,
+          "stated": true,
+          "inferred": false
+        },
+        "credits": [],
+        "fees": {
+          "oneTimeUsd": [],
+          "dailyPerDayUsd": []
+        },
+        "timeOfUse": true,
+        "timeOfUseRule": null,
+        "tiered": false,
+        "tierRule": null,
+        "termMonths": 12,
+        "termRule": "Contract Term 12 months Disclosure Chart",
+        "termSource": "label",
+        "rateType": "fixed",
+        "rateTypeRule": "Type of Product Fixed Rate Contract Term 12 months",
+        "rateTypeSource": "label",
+        "exitFee": {
+          "amountUsd": 15,
+          "rule": "Yes, $15.00 multiplied by the number of months remaining on the term of your contract, determined at the time of termination.",
+          "source": "label",
+          "kind": "per_month",
+          "perMonthUsd": 15,
+          "maxUsd": 180,
+          "termMonths": 12,
+          "display": "$15 for each month left (up to $180)"
+        },
+        "renewablePct": 100,
+        "renewableRule": "Renewable Content This product is 100% renewable.",
+        "renewableSource": "label",
+        "prepaid": false,
+        "prepaidRule": null,
+        "deposit": {
+          "required": null,
+          "amountUsd": null,
+          "rule": null
+        },
+        "newCustomerOnly": true,
+        "newCustomerRule": null,
+        "minimumUsage": {
+          "flagged": false,
+          "thresholdKwh": null,
+          "thresholdInclusive": false,
+          "feeUsd": null,
+          "rule": null,
+          "display": "Not stated"
+        },
+        "averages": {
+          "kwh500": 13.7,
+          "kwh1000": 12.3,
+          "kwh2000": 11.6
+        },
+        "source": {
+          "label_id": "24c8b10088a1",
+          "efl_url": "https://signup.chariotenergy.com//Home/EFl?productId=48940",
+          "pdf_date": "2026-12-15",
+          "label_source": "pdf",
+          "pages": {
+            "charges": 1,
+            "credits": null,
+            "fees": 1,
+            "terms": 1
+          }
+        }
+      },
+      "deepStatus": "unverified",
+      "deepVerified": false,
+      "deepReasons": [
+        {
+          "code": "label_stale",
+          "label": "Fact sheet no longer matches the listing",
+          "detail": "The fact sheet no longer matches the current listing price."
+        }
+      ],
+      "deepValidation": {
+        "status": "unverified",
+        "reasons": [
+          {
+            "code": "label_stale",
+            "detail": "The fact sheet no longer matches the current listing price."
+          }
+        ],
+        "averages": [],
+        "secondRead": {
+          "method": "unavailable",
+          "status": "unavailable",
+          "mismatchedFields": [],
+          "detail": "The fact sheet no longer matches the current listing price."
+        },
+        "date": {
+          "labelDate": "2026-12-15",
+          "ageDays": null,
+          "current": false
+        },
+        "advertised": {
+          "price": 12.3,
           "implied": null,
           "labelValidation": null
         }
@@ -125328,43 +126070,43 @@
       "noExitFee": false
     },
     {
-      "planKey": "80dd487e6382",
-      "rep": "CHARIOT ENERGY",
-      "name": "Bright Nights 6",
-      "tduSlug": "oncor",
+      "planKey": "bd9693d131be",
+      "rep": "Budget Power",
+      "name": "No Gimmicks 12",
+      "tduSlug": "aep-north",
       "fixed": true,
-      "tou": true,
-      "term": 6,
-      "renewable": 100,
+      "tou": false,
+      "term": 12,
+      "renewable": 24,
       "minUsage": false,
       "prepaid": false,
       "newCustomer": true,
-      "advertised1000": 11.6,
+      "advertised1000": 11.1,
       "energy": null,
       "allIn": null,
-      "delivery": 6.8673,
-      "deliveryMonthly": 4.06,
-      "deliveryStated": 6.8673,
-      "deliverySource": "stated",
-      "base": 9.95,
+      "delivery": null,
+      "deliveryMonthly": null,
+      "deliveryStated": null,
+      "deliverySource": null,
+      "base": null,
       "oneTimeFees": 0,
       "dailyFees": 0,
       "monthlyCredit": 0,
       "credits": [],
       "creditsListed": [],
       "creditApplied": false,
-      "validation": "time_of_use",
-      "labelValidation": "time_of_use",
-      "labelMatch": "current",
+      "validation": "stale",
+      "labelValidation": "match",
+      "labelMatch": "stale",
       "priceChecked": false,
-      "labelAdvertised1000": 11.6,
+      "labelAdvertised1000": 11.8,
       "labelFailure": null,
       "inferredTdu": false,
-      "labelDate": "2026-12-11",
-      "labelAgeDays": 10,
+      "labelDate": null,
+      "labelAgeDays": null,
       "labelStale": false,
-      "factsUrl": "https://signup.chariotenergy.com//Home/EFl?productId=48935",
-      "enrollUrl": "https://signup.chariotenergy.com//Home/index?ProductCode=RNR06000898&Promo=GqAtunAVIGY=",
+      "factsUrl": "https://signup.budgetpowertx.com/Home/EFL?productId=35502&Promo=",
+      "enrollUrl": "https://signup.budgetpowertx.com/Home/index?ProductCode=RN12000012&Promo=PTC",
       "feesCredits": "",
       "bills": {
         "500": null,
@@ -125387,25 +126129,20 @@
       "standard": {
         "schema_version": 1,
         "energy": {
-          "centsPerKwh": null,
+          "centsPerKwh": 5.679,
           "allInCentsPerKwh": null,
           "parts": [
             {
-              "label": "Chariot Energy Daytime Energy Charge",
-              "amount": 5.17,
-              "unit": "cents_per_kwh"
-            },
-            {
-              "label": "Chariot Energy Bright Nights Energy Charge",
-              "amount": 0,
+              "label": "Fixed Energy Charge",
+              "amount": 5.679,
               "unit": "cents_per_kwh"
             }
           ]
         },
-        "baseMonthlyUsd": 9.95,
+        "baseMonthlyUsd": 0,
         "delivery": {
-          "perKwhCents": 6.8673,
-          "monthlyUsd": 4.06,
+          "perKwhCents": 5.751,
+          "monthlyUsd": 3.24,
           "stated": true,
           "inferred": false
         },
@@ -125414,28 +126151,28 @@
           "oneTimeUsd": [],
           "dailyPerDayUsd": []
         },
-        "timeOfUse": true,
+        "timeOfUse": false,
         "timeOfUseRule": null,
         "tiered": false,
         "tierRule": null,
-        "termMonths": 6,
-        "termRule": "Contract Term 6 months Disclosure Chart",
+        "termMonths": 12,
+        "termRule": "Contract Term 12 months",
         "termSource": "label",
         "rateType": "fixed",
-        "rateTypeRule": "Type of Product Fixed Rate Contract Term 6 months",
+        "rateTypeRule": "Type of Product Fixed Rate Product Contract Term 12 months",
         "rateTypeSource": "label",
         "exitFee": {
-          "amountUsd": 15,
-          "rule": "Yes, $15.00 multiplied by the number of months remaining on the term of your contract, determined at the time of termination.",
+          "amountUsd": 100,
+          "rule": "Yes, $100.00",
           "source": "label",
-          "kind": "per_month",
-          "perMonthUsd": 15,
-          "maxUsd": 90,
-          "termMonths": 6,
-          "display": "$15 for each month left (up to $90)"
+          "kind": "flat",
+          "perMonthUsd": null,
+          "maxUsd": 100,
+          "termMonths": 12,
+          "display": "$100.00"
         },
-        "renewablePct": 100,
-        "renewableRule": "Renewable Content This product is 100% renewable.",
+        "renewablePct": 23.8,
+        "renewableRule": "Renewable Content This product is 23.8% renewable.",
         "renewableSource": "label",
         "prepaid": false,
         "prepaidRule": null,
@@ -125455,14 +126192,14 @@
           "display": "Not stated"
         },
         "averages": {
-          "kwh500": 13,
-          "kwh1000": 11.6,
-          "kwh2000": 10.9
+          "kwh500": 12.1,
+          "kwh1000": 11.8,
+          "kwh2000": 11.6
         },
         "source": {
-          "label_id": "8b775102b614",
-          "efl_url": "https://signup.chariotenergy.com//Home/EFl?productId=48935",
-          "pdf_date": "2026-12-11",
+          "label_id": "2493d3c676ca",
+          "efl_url": "https://signup.budgetpowertx.com/Home/EFL?productId=35205&Promo=",
+          "pdf_date": "2026-09-30",
           "label_source": "pdf",
           "pages": {
             "charges": 1,
@@ -125476,63 +126213,35 @@
       "deepVerified": false,
       "deepReasons": [
         {
-          "code": "time_of_use",
-          "label": "Time-of-use rates (no single rate)",
-          "detail": "The label is time-of-use, so no single energy rate describes the bill."
+          "code": "label_stale",
+          "label": "Fact sheet no longer matches the listing",
+          "detail": "The fact sheet no longer matches the current listing price."
         }
       ],
       "deepValidation": {
         "status": "unverified",
         "reasons": [
           {
-            "code": "time_of_use",
-            "detail": "The label is time-of-use, so no single energy rate describes the bill."
+            "code": "label_stale",
+            "detail": "The fact sheet no longer matches the current listing price."
           }
         ],
-        "averages": [
-          {
-            "usageKwh": 500,
-            "stated": 13,
-            "computedNoCredit": null,
-            "computedWithCredit": null,
-            "diff": null,
-            "pass": null,
-            "usedCredit": false
-          },
-          {
-            "usageKwh": 1000,
-            "stated": 11.6,
-            "computedNoCredit": null,
-            "computedWithCredit": null,
-            "diff": null,
-            "pass": null,
-            "usedCredit": false
-          },
-          {
-            "usageKwh": 2000,
-            "stated": 10.9,
-            "computedNoCredit": null,
-            "computedWithCredit": null,
-            "diff": null,
-            "pass": null,
-            "usedCredit": false
-          }
-        ],
+        "averages": [],
         "secondRead": {
-          "method": "pdftotext-fixed",
-          "status": "agree",
+          "method": "unavailable",
+          "status": "unavailable",
           "mismatchedFields": [],
-          "detail": null
+          "detail": "The fact sheet no longer matches the current listing price."
         },
         "date": {
-          "labelDate": "2026-12-11",
-          "ageDays": 5,
-          "current": true
+          "labelDate": "2026-09-30",
+          "ageDays": null,
+          "current": false
         },
         "advertised": {
-          "price": 11.6,
+          "price": 11.8,
           "implied": null,
-          "labelValidation": "time_of_use"
+          "labelValidation": null
         }
       },
       "estimateBills": {
@@ -125569,7 +126278,7 @@
       ],
       "householdYear": null,
       "hasCredit": false,
-      "creditKnown": true,
+      "creditKnown": false,
       "noExitFee": false
     },
     {
@@ -131873,6 +132582,212 @@
       "noExitFee": false
     },
     {
+      "planKey": "345cb65b3061",
+      "rep": "Budget Power",
+      "name": "Prime 12",
+      "tduSlug": "centerpoint-houston",
+      "fixed": true,
+      "tou": false,
+      "term": 12,
+      "renewable": 24,
+      "minUsage": true,
+      "prepaid": false,
+      "newCustomer": true,
+      "advertised1000": 6.1,
+      "energy": null,
+      "allIn": null,
+      "delivery": null,
+      "deliveryMonthly": null,
+      "deliveryStated": null,
+      "deliverySource": null,
+      "base": null,
+      "oneTimeFees": 0,
+      "dailyFees": 0,
+      "monthlyCredit": 0,
+      "credits": [],
+      "creditsListed": [],
+      "creditApplied": false,
+      "validation": null,
+      "labelValidation": null,
+      "labelMatch": "missing",
+      "priceChecked": false,
+      "labelAdvertised1000": null,
+      "labelFailure": null,
+      "inferredTdu": false,
+      "labelDate": null,
+      "labelAgeDays": null,
+      "labelStale": false,
+      "factsUrl": "https://signup.budgetpowertx.com/Home/EFL?productId=35606&Promo=",
+      "enrollUrl": "https://signup.budgetpowertx.com/Home/index?ProductCode=RN12001215&Promo=PTC",
+      "feesCredits": "If your usage exceeds 999 kWh in a billing cycle you will receive a bill credit of $125",
+      "bills": {
+        "500": null,
+        "600": null,
+        "700": null,
+        "800": null,
+        "900": null,
+        "1000": null,
+        "1100": null,
+        "1200": null,
+        "1300": null,
+        "1400": null,
+        "1500": null,
+        "1600": null,
+        "1700": null,
+        "1800": null,
+        "1900": null,
+        "2000": null
+      },
+      "standard": {
+        "schema_version": 1,
+        "energy": {
+          "centsPerKwh": null,
+          "allInCentsPerKwh": null,
+          "parts": []
+        },
+        "baseMonthlyUsd": null,
+        "delivery": {
+          "perKwhCents": null,
+          "monthlyUsd": null,
+          "stated": false,
+          "inferred": false
+        },
+        "credits": [],
+        "fees": {
+          "oneTimeUsd": [],
+          "dailyPerDayUsd": []
+        },
+        "timeOfUse": false,
+        "timeOfUseRule": null,
+        "tiered": false,
+        "tierRule": null,
+        "termMonths": 12,
+        "termRule": null,
+        "termSource": "listing",
+        "rateType": "fixed",
+        "rateTypeRule": null,
+        "rateTypeSource": "listing",
+        "exitFee": {
+          "amountUsd": 75,
+          "rule": null,
+          "source": "listing",
+          "kind": "flat",
+          "perMonthUsd": null,
+          "maxUsd": 75,
+          "termMonths": 12,
+          "display": "$75.00"
+        },
+        "renewablePct": 24,
+        "renewableRule": null,
+        "renewableSource": "listing",
+        "prepaid": false,
+        "prepaidRule": null,
+        "deposit": {
+          "required": null,
+          "amountUsd": null,
+          "rule": null
+        },
+        "newCustomerOnly": true,
+        "newCustomerRule": null,
+        "minimumUsage": {
+          "flagged": true,
+          "thresholdKwh": null,
+          "thresholdInclusive": false,
+          "feeUsd": null,
+          "rule": null,
+          "display": "Not stated"
+        },
+        "averages": {
+          "kwh500": null,
+          "kwh1000": null,
+          "kwh2000": null
+        },
+        "source": {
+          "label_id": "9567ba5a14c0",
+          "efl_url": "https://signup.budgetpowertx.com/Home/EFL?productId=35606&Promo=",
+          "pdf_date": null,
+          "label_source": null,
+          "pages": {
+            "charges": null,
+            "credits": null,
+            "fees": null,
+            "terms": null
+          }
+        }
+      },
+      "deepStatus": "unverified",
+      "deepVerified": false,
+      "deepReasons": [
+        {
+          "code": "label_unreadable",
+          "label": "Fact sheet could not be read",
+          "detail": "No fact sheet was read for this listing."
+        }
+      ],
+      "deepValidation": {
+        "status": "unverified",
+        "reasons": [
+          {
+            "code": "label_unreadable",
+            "detail": "No fact sheet was read for this listing."
+          }
+        ],
+        "averages": [],
+        "secondRead": {
+          "method": "unavailable",
+          "status": "unavailable",
+          "mismatchedFields": [],
+          "detail": "No fact sheet was read for this listing."
+        },
+        "date": {
+          "labelDate": null,
+          "ageDays": null,
+          "current": false
+        },
+        "advertised": {
+          "price": 6.1,
+          "implied": null,
+          "labelValidation": null
+        }
+      },
+      "estimateBills": {
+        "500": null,
+        "600": null,
+        "700": null,
+        "800": null,
+        "900": null,
+        "1000": null,
+        "1100": null,
+        "1200": null,
+        "1300": null,
+        "1400": null,
+        "1500": null,
+        "1600": null,
+        "1700": null,
+        "1800": null,
+        "1900": null,
+        "2000": null
+      },
+      "householdBills": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "householdYear": null,
+      "hasCredit": false,
+      "creditKnown": false,
+      "noExitFee": false
+    },
+    {
       "planKey": "0b1bc25f968c",
       "rep": "Texans Choice Power LLC",
       "name": "Texas Instant 12",
@@ -132386,6 +133301,223 @@
       "householdYear": 2381.72,
       "hasCredit": true,
       "creditKnown": true,
+      "noExitFee": false
+    },
+    {
+      "planKey": "a01429789a53",
+      "rep": "CHARIOT ENERGY",
+      "name": "Bright Nights 24",
+      "tduSlug": "centerpoint-houston",
+      "fixed": true,
+      "tou": true,
+      "term": 24,
+      "renewable": 100,
+      "minUsage": false,
+      "prepaid": false,
+      "newCustomer": true,
+      "advertised1000": 12.9,
+      "energy": null,
+      "allIn": null,
+      "delivery": null,
+      "deliveryMonthly": null,
+      "deliveryStated": null,
+      "deliverySource": null,
+      "base": null,
+      "oneTimeFees": 0,
+      "dailyFees": 0,
+      "monthlyCredit": 0,
+      "credits": [],
+      "creditsListed": [],
+      "creditApplied": false,
+      "validation": "stale",
+      "labelValidation": "time_of_use",
+      "labelMatch": "stale",
+      "priceChecked": false,
+      "labelAdvertised1000": 13,
+      "labelFailure": null,
+      "inferredTdu": false,
+      "labelDate": null,
+      "labelAgeDays": null,
+      "labelStale": false,
+      "factsUrl": "https://signup.chariotenergy.com//Home/EFl?productId=49035",
+      "enrollUrl": "https://signup.chariotenergy.com//Home/index?ProductCode=RNR24001668&Promo=GqAtunAVIGY=",
+      "feesCredits": "",
+      "bills": {
+        "500": null,
+        "600": null,
+        "700": null,
+        "800": null,
+        "900": null,
+        "1000": null,
+        "1100": null,
+        "1200": null,
+        "1300": null,
+        "1400": null,
+        "1500": null,
+        "1600": null,
+        "1700": null,
+        "1800": null,
+        "1900": null,
+        "2000": null
+      },
+      "standard": {
+        "schema_version": 1,
+        "energy": {
+          "centsPerKwh": null,
+          "allInCentsPerKwh": null,
+          "parts": [
+            {
+              "label": "Chariot Energy Daytime Energy Charge",
+              "amount": 7.67,
+              "unit": "cents_per_kwh"
+            },
+            {
+              "label": "Chariot Energy Bright Nights Energy Charge",
+              "amount": 0,
+              "unit": "cents_per_kwh"
+            }
+          ]
+        },
+        "baseMonthlyUsd": 9.95,
+        "delivery": {
+          "perKwhCents": 6.5611,
+          "monthlyUsd": 4.9,
+          "stated": true,
+          "inferred": false
+        },
+        "credits": [],
+        "fees": {
+          "oneTimeUsd": [],
+          "dailyPerDayUsd": []
+        },
+        "timeOfUse": true,
+        "timeOfUseRule": null,
+        "tiered": false,
+        "tierRule": null,
+        "termMonths": 24,
+        "termRule": "Contract Term 24 months Disclosure Chart",
+        "termSource": "label",
+        "rateType": "fixed",
+        "rateTypeRule": "Type of Product Fixed Rate Contract Term 24 months",
+        "rateTypeSource": "label",
+        "exitFee": {
+          "amountUsd": 15,
+          "rule": "Yes, $15.00 multiplied by the number of months remaining on the term of your contract, determined at the time of termination.",
+          "source": "label",
+          "kind": "per_month",
+          "perMonthUsd": 15,
+          "maxUsd": 360,
+          "termMonths": 24,
+          "display": "$15 for each month left (up to $360)"
+        },
+        "renewablePct": 100,
+        "renewableRule": "Renewable Content This product is 100% renewable.",
+        "renewableSource": "label",
+        "prepaid": false,
+        "prepaidRule": null,
+        "deposit": {
+          "required": null,
+          "amountUsd": null,
+          "rule": null
+        },
+        "newCustomerOnly": true,
+        "newCustomerRule": null,
+        "minimumUsage": {
+          "flagged": false,
+          "thresholdKwh": null,
+          "thresholdInclusive": false,
+          "feeUsd": null,
+          "rule": null,
+          "display": "Not stated"
+        },
+        "averages": {
+          "kwh500": 14.5,
+          "kwh1000": 13,
+          "kwh2000": 12.3
+        },
+        "source": {
+          "label_id": "d30edfca4305",
+          "efl_url": "https://signup.chariotenergy.com//Home/EFl?productId=48860",
+          "pdf_date": "2026-12-10",
+          "label_source": "pdf",
+          "pages": {
+            "charges": 1,
+            "credits": null,
+            "fees": 1,
+            "terms": 1
+          }
+        }
+      },
+      "deepStatus": "unverified",
+      "deepVerified": false,
+      "deepReasons": [
+        {
+          "code": "label_stale",
+          "label": "Fact sheet no longer matches the listing",
+          "detail": "The fact sheet no longer matches the current listing price."
+        }
+      ],
+      "deepValidation": {
+        "status": "unverified",
+        "reasons": [
+          {
+            "code": "label_stale",
+            "detail": "The fact sheet no longer matches the current listing price."
+          }
+        ],
+        "averages": [],
+        "secondRead": {
+          "method": "unavailable",
+          "status": "unavailable",
+          "mismatchedFields": [],
+          "detail": "The fact sheet no longer matches the current listing price."
+        },
+        "date": {
+          "labelDate": "2026-12-10",
+          "ageDays": null,
+          "current": false
+        },
+        "advertised": {
+          "price": 13,
+          "implied": null,
+          "labelValidation": null
+        }
+      },
+      "estimateBills": {
+        "500": null,
+        "600": null,
+        "700": null,
+        "800": null,
+        "900": null,
+        "1000": null,
+        "1100": null,
+        "1200": null,
+        "1300": null,
+        "1400": null,
+        "1500": null,
+        "1600": null,
+        "1700": null,
+        "1800": null,
+        "1900": null,
+        "2000": null
+      },
+      "householdBills": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "householdYear": null,
+      "hasCredit": false,
+      "creditKnown": false,
       "noExitFee": false
     },
     {
@@ -150094,251 +151226,6 @@
         98.97
       ],
       "householdYear": 2200.68,
-      "hasCredit": false,
-      "creditKnown": true,
-      "noExitFee": false
-    },
-    {
-      "planKey": "38c6d14bd148",
-      "rep": "CHARIOT ENERGY",
-      "name": "Bright Nights 12",
-      "tduSlug": "tnmp",
-      "fixed": true,
-      "tou": true,
-      "term": 12,
-      "renewable": 100,
-      "minUsage": false,
-      "prepaid": false,
-      "newCustomer": true,
-      "advertised1000": 13.8,
-      "energy": null,
-      "allIn": null,
-      "delivery": 7.771,
-      "deliveryMonthly": 7.56,
-      "deliveryStated": 7.771,
-      "deliverySource": "stated",
-      "base": 9.95,
-      "oneTimeFees": 0,
-      "dailyFees": 0,
-      "monthlyCredit": 0,
-      "credits": [],
-      "creditsListed": [],
-      "creditApplied": false,
-      "validation": "time_of_use",
-      "labelValidation": "time_of_use",
-      "labelMatch": "current",
-      "priceChecked": false,
-      "labelAdvertised1000": 13.8,
-      "labelFailure": null,
-      "inferredTdu": false,
-      "labelDate": "2026-12-16",
-      "labelAgeDays": 5,
-      "labelStale": false,
-      "factsUrl": "https://signup.chariotenergy.com//Home/EFl?productId=48988",
-      "enrollUrl": "https://signup.chariotenergy.com//Home/index?ProductCode=RNR12003362&Promo=GqAtunAVIGY=",
-      "feesCredits": "",
-      "bills": {
-        "500": null,
-        "600": null,
-        "700": null,
-        "800": null,
-        "900": null,
-        "1000": null,
-        "1100": null,
-        "1200": null,
-        "1300": null,
-        "1400": null,
-        "1500": null,
-        "1600": null,
-        "1700": null,
-        "1800": null,
-        "1900": null,
-        "2000": null
-      },
-      "standard": {
-        "schema_version": 1,
-        "energy": {
-          "centsPerKwh": null,
-          "allInCentsPerKwh": null,
-          "parts": [
-            {
-              "label": "Chariot Energy Daytime Energy Charge",
-              "amount": 6.63,
-              "unit": "cents_per_kwh"
-            },
-            {
-              "label": "Chariot Energy Bright Nights Energy Charge",
-              "amount": 0,
-              "unit": "cents_per_kwh"
-            }
-          ]
-        },
-        "baseMonthlyUsd": 9.95,
-        "delivery": {
-          "perKwhCents": 7.771,
-          "monthlyUsd": 7.56,
-          "stated": true,
-          "inferred": false
-        },
-        "credits": [],
-        "fees": {
-          "oneTimeUsd": [],
-          "dailyPerDayUsd": []
-        },
-        "timeOfUse": true,
-        "timeOfUseRule": null,
-        "tiered": false,
-        "tierRule": null,
-        "termMonths": 12,
-        "termRule": "Contract Term 12 months Disclosure Chart",
-        "termSource": "label",
-        "rateType": "fixed",
-        "rateTypeRule": "Type of Product Fixed Rate Contract Term 12 months",
-        "rateTypeSource": "label",
-        "exitFee": {
-          "amountUsd": 15,
-          "rule": "Yes, $15.00 multiplied by the number of months remaining on the term of your contract, determined at the time of termination.",
-          "source": "label",
-          "kind": "per_month",
-          "perMonthUsd": 15,
-          "maxUsd": 180,
-          "termMonths": 12,
-          "display": "$15 for each month left (up to $180)"
-        },
-        "renewablePct": 100,
-        "renewableRule": "Renewable Content This product is 100% renewable.",
-        "renewableSource": "label",
-        "prepaid": false,
-        "prepaidRule": null,
-        "deposit": {
-          "required": null,
-          "amountUsd": null,
-          "rule": null
-        },
-        "newCustomerOnly": true,
-        "newCustomerRule": null,
-        "minimumUsage": {
-          "flagged": false,
-          "thresholdKwh": null,
-          "thresholdInclusive": false,
-          "feeUsd": null,
-          "rule": null,
-          "display": "Not stated"
-        },
-        "averages": {
-          "kwh500": 15.6,
-          "kwh1000": 13.8,
-          "kwh2000": 13
-        },
-        "source": {
-          "label_id": "a9efdfa20638",
-          "efl_url": "https://signup.chariotenergy.com//Home/EFl?productId=48988",
-          "pdf_date": "2026-12-16",
-          "label_source": "pdf",
-          "pages": {
-            "charges": 1,
-            "credits": null,
-            "fees": 1,
-            "terms": 1
-          }
-        }
-      },
-      "deepStatus": "unverified",
-      "deepVerified": false,
-      "deepReasons": [
-        {
-          "code": "time_of_use",
-          "label": "Time-of-use rates (no single rate)",
-          "detail": "The label is time-of-use, so no single energy rate describes the bill."
-        }
-      ],
-      "deepValidation": {
-        "status": "unverified",
-        "reasons": [
-          {
-            "code": "time_of_use",
-            "detail": "The label is time-of-use, so no single energy rate describes the bill."
-          }
-        ],
-        "averages": [
-          {
-            "usageKwh": 500,
-            "stated": 15.6,
-            "computedNoCredit": null,
-            "computedWithCredit": null,
-            "diff": null,
-            "pass": null,
-            "usedCredit": false
-          },
-          {
-            "usageKwh": 1000,
-            "stated": 13.8,
-            "computedNoCredit": null,
-            "computedWithCredit": null,
-            "diff": null,
-            "pass": null,
-            "usedCredit": false
-          },
-          {
-            "usageKwh": 2000,
-            "stated": 13,
-            "computedNoCredit": null,
-            "computedWithCredit": null,
-            "diff": null,
-            "pass": null,
-            "usedCredit": false
-          }
-        ],
-        "secondRead": {
-          "method": "pdftotext-fixed",
-          "status": "agree",
-          "mismatchedFields": [],
-          "detail": null
-        },
-        "date": {
-          "labelDate": "2026-12-16",
-          "ageDays": 0,
-          "current": true
-        },
-        "advertised": {
-          "price": 13.8,
-          "implied": null,
-          "labelValidation": "time_of_use"
-        }
-      },
-      "estimateBills": {
-        "500": null,
-        "600": null,
-        "700": null,
-        "800": null,
-        "900": null,
-        "1000": null,
-        "1100": null,
-        "1200": null,
-        "1300": null,
-        "1400": null,
-        "1500": null,
-        "1600": null,
-        "1700": null,
-        "1800": null,
-        "1900": null,
-        "2000": null
-      },
-      "householdBills": [
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null
-      ],
-      "householdYear": null,
       "hasCredit": false,
       "creditKnown": true,
       "noExitFee": false
@@ -185036,251 +185923,6 @@
       "noExitFee": false
     },
     {
-      "planKey": "a01429789a53",
-      "rep": "CHARIOT ENERGY",
-      "name": "Bright Nights 24",
-      "tduSlug": "centerpoint-houston",
-      "fixed": true,
-      "tou": true,
-      "term": 24,
-      "renewable": 100,
-      "minUsage": false,
-      "prepaid": false,
-      "newCustomer": true,
-      "advertised1000": 13,
-      "energy": null,
-      "allIn": null,
-      "delivery": 6.5611,
-      "deliveryMonthly": 4.9,
-      "deliveryStated": 6.5611,
-      "deliverySource": "stated",
-      "base": 9.95,
-      "oneTimeFees": 0,
-      "dailyFees": 0,
-      "monthlyCredit": 0,
-      "credits": [],
-      "creditsListed": [],
-      "creditApplied": false,
-      "validation": "time_of_use",
-      "labelValidation": "time_of_use",
-      "labelMatch": "current",
-      "priceChecked": false,
-      "labelAdvertised1000": 13,
-      "labelFailure": null,
-      "inferredTdu": false,
-      "labelDate": "2026-12-10",
-      "labelAgeDays": 11,
-      "labelStale": false,
-      "factsUrl": "https://signup.chariotenergy.com//Home/EFl?productId=48860",
-      "enrollUrl": "https://signup.chariotenergy.com//Home/index?ProductCode=RNR24001668&Promo=GqAtunAVIGY=",
-      "feesCredits": "",
-      "bills": {
-        "500": null,
-        "600": null,
-        "700": null,
-        "800": null,
-        "900": null,
-        "1000": null,
-        "1100": null,
-        "1200": null,
-        "1300": null,
-        "1400": null,
-        "1500": null,
-        "1600": null,
-        "1700": null,
-        "1800": null,
-        "1900": null,
-        "2000": null
-      },
-      "standard": {
-        "schema_version": 1,
-        "energy": {
-          "centsPerKwh": null,
-          "allInCentsPerKwh": null,
-          "parts": [
-            {
-              "label": "Chariot Energy Daytime Energy Charge",
-              "amount": 7.67,
-              "unit": "cents_per_kwh"
-            },
-            {
-              "label": "Chariot Energy Bright Nights Energy Charge",
-              "amount": 0,
-              "unit": "cents_per_kwh"
-            }
-          ]
-        },
-        "baseMonthlyUsd": 9.95,
-        "delivery": {
-          "perKwhCents": 6.5611,
-          "monthlyUsd": 4.9,
-          "stated": true,
-          "inferred": false
-        },
-        "credits": [],
-        "fees": {
-          "oneTimeUsd": [],
-          "dailyPerDayUsd": []
-        },
-        "timeOfUse": true,
-        "timeOfUseRule": null,
-        "tiered": false,
-        "tierRule": null,
-        "termMonths": 24,
-        "termRule": "Contract Term 24 months Disclosure Chart",
-        "termSource": "label",
-        "rateType": "fixed",
-        "rateTypeRule": "Type of Product Fixed Rate Contract Term 24 months",
-        "rateTypeSource": "label",
-        "exitFee": {
-          "amountUsd": 15,
-          "rule": "Yes, $15.00 multiplied by the number of months remaining on the term of your contract, determined at the time of termination.",
-          "source": "label",
-          "kind": "per_month",
-          "perMonthUsd": 15,
-          "maxUsd": 360,
-          "termMonths": 24,
-          "display": "$15 for each month left (up to $360)"
-        },
-        "renewablePct": 100,
-        "renewableRule": "Renewable Content This product is 100% renewable.",
-        "renewableSource": "label",
-        "prepaid": false,
-        "prepaidRule": null,
-        "deposit": {
-          "required": null,
-          "amountUsd": null,
-          "rule": null
-        },
-        "newCustomerOnly": true,
-        "newCustomerRule": null,
-        "minimumUsage": {
-          "flagged": false,
-          "thresholdKwh": null,
-          "thresholdInclusive": false,
-          "feeUsd": null,
-          "rule": null,
-          "display": "Not stated"
-        },
-        "averages": {
-          "kwh500": 14.5,
-          "kwh1000": 13,
-          "kwh2000": 12.3
-        },
-        "source": {
-          "label_id": "d30edfca4305",
-          "efl_url": "https://signup.chariotenergy.com//Home/EFl?productId=48860",
-          "pdf_date": "2026-12-10",
-          "label_source": "pdf",
-          "pages": {
-            "charges": 1,
-            "credits": null,
-            "fees": 1,
-            "terms": 1
-          }
-        }
-      },
-      "deepStatus": "unverified",
-      "deepVerified": false,
-      "deepReasons": [
-        {
-          "code": "time_of_use",
-          "label": "Time-of-use rates (no single rate)",
-          "detail": "The label is time-of-use, so no single energy rate describes the bill."
-        }
-      ],
-      "deepValidation": {
-        "status": "unverified",
-        "reasons": [
-          {
-            "code": "time_of_use",
-            "detail": "The label is time-of-use, so no single energy rate describes the bill."
-          }
-        ],
-        "averages": [
-          {
-            "usageKwh": 500,
-            "stated": 14.5,
-            "computedNoCredit": null,
-            "computedWithCredit": null,
-            "diff": null,
-            "pass": null,
-            "usedCredit": false
-          },
-          {
-            "usageKwh": 1000,
-            "stated": 13,
-            "computedNoCredit": null,
-            "computedWithCredit": null,
-            "diff": null,
-            "pass": null,
-            "usedCredit": false
-          },
-          {
-            "usageKwh": 2000,
-            "stated": 12.3,
-            "computedNoCredit": null,
-            "computedWithCredit": null,
-            "diff": null,
-            "pass": null,
-            "usedCredit": false
-          }
-        ],
-        "secondRead": {
-          "method": "pdftotext-fixed",
-          "status": "agree",
-          "mismatchedFields": [],
-          "detail": null
-        },
-        "date": {
-          "labelDate": "2026-12-10",
-          "ageDays": 6,
-          "current": true
-        },
-        "advertised": {
-          "price": 13,
-          "implied": null,
-          "labelValidation": "time_of_use"
-        }
-      },
-      "estimateBills": {
-        "500": null,
-        "600": null,
-        "700": null,
-        "800": null,
-        "900": null,
-        "1000": null,
-        "1100": null,
-        "1200": null,
-        "1300": null,
-        "1400": null,
-        "1500": null,
-        "1600": null,
-        "1700": null,
-        "1800": null,
-        "1900": null,
-        "2000": null
-      },
-      "householdBills": [
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null
-      ],
-      "householdYear": null,
-      "hasCredit": false,
-      "creditKnown": true,
-      "noExitFee": false
-    },
-    {
       "planKey": "e5dce5fd8d0a",
       "rep": "AE TEXAS",
       "name": "Smart Secure 36",
@@ -198245,260 +198887,6 @@
       "noExitFee": false
     },
     {
-      "planKey": "6f0b74acc375",
-      "rep": "AP GAS & ELECTRIC (TX) LLC",
-      "name": "SimpleSaver 12",
-      "tduSlug": "centerpoint-houston",
-      "fixed": true,
-      "tou": false,
-      "term": 12,
-      "renewable": 6,
-      "minUsage": true,
-      "prepaid": false,
-      "newCustomer": true,
-      "advertised1000": 6.3,
-      "energy": 11.749,
-      "allIn": null,
-      "delivery": 6.5611,
-      "deliveryMonthly": 4.9,
-      "deliveryStated": 6.5611,
-      "deliverySource": "stated",
-      "base": 0,
-      "oneTimeFees": 0,
-      "dailyFees": 0,
-      "monthlyCredit": 0,
-      "credits": [
-        {
-          "amountUsd": 125,
-          "thresholdKwh": 1000,
-          "thresholdStrict": false
-        }
-      ],
-      "creditsListed": [
-        {
-          "amountUsd": 125,
-          "thresholdKwh": 1000,
-          "thresholdStrict": false
-        }
-      ],
-      "creditApplied": true,
-      "validation": "match_with_credit",
-      "labelValidation": "match_with_credit",
-      "labelMatch": "current",
-      "priceChecked": true,
-      "labelAdvertised1000": 6.3,
-      "labelFailure": null,
-      "inferredTdu": false,
-      "labelDate": "2026-12-16",
-      "labelAgeDays": 5,
-      "labelStale": false,
-      "factsUrl": "https://artemis-api.apge.com/api/v1/document?documentId=73&offerCode=SRBBUC_CTP_NA_NA_RES_F125M_SD0_T12_NEW",
-      "enrollUrl": "https://www.apge.com/enroll#/offer?offerCode=SRBBUC_CTP_NA_NA_RES_F125M_SD0_T12_NEW&deploymentName=TX%20State%20Rate%20Board",
-      "feesCredits": "$125 bill credit when usage is at least 1000 kWh for the next 12 months.",
-      "bills": {
-        "500": 96.45,
-        "600": 114.76,
-        "700": 133.07,
-        "800": 151.38,
-        "900": 169.69,
-        "1000": 63,
-        "1100": 81.31,
-        "1200": 99.62,
-        "1300": 117.93,
-        "1400": 136.24,
-        "1500": 154.55,
-        "1600": 172.86,
-        "1700": 191.17,
-        "1800": 209.48,
-        "1900": 227.79,
-        "2000": 246.1
-      },
-      "standard": {
-        "schema_version": 1,
-        "energy": {
-          "centsPerKwh": 11.749,
-          "allInCentsPerKwh": null,
-          "parts": [
-            {
-              "label": "1) Energy Rate (¢) per kWh",
-              "amount": 11.749,
-              "unit": "cents_per_kwh"
-            }
-          ]
-        },
-        "baseMonthlyUsd": 0,
-        "delivery": {
-          "perKwhCents": 6.5611,
-          "monthlyUsd": 4.9,
-          "stated": true,
-          "inferred": false
-        },
-        "credits": [
-          {
-            "kind": "usage",
-            "amountUsd": 125,
-            "thresholdKwh": 1000,
-            "thresholdStrict": false,
-            "frequency": "per_cycle",
-            "rule": "4) $125 credit when usage is >= 1,000 kWh in a billing cycle",
-            "whenPaid": "Each billing cycle",
-            "cancels": null,
-            "page": 1,
-            "display": "$125 bill credit when you use 1,000 kWh or more each billing cycle"
-          }
-        ],
-        "fees": {
-          "oneTimeUsd": [],
-          "dailyPerDayUsd": []
-        },
-        "timeOfUse": false,
-        "timeOfUseRule": null,
-        "tiered": false,
-        "tierRule": null,
-        "termMonths": 12,
-        "termRule": "Contract Term 12 months Yes; $150.00",
-        "termSource": "label",
-        "rateType": "fixed",
-        "rateTypeRule": "Type of Product Fixed Rate Contract Term 12 months",
-        "rateTypeSource": "label",
-        "exitFee": {
-          "amountUsd": 150,
-          "rule": "Yes; $150.00",
-          "source": "label",
-          "kind": "flat",
-          "perMonthUsd": null,
-          "maxUsd": 150,
-          "termMonths": 12,
-          "display": "$150.00"
-        },
-        "renewablePct": 5.85,
-        "renewableRule": "Renewable Content This product is 5.85 % renewable.",
-        "renewableSource": "label",
-        "prepaid": false,
-        "prepaidRule": null,
-        "deposit": {
-          "required": null,
-          "amountUsd": null,
-          "rule": null
-        },
-        "newCustomerOnly": true,
-        "newCustomerRule": null,
-        "minimumUsage": {
-          "flagged": true,
-          "thresholdKwh": null,
-          "thresholdInclusive": false,
-          "feeUsd": null,
-          "rule": null,
-          "display": "Not stated"
-        },
-        "averages": {
-          "kwh500": 19.3,
-          "kwh1000": 6.3,
-          "kwh2000": 12.3
-        },
-        "source": {
-          "label_id": "e50cbb20a9dc",
-          "efl_url": "https://artemis-api.apge.com/api/v1/document?documentId=73&offerCode=SRBBUC_CTP_NA_NA_RES_F125M_SD0_T12_NEW",
-          "pdf_date": "2026-12-16",
-          "label_source": "pdf",
-          "pages": {
-            "charges": 1,
-            "credits": 1,
-            "fees": 1,
-            "terms": 1
-          }
-        }
-      },
-      "deepStatus": "verified",
-      "deepVerified": true,
-      "deepReasons": [],
-      "deepValidation": {
-        "status": "verified",
-        "reasons": [],
-        "averages": [
-          {
-            "usageKwh": 500,
-            "stated": 19.3,
-            "computedNoCredit": 19.29,
-            "computedWithCredit": 19.29,
-            "diff": 0.01,
-            "pass": true,
-            "usedCredit": false
-          },
-          {
-            "usageKwh": 1000,
-            "stated": 6.3,
-            "computedNoCredit": 18.8,
-            "computedWithCredit": 6.3,
-            "diff": 0,
-            "pass": true,
-            "usedCredit": true
-          },
-          {
-            "usageKwh": 2000,
-            "stated": 12.3,
-            "computedNoCredit": 18.555,
-            "computedWithCredit": 12.305,
-            "diff": 0.005,
-            "pass": true,
-            "usedCredit": true
-          }
-        ],
-        "secondRead": {
-          "method": "pdftotext-fixed",
-          "status": "agree",
-          "mismatchedFields": [],
-          "detail": null
-        },
-        "date": {
-          "labelDate": "2026-12-16",
-          "ageDays": 0,
-          "current": true
-        },
-        "advertised": {
-          "price": 6.3,
-          "implied": 18.800099999999997,
-          "labelValidation": "match_with_credit"
-        }
-      },
-      "estimateBills": {
-        "500": 96.45,
-        "600": 114.76,
-        "700": 133.07,
-        "800": 151.38,
-        "900": 169.69,
-        "1000": 63,
-        "1100": 81.31,
-        "1200": 99.62,
-        "1300": 117.93,
-        "1400": 136.24,
-        "1500": 154.55,
-        "1600": 172.86,
-        "1700": 191.17,
-        "1800": 209.48,
-        "1900": 227.79,
-        "2000": 246.1
-      },
-      "householdBills": [
-        62.58,
-        120.44,
-        103.04,
-        156.32,
-        124.65,
-        89.55,
-        215.52,
-        286.75,
-        381.78,
-        323.37,
-        185.25,
-        120.25
-      ],
-      "householdYear": 2169.5,
-      "hasCredit": true,
-      "creditKnown": true,
-      "noExitFee": false
-    },
-    {
       "planKey": "45a73f18d22d",
       "rep": "SOUTHERN FEDERAL POWER LLC",
       "name": "Variable Advantage",
@@ -204054,218 +204442,6 @@
       "householdYear": 1844.42,
       "hasCredit": false,
       "creditKnown": true,
-      "noExitFee": false
-    },
-    {
-      "planKey": "ccf21541f41e",
-      "rep": "Budget Power",
-      "name": "No Gimmicks 18",
-      "tduSlug": "centerpoint-houston",
-      "fixed": true,
-      "tou": false,
-      "term": 18,
-      "renewable": 24,
-      "minUsage": false,
-      "prepaid": false,
-      "newCustomer": true,
-      "advertised1000": 12,
-      "energy": null,
-      "allIn": null,
-      "delivery": null,
-      "deliveryMonthly": null,
-      "deliveryStated": null,
-      "deliverySource": null,
-      "base": null,
-      "oneTimeFees": 0,
-      "dailyFees": 0,
-      "monthlyCredit": 0,
-      "credits": [],
-      "creditsListed": [],
-      "creditApplied": false,
-      "validation": "stale",
-      "labelValidation": "match",
-      "labelMatch": "stale",
-      "priceChecked": false,
-      "labelAdvertised1000": 12.1,
-      "labelFailure": null,
-      "inferredTdu": false,
-      "labelDate": null,
-      "labelAgeDays": null,
-      "labelStale": false,
-      "factsUrl": "https://signup.budgetpowertx.com/Home/EFL?productId=35629&Promo=",
-      "enrollUrl": "https://signup.budgetpowertx.com/Home/index?ProductCode=RN18000613&Promo=PTC",
-      "feesCredits": "",
-      "bills": {
-        "500": null,
-        "600": null,
-        "700": null,
-        "800": null,
-        "900": null,
-        "1000": null,
-        "1100": null,
-        "1200": null,
-        "1300": null,
-        "1400": null,
-        "1500": null,
-        "1600": null,
-        "1700": null,
-        "1800": null,
-        "1900": null,
-        "2000": null
-      },
-      "standard": {
-        "schema_version": 1,
-        "energy": {
-          "centsPerKwh": 5.121,
-          "allInCentsPerKwh": null,
-          "parts": [
-            {
-              "label": "Fixed Energy Charge",
-              "amount": 5.121,
-              "unit": "cents_per_kwh"
-            }
-          ]
-        },
-        "baseMonthlyUsd": 0,
-        "delivery": {
-          "perKwhCents": 6.533,
-          "monthlyUsd": 4.9,
-          "stated": true,
-          "inferred": false
-        },
-        "credits": [],
-        "fees": {
-          "oneTimeUsd": [],
-          "dailyPerDayUsd": []
-        },
-        "timeOfUse": false,
-        "timeOfUseRule": null,
-        "tiered": false,
-        "tierRule": null,
-        "termMonths": 18,
-        "termRule": "Contract Term 18 months",
-        "termSource": "label",
-        "rateType": "fixed",
-        "rateTypeRule": "Type of Product Fixed Rate Product Contract Term 18 months",
-        "rateTypeSource": "label",
-        "exitFee": {
-          "amountUsd": 125,
-          "rule": "Yes, $125.00",
-          "source": "label",
-          "kind": "flat",
-          "perMonthUsd": null,
-          "maxUsd": 125,
-          "termMonths": 18,
-          "display": "$125.00"
-        },
-        "renewablePct": 23.8,
-        "renewableRule": "Renewable Content This product is 23.8% renewable.",
-        "renewableSource": "label",
-        "prepaid": false,
-        "prepaidRule": null,
-        "deposit": {
-          "required": null,
-          "amountUsd": null,
-          "rule": null
-        },
-        "newCustomerOnly": true,
-        "newCustomerRule": null,
-        "minimumUsage": {
-          "flagged": false,
-          "thresholdKwh": null,
-          "thresholdInclusive": false,
-          "feeUsd": null,
-          "rule": null,
-          "display": "Not stated"
-        },
-        "averages": {
-          "kwh500": 12.6,
-          "kwh1000": 12.1,
-          "kwh2000": 11.9
-        },
-        "source": {
-          "label_id": "64996809be24",
-          "efl_url": "https://signup.budgetpowertx.com/Home/EFL?productId=35573&Promo=",
-          "pdf_date": "2026-12-14",
-          "label_source": "pdf",
-          "pages": {
-            "charges": 1,
-            "credits": null,
-            "fees": 1,
-            "terms": 1
-          }
-        }
-      },
-      "deepStatus": "unverified",
-      "deepVerified": false,
-      "deepReasons": [
-        {
-          "code": "label_stale",
-          "label": "Fact sheet no longer matches the listing",
-          "detail": "The fact sheet no longer matches the current listing price."
-        }
-      ],
-      "deepValidation": {
-        "status": "unverified",
-        "reasons": [
-          {
-            "code": "label_stale",
-            "detail": "The fact sheet no longer matches the current listing price."
-          }
-        ],
-        "averages": [],
-        "secondRead": {
-          "method": "unavailable",
-          "status": "unavailable",
-          "mismatchedFields": [],
-          "detail": "The fact sheet no longer matches the current listing price."
-        },
-        "date": {
-          "labelDate": "2026-12-14",
-          "ageDays": null,
-          "current": false
-        },
-        "advertised": {
-          "price": 12.1,
-          "implied": null,
-          "labelValidation": null
-        }
-      },
-      "estimateBills": {
-        "500": null,
-        "600": null,
-        "700": null,
-        "800": null,
-        "900": null,
-        "1000": null,
-        "1100": null,
-        "1200": null,
-        "1300": null,
-        "1400": null,
-        "1500": null,
-        "1600": null,
-        "1700": null,
-        "1800": null,
-        "1900": null,
-        "2000": null
-      },
-      "householdBills": [
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null
-      ],
-      "householdYear": null,
-      "hasCredit": false,
-      "creditKnown": false,
       "noExitFee": false
     },
     {
@@ -215608,6 +215784,223 @@
       "noExitFee": false
     },
     {
+      "planKey": "38c6d14bd148",
+      "rep": "CHARIOT ENERGY",
+      "name": "Bright Nights 12",
+      "tduSlug": "tnmp",
+      "fixed": true,
+      "tou": true,
+      "term": 12,
+      "renewable": 100,
+      "minUsage": false,
+      "prepaid": false,
+      "newCustomer": true,
+      "advertised1000": 13.7,
+      "energy": null,
+      "allIn": null,
+      "delivery": null,
+      "deliveryMonthly": null,
+      "deliveryStated": null,
+      "deliverySource": null,
+      "base": null,
+      "oneTimeFees": 0,
+      "dailyFees": 0,
+      "monthlyCredit": 0,
+      "credits": [],
+      "creditsListed": [],
+      "creditApplied": false,
+      "validation": "stale",
+      "labelValidation": "time_of_use",
+      "labelMatch": "stale",
+      "priceChecked": false,
+      "labelAdvertised1000": 13.8,
+      "labelFailure": null,
+      "inferredTdu": false,
+      "labelDate": null,
+      "labelAgeDays": null,
+      "labelStale": false,
+      "factsUrl": "https://signup.chariotenergy.com//Home/EFl?productId=48988",
+      "enrollUrl": "https://signup.chariotenergy.com//Home/index?ProductCode=RNR12003362&Promo=GqAtunAVIGY=",
+      "feesCredits": "",
+      "bills": {
+        "500": null,
+        "600": null,
+        "700": null,
+        "800": null,
+        "900": null,
+        "1000": null,
+        "1100": null,
+        "1200": null,
+        "1300": null,
+        "1400": null,
+        "1500": null,
+        "1600": null,
+        "1700": null,
+        "1800": null,
+        "1900": null,
+        "2000": null
+      },
+      "standard": {
+        "schema_version": 1,
+        "energy": {
+          "centsPerKwh": null,
+          "allInCentsPerKwh": null,
+          "parts": [
+            {
+              "label": "Chariot Energy Daytime Energy Charge",
+              "amount": 6.63,
+              "unit": "cents_per_kwh"
+            },
+            {
+              "label": "Chariot Energy Bright Nights Energy Charge",
+              "amount": 0,
+              "unit": "cents_per_kwh"
+            }
+          ]
+        },
+        "baseMonthlyUsd": 9.95,
+        "delivery": {
+          "perKwhCents": 7.771,
+          "monthlyUsd": 7.56,
+          "stated": true,
+          "inferred": false
+        },
+        "credits": [],
+        "fees": {
+          "oneTimeUsd": [],
+          "dailyPerDayUsd": []
+        },
+        "timeOfUse": true,
+        "timeOfUseRule": null,
+        "tiered": false,
+        "tierRule": null,
+        "termMonths": 12,
+        "termRule": "Contract Term 12 months Disclosure Chart",
+        "termSource": "label",
+        "rateType": "fixed",
+        "rateTypeRule": "Type of Product Fixed Rate Contract Term 12 months",
+        "rateTypeSource": "label",
+        "exitFee": {
+          "amountUsd": 15,
+          "rule": "Yes, $15.00 multiplied by the number of months remaining on the term of your contract, determined at the time of termination.",
+          "source": "label",
+          "kind": "per_month",
+          "perMonthUsd": 15,
+          "maxUsd": 180,
+          "termMonths": 12,
+          "display": "$15 for each month left (up to $180)"
+        },
+        "renewablePct": 100,
+        "renewableRule": "Renewable Content This product is 100% renewable.",
+        "renewableSource": "label",
+        "prepaid": false,
+        "prepaidRule": null,
+        "deposit": {
+          "required": null,
+          "amountUsd": null,
+          "rule": null
+        },
+        "newCustomerOnly": true,
+        "newCustomerRule": null,
+        "minimumUsage": {
+          "flagged": false,
+          "thresholdKwh": null,
+          "thresholdInclusive": false,
+          "feeUsd": null,
+          "rule": null,
+          "display": "Not stated"
+        },
+        "averages": {
+          "kwh500": 15.6,
+          "kwh1000": 13.8,
+          "kwh2000": 13
+        },
+        "source": {
+          "label_id": "a9efdfa20638",
+          "efl_url": "https://signup.chariotenergy.com//Home/EFl?productId=48988",
+          "pdf_date": "2026-12-16",
+          "label_source": "pdf",
+          "pages": {
+            "charges": 1,
+            "credits": null,
+            "fees": 1,
+            "terms": 1
+          }
+        }
+      },
+      "deepStatus": "unverified",
+      "deepVerified": false,
+      "deepReasons": [
+        {
+          "code": "label_stale",
+          "label": "Fact sheet no longer matches the listing",
+          "detail": "The fact sheet no longer matches the current listing price."
+        }
+      ],
+      "deepValidation": {
+        "status": "unverified",
+        "reasons": [
+          {
+            "code": "label_stale",
+            "detail": "The fact sheet no longer matches the current listing price."
+          }
+        ],
+        "averages": [],
+        "secondRead": {
+          "method": "unavailable",
+          "status": "unavailable",
+          "mismatchedFields": [],
+          "detail": "The fact sheet no longer matches the current listing price."
+        },
+        "date": {
+          "labelDate": "2026-12-16",
+          "ageDays": null,
+          "current": false
+        },
+        "advertised": {
+          "price": 13.8,
+          "implied": null,
+          "labelValidation": null
+        }
+      },
+      "estimateBills": {
+        "500": null,
+        "600": null,
+        "700": null,
+        "800": null,
+        "900": null,
+        "1000": null,
+        "1100": null,
+        "1200": null,
+        "1300": null,
+        "1400": null,
+        "1500": null,
+        "1600": null,
+        "1700": null,
+        "1800": null,
+        "1900": null,
+        "2000": null
+      },
+      "householdBills": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "householdYear": null,
+      "hasCredit": false,
+      "creditKnown": false,
+      "noExitFee": false
+    },
+    {
       "planKey": "f272670c9cc9",
       "rep": "BKV Energy",
       "name": "Daisy 4",
@@ -223984,10 +224377,10 @@
   "kwhPerSqftMonth": 0.63,
   "usageSource": "EIA Texas average month shape (August about 1.8× April); Texas Electricity Examiner home-size table (Dec 2026); 0.63 kWh per sq ft per month. Estimate only.",
   "validationReport": {
-    "total": 941,
-    "verified": 438,
+    "total": 944,
+    "verified": 435,
     "allIn": 5,
-    "failed": 498,
+    "failed": 504,
     "reasons": [
       {
         "code": "label_old",
@@ -224007,7 +224400,7 @@
       {
         "code": "time_of_use",
         "label": "Time-of-use rates (no single rate)",
-        "count": 37
+        "count": 31
       },
       {
         "code": "label_unreadable",
@@ -224027,7 +224420,7 @@
       {
         "code": "label_stale",
         "label": "Fact sheet no longer matches the listing",
-        "count": 137
+        "count": 149
       }
     ],
     "secondRead": {
