@@ -4583,7 +4583,7 @@
       "estimate": {
         "kind": "free_nights",
         "uncertain": true,
-        "note": "Estimate: free in Bright Nights 11 PM–6 AM. Assumes 29.2% of use is free (even hourly use; label assumes 35%).",
+        "note": "Estimate: free in Bright Nights 11 PM–6 AM. This is our guess: 29.2% free from an even 24-hour clock, not the label's own assumption (the label assumes 35%). A real home's use may differ.",
         "paidCentsPerKwh": 7.11,
         "freeSharePct": 29.166666666666668,
         "labelSharePct": 35
@@ -9145,7 +9145,7 @@
       "estimate": {
         "kind": "free_day_hours",
         "uncertain": true,
-        "note": "Estimate: free in Day Hours 9 AM–4 PM. Assumes 29.2% of use is free (even hourly use; label assumes 33%). One-time $49.99 fee spread over 12 months.",
+        "note": "Estimate: free in Day Hours 9 AM–4 PM. This is our guess: 29.2% free from an even 24-hour clock, not the label's own assumption (the label assumes 33%). A real home's use may differ. One-time $49.99 fee spread over 12 months.",
         "paidCentsPerKwh": 4.6,
         "freeSharePct": 29.166666666666668,
         "labelSharePct": 33
@@ -11057,7 +11057,7 @@
       "estimate": {
         "kind": "free_nights",
         "uncertain": true,
-        "note": "Estimate: free in Bright Nights 11 PM–6 AM. Assumes 29.2% of use is free (even hourly use; label assumes 35%).",
+        "note": "Estimate: free in Bright Nights 11 PM–6 AM. This is our guess: 29.2% free from an even 24-hour clock, not the label's own assumption (the label assumes 35%). A real home's use may differ.",
         "paidCentsPerKwh": 6.59,
         "freeSharePct": 29.166666666666668,
         "labelSharePct": 35
@@ -14847,7 +14847,7 @@
       "estimate": {
         "kind": "free_nights",
         "uncertain": true,
-        "note": "Estimate: free in Bright Nights 11 PM–6 AM. Assumes 29.2% of use is free (even hourly use; label assumes 35%).",
+        "note": "Estimate: free in Bright Nights 11 PM–6 AM. This is our guess: 29.2% free from an even 24-hour clock, not the label's own assumption (the label assumes 35%). A real home's use may differ.",
         "paidCentsPerKwh": 5.51,
         "freeSharePct": 29.166666666666668,
         "labelSharePct": 35
@@ -19887,7 +19887,7 @@
       "estimate": {
         "kind": "free_nights",
         "uncertain": true,
-        "note": "Estimate: free in Bright Nights 11 PM–6 AM. Assumes 29.2% of use is free (even hourly use; label assumes 35%).",
+        "note": "Estimate: free in Bright Nights 11 PM–6 AM. This is our guess: 29.2% free from an even 24-hour clock, not the label's own assumption (the label assumes 35%). A real home's use may differ.",
         "paidCentsPerKwh": 8.36,
         "freeSharePct": 29.166666666666668,
         "labelSharePct": 35
@@ -24884,7 +24884,7 @@
       "estimate": {
         "kind": "free_nights",
         "uncertain": true,
-        "note": "Estimate: free in Bright Nights 11 PM–6 AM. Assumes 29.2% of use is free (even hourly use; label assumes 35%).",
+        "note": "Estimate: free in Bright Nights 11 PM–6 AM. This is our guess: 29.2% free from an even 24-hour clock, not the label's own assumption (the label assumes 35%). A real home's use may differ.",
         "paidCentsPerKwh": 7.72,
         "freeSharePct": 29.166666666666668,
         "labelSharePct": 35
@@ -26558,7 +26558,7 @@
       "estimate": {
         "kind": "free_day_hours",
         "uncertain": true,
-        "note": "Estimate: free in Day Hours 9 AM–4 PM. Assumes 29.2% of use is free (even hourly use; label assumes 33%). One-time $49.99 fee spread over 12 months.",
+        "note": "Estimate: free in Day Hours 9 AM–4 PM. This is our guess: 29.2% free from an even 24-hour clock, not the label's own assumption (the label assumes 33%). A real home's use may differ. One-time $49.99 fee spread over 12 months.",
         "paidCentsPerKwh": 3.6,
         "freeSharePct": 29.166666666666668,
         "labelSharePct": 33
@@ -30365,7 +30365,7 @@
       "estimate": {
         "kind": "free_day_hours",
         "uncertain": true,
-        "note": "Estimate: free in Day Hours 9 AM–4 PM. Assumes 29.2% of use is free (even hourly use; label assumes 33%). One-time $49.99 fee spread over 12 months.",
+        "note": "Estimate: free in Day Hours 9 AM–4 PM. This is our guess: 29.2% free from an even 24-hour clock, not the label's own assumption (the label assumes 33%). A real home's use may differ. One-time $49.99 fee spread over 12 months.",
         "paidCentsPerKwh": 3.6,
         "freeSharePct": 29.166666666666668,
         "labelSharePct": 33
@@ -30876,7 +30876,7 @@
       "estimate": {
         "kind": "free_day_hours",
         "uncertain": true,
-        "note": "Estimate: free in Day Hours 9 AM–4 PM. Assumes 29.2% of use is free (even hourly use; label assumes 33%). One-time $49.99 fee spread over 12 months.",
+        "note": "Estimate: free in Day Hours 9 AM–4 PM. This is our guess: 29.2% free from an even 24-hour clock, not the label's own assumption (the label assumes 33%). A real home's use may differ. One-time $49.99 fee spread over 12 months.",
         "paidCentsPerKwh": 3.4,
         "freeSharePct": 29.166666666666668,
         "labelSharePct": 33
@@ -36632,7 +36632,7 @@
       "estimate": {
         "kind": "free_day_hours",
         "uncertain": true,
-        "note": "Estimate: free in Day Hours 9 AM–4 PM. Assumes 29.2% of use is free (even hourly use; label assumes 33%). One-time $49.99 fee spread over 12 months.",
+        "note": "Estimate: free in Day Hours 9 AM–4 PM. This is our guess: 29.2% free from an even 24-hour clock, not the label's own assumption (the label assumes 33%). A real home's use may differ. One-time $49.99 fee spread over 12 months.",
         "paidCentsPerKwh": 4.6,
         "freeSharePct": 29.166666666666668,
         "labelSharePct": 33
@@ -55714,7 +55714,7 @@
       "estimate": {
         "kind": "free_day_hours",
         "uncertain": true,
-        "note": "Estimate: free in Day Hours 9 AM–4 PM. Assumes 29.2% of use is free (even hourly use; label assumes 33%). One-time $49.99 fee spread over 12 months.",
+        "note": "Estimate: free in Day Hours 9 AM–4 PM. This is our guess: 29.2% free from an even 24-hour clock, not the label's own assumption (the label assumes 33%). A real home's use may differ. One-time $49.99 fee spread over 12 months.",
         "paidCentsPerKwh": 4.2,
         "freeSharePct": 29.166666666666668,
         "labelSharePct": 33
@@ -56482,7 +56482,7 @@
       "estimate": {
         "kind": "free_day_hours",
         "uncertain": true,
-        "note": "Estimate: free in Day Hours 9 AM–4 PM. Assumes 29.2% of use is free (even hourly use; label assumes 33%). One-time $49.99 fee spread over 12 months.",
+        "note": "Estimate: free in Day Hours 9 AM–4 PM. This is our guess: 29.2% free from an even 24-hour clock, not the label's own assumption (the label assumes 33%). A real home's use may differ. One-time $49.99 fee spread over 12 months.",
         "paidCentsPerKwh": 4.4,
         "freeSharePct": 29.166666666666668,
         "labelSharePct": 33
@@ -63689,7 +63689,7 @@
       "estimate": {
         "kind": "free_nights",
         "uncertain": true,
-        "note": "Estimate: free in Bright Nights 11 PM–6 AM. Assumes 29.2% of use is free (even hourly use; label assumes 35%).",
+        "note": "Estimate: free in Bright Nights 11 PM–6 AM. This is our guess: 29.2% free from an even 24-hour clock, not the label's own assumption (the label assumes 35%). A real home's use may differ.",
         "paidCentsPerKwh": 5.02,
         "freeSharePct": 29.166666666666668,
         "labelSharePct": 35
@@ -66524,7 +66524,7 @@
       "estimate": {
         "kind": "free_day_hours",
         "uncertain": true,
-        "note": "Estimate: free in Day Hours 9 AM–4 PM. Assumes 29.2% of use is free (even hourly use; label assumes 33%). One-time $49.99 fee spread over 12 months.",
+        "note": "Estimate: free in Day Hours 9 AM–4 PM. This is our guess: 29.2% free from an even 24-hour clock, not the label's own assumption (the label assumes 33%). A real home's use may differ. One-time $49.99 fee spread over 12 months.",
         "paidCentsPerKwh": 4.9,
         "freeSharePct": 29.166666666666668,
         "labelSharePct": 33
@@ -71572,7 +71572,7 @@
       "estimate": {
         "kind": "free_nights",
         "uncertain": true,
-        "note": "Estimate: free in Bright Nights 11 PM–6 AM. Assumes 29.2% of use is free (even hourly use; label assumes 35%).",
+        "note": "Estimate: free in Bright Nights 11 PM–6 AM. This is our guess: 29.2% free from an even 24-hour clock, not the label's own assumption (the label assumes 35%). A real home's use may differ.",
         "paidCentsPerKwh": 9.66,
         "freeSharePct": 29.166666666666668,
         "labelSharePct": 35
@@ -89645,7 +89645,7 @@
       "estimate": {
         "kind": "free_nights",
         "uncertain": true,
-        "note": "Estimate: free in Bright Nights 11 PM–6 AM. Assumes 29.2% of use is free (even hourly use; label assumes 35%).",
+        "note": "Estimate: free in Bright Nights 11 PM–6 AM. This is our guess: 29.2% free from an even 24-hour clock, not the label's own assumption (the label assumes 35%). A real home's use may differ.",
         "paidCentsPerKwh": 6.34,
         "freeSharePct": 29.166666666666668,
         "labelSharePct": 35
@@ -101105,7 +101105,7 @@
       "estimate": {
         "kind": "free_weekends",
         "uncertain": true,
-        "note": "Estimate: free in weekends all day Sat–Sun. Assumes 28.6% of use is free (even daily use; label assumes 30%).",
+        "note": "Estimate: free in weekends all day Sat–Sun. This is our guess: 28.6% free from an even 7-day clock, not the label's own assumption (the label assumes 30%). A real home's use may differ.",
         "paidCentsPerKwh": 11.5,
         "freeSharePct": 28.57142857142857,
         "labelSharePct": 30
@@ -107804,7 +107804,7 @@
       "estimate": {
         "kind": "free_day_hours",
         "uncertain": true,
-        "note": "Estimate: free in Day Hours 9 AM–4 PM. Assumes 29.2% of use is free (even hourly use; label assumes 33%). One-time $49.99 fee spread over 12 months.",
+        "note": "Estimate: free in Day Hours 9 AM–4 PM. This is our guess: 29.2% free from an even 24-hour clock, not the label's own assumption (the label assumes 33%). A real home's use may differ. One-time $49.99 fee spread over 12 months.",
         "paidCentsPerKwh": 4.2,
         "freeSharePct": 29.166666666666668,
         "labelSharePct": 33
@@ -115220,7 +115220,7 @@
       "estimate": {
         "kind": "free_nights",
         "uncertain": true,
-        "note": "Estimate: free in Bright Nights 11 PM–6 AM. Assumes 29.2% of use is free (even hourly use; label assumes 35%).",
+        "note": "Estimate: free in Bright Nights 11 PM–6 AM. This is our guess: 29.2% free from an even 24-hour clock, not the label's own assumption (the label assumes 35%). A real home's use may differ.",
         "paidCentsPerKwh": 6.09,
         "freeSharePct": 29.166666666666668,
         "labelSharePct": 35
@@ -124976,7 +124976,7 @@
       "estimate": {
         "kind": "free_nights",
         "uncertain": true,
-        "note": "Estimate: free in Bright Nights 11 PM–6 AM. Assumes 29.2% of use is free (even hourly use; label assumes 35%).",
+        "note": "Estimate: free in Bright Nights 11 PM–6 AM. This is our guess: 29.2% free from an even 24-hour clock, not the label's own assumption (the label assumes 35%). A real home's use may differ.",
         "paidCentsPerKwh": 6.89,
         "freeSharePct": 29.166666666666668,
         "labelSharePct": 35
@@ -130217,7 +130217,7 @@
       "estimate": {
         "kind": "free_day_hours",
         "uncertain": true,
-        "note": "Estimate: free in Day Hours 9 AM–4 PM. Assumes 29.2% of use is free (even hourly use; label assumes 33%). One-time $49.99 fee spread over 12 months.",
+        "note": "Estimate: free in Day Hours 9 AM–4 PM. This is our guess: 29.2% free from an even 24-hour clock, not the label's own assumption (the label assumes 33%). A real home's use may differ. One-time $49.99 fee spread over 12 months.",
         "paidCentsPerKwh": 3.6,
         "freeSharePct": 29.166666666666668,
         "labelSharePct": 33
@@ -130468,7 +130468,7 @@
       "estimate": {
         "kind": "free_day_hours",
         "uncertain": true,
-        "note": "Estimate: free in Day Hours 9 AM–4 PM. Assumes 29.2% of use is free (even hourly use; label assumes 33%). One-time $49.99 fee spread over 12 months.",
+        "note": "Estimate: free in Day Hours 9 AM–4 PM. This is our guess: 29.2% free from an even 24-hour clock, not the label's own assumption (the label assumes 33%). A real home's use may differ. One-time $49.99 fee spread over 12 months.",
         "paidCentsPerKwh": 4.7,
         "freeSharePct": 29.166666666666668,
         "labelSharePct": 33
@@ -134324,7 +134324,7 @@
       "estimate": {
         "kind": "free_nights",
         "uncertain": true,
-        "note": "Estimate: free in Bright Nights 11 PM–6 AM. Assumes 29.2% of use is free (even hourly use; label assumes 35%).",
+        "note": "Estimate: free in Bright Nights 11 PM–6 AM. This is our guess: 29.2% free from an even 24-hour clock, not the label's own assumption (the label assumes 35%). A real home's use may differ.",
         "paidCentsPerKwh": 7.51,
         "freeSharePct": 29.166666666666668,
         "labelSharePct": 35
@@ -136927,7 +136927,7 @@
       "estimate": {
         "kind": "free_day_hours",
         "uncertain": true,
-        "note": "Estimate: free in Day Hours 9 AM–4 PM. Assumes 29.2% of use is free (even hourly use; label assumes 33%). One-time $49.99 fee spread over 12 months.",
+        "note": "Estimate: free in Day Hours 9 AM–4 PM. This is our guess: 29.2% free from an even 24-hour clock, not the label's own assumption (the label assumes 33%). A real home's use may differ. One-time $49.99 fee spread over 12 months.",
         "paidCentsPerKwh": 3.5,
         "freeSharePct": 29.166666666666668,
         "labelSharePct": 33
@@ -138641,7 +138641,7 @@
       "estimate": {
         "kind": "free_nights",
         "uncertain": true,
-        "note": "Estimate: free in Bright Nights 11 PM–6 AM. Assumes 29.2% of use is free (even hourly use; label assumes 35%).",
+        "note": "Estimate: free in Bright Nights 11 PM–6 AM. This is our guess: 29.2% free from an even 24-hour clock, not the label's own assumption (the label assumes 35%). A real home's use may differ.",
         "paidCentsPerKwh": 7.75,
         "freeSharePct": 29.166666666666668,
         "labelSharePct": 35
@@ -142890,7 +142890,7 @@
       "estimate": {
         "kind": "free_nights",
         "uncertain": true,
-        "note": "Estimate: free in Bright Nights 11 PM–6 AM. Assumes 29.2% of use is free (even hourly use; label assumes 35%).",
+        "note": "Estimate: free in Bright Nights 11 PM–6 AM. This is our guess: 29.2% free from an even 24-hour clock, not the label's own assumption (the label assumes 35%). A real home's use may differ.",
         "paidCentsPerKwh": 5.26,
         "freeSharePct": 29.166666666666668,
         "labelSharePct": 35
@@ -150018,7 +150018,7 @@
       "estimate": {
         "kind": "free_day_hours",
         "uncertain": true,
-        "note": "Estimate: free in Day Hours 9 AM–4 PM. Assumes 29.2% of use is free (even hourly use; label assumes 33%). One-time $49.99 fee spread over 12 months.",
+        "note": "Estimate: free in Day Hours 9 AM–4 PM. This is our guess: 29.2% free from an even 24-hour clock, not the label's own assumption (the label assumes 33%). A real home's use may differ. One-time $49.99 fee spread over 12 months.",
         "paidCentsPerKwh": 3.6,
         "freeSharePct": 29.166666666666668,
         "labelSharePct": 33
@@ -151917,7 +151917,7 @@
       "estimate": {
         "kind": "free_nights",
         "uncertain": true,
-        "note": "Estimate: free in Bright Nights 11 PM–6 AM. Assumes 29.2% of use is free (even hourly use; label assumes 35%).",
+        "note": "Estimate: free in Bright Nights 11 PM–6 AM. This is our guess: 29.2% free from an even 24-hour clock, not the label's own assumption (the label assumes 35%). A real home's use may differ.",
         "paidCentsPerKwh": 7.86,
         "freeSharePct": 29.166666666666668,
         "labelSharePct": 35
@@ -163596,7 +163596,7 @@
       "estimate": {
         "kind": "free_nights",
         "uncertain": true,
-        "note": "Estimate: free in Bright Nights 11 PM–6 AM. Assumes 29.2% of use is free (even hourly use; label assumes 35%).",
+        "note": "Estimate: free in Bright Nights 11 PM–6 AM. This is our guess: 29.2% free from an even 24-hour clock, not the label's own assumption (the label assumes 35%). A real home's use may differ.",
         "paidCentsPerKwh": 6.12,
         "freeSharePct": 29.166666666666668,
         "labelSharePct": 35
@@ -170967,7 +170967,7 @@
       "estimate": {
         "kind": "free_nights",
         "uncertain": true,
-        "note": "Estimate: free in Bright Nights 11 PM–6 AM. Assumes 29.2% of use is free (even hourly use; label assumes 35%).",
+        "note": "Estimate: free in Bright Nights 11 PM–6 AM. This is our guess: 29.2% free from an even 24-hour clock, not the label's own assumption (the label assumes 35%). A real home's use may differ.",
         "paidCentsPerKwh": 7.96,
         "freeSharePct": 29.166666666666668,
         "labelSharePct": 35
@@ -171221,7 +171221,7 @@
       "estimate": {
         "kind": "free_weekends",
         "uncertain": true,
-        "note": "Estimate: free in weekends all day Sat–Sun. Assumes 28.6% of use is free (even daily use; label assumes 30%).",
+        "note": "Estimate: free in weekends all day Sat–Sun. This is our guess: 28.6% free from an even 7-day clock, not the label's own assumption (the label assumes 30%). A real home's use may differ.",
         "paidCentsPerKwh": 11.5,
         "freeSharePct": 28.57142857142857,
         "labelSharePct": 30
@@ -175282,7 +175282,7 @@
       "estimate": {
         "kind": "free_nights",
         "uncertain": true,
-        "note": "Estimate: free in Bright Nights 11 PM–6 AM. Assumes 29.2% of use is free (even hourly use; label assumes 35%).",
+        "note": "Estimate: free in Bright Nights 11 PM–6 AM. This is our guess: 29.2% free from an even 24-hour clock, not the label's own assumption (the label assumes 35%). A real home's use may differ.",
         "paidCentsPerKwh": 5.55,
         "freeSharePct": 29.166666666666668,
         "labelSharePct": 35
@@ -176222,7 +176222,7 @@
       "estimate": {
         "kind": "free_weekends",
         "uncertain": true,
-        "note": "Estimate: free in weekends all day Sat–Sun. Assumes 28.6% of use is free (even daily use; label assumes 30%).",
+        "note": "Estimate: free in weekends all day Sat–Sun. This is our guess: 28.6% free from an even 7-day clock, not the label's own assumption (the label assumes 30%). A real home's use may differ.",
         "paidCentsPerKwh": 10.7,
         "freeSharePct": 28.57142857142857,
         "labelSharePct": 30
@@ -179776,7 +179776,7 @@
       "estimate": {
         "kind": "free_day_hours",
         "uncertain": true,
-        "note": "Estimate: free in Day Hours 9 AM–4 PM. Assumes 29.2% of use is free (even hourly use; label assumes 33%). One-time $49.99 fee spread over 12 months.",
+        "note": "Estimate: free in Day Hours 9 AM–4 PM. This is our guess: 29.2% free from an even 24-hour clock, not the label's own assumption (the label assumes 33%). A real home's use may differ. One-time $49.99 fee spread over 12 months.",
         "paidCentsPerKwh": 4.9,
         "freeSharePct": 29.166666666666668,
         "labelSharePct": 33
@@ -180030,7 +180030,7 @@
       "estimate": {
         "kind": "free_nights",
         "uncertain": true,
-        "note": "Estimate: free in Bright Nights 11 PM–6 AM. Assumes 29.2% of use is free (even hourly use; label assumes 35%).",
+        "note": "Estimate: free in Bright Nights 11 PM–6 AM. This is our guess: 29.2% free from an even 24-hour clock, not the label's own assumption (the label assumes 35%). A real home's use may differ.",
         "paidCentsPerKwh": 5.44,
         "freeSharePct": 29.166666666666668,
         "labelSharePct": 35
@@ -188799,7 +188799,7 @@
       "estimate": {
         "kind": "free_day_hours",
         "uncertain": true,
-        "note": "Estimate: free in Day Hours 9 AM–4 PM. Assumes 29.2% of use is free (even hourly use; label assumes 33%). One-time $49.99 fee spread over 12 months.",
+        "note": "Estimate: free in Day Hours 9 AM–4 PM. This is our guess: 29.2% free from an even 24-hour clock, not the label's own assumption (the label assumes 33%). A real home's use may differ. One-time $49.99 fee spread over 12 months.",
         "paidCentsPerKwh": 4.1,
         "freeSharePct": 29.166666666666668,
         "labelSharePct": 33
@@ -190006,7 +190006,7 @@
       "estimate": {
         "kind": "free_nights",
         "uncertain": true,
-        "note": "Estimate: free in Bright Nights 11 PM–6 AM. Assumes 29.2% of use is free (even hourly use; label assumes 35%).",
+        "note": "Estimate: free in Bright Nights 11 PM–6 AM. This is our guess: 29.2% free from an even 24-hour clock, not the label's own assumption (the label assumes 35%). A real home's use may differ.",
         "paidCentsPerKwh": 8.13,
         "freeSharePct": 29.166666666666668,
         "labelSharePct": 35
@@ -191928,7 +191928,7 @@
       "estimate": {
         "kind": "free_nights",
         "uncertain": true,
-        "note": "Estimate: free in Bright Nights 11 PM–6 AM. Assumes 29.2% of use is free (even hourly use; label assumes 35%).",
+        "note": "Estimate: free in Bright Nights 11 PM–6 AM. This is our guess: 29.2% free from an even 24-hour clock, not the label's own assumption (the label assumes 35%). A real home's use may differ.",
         "paidCentsPerKwh": 7.4,
         "freeSharePct": 29.166666666666668,
         "labelSharePct": 35
@@ -208334,7 +208334,7 @@
       "estimate": {
         "kind": "free_nights",
         "uncertain": true,
-        "note": "Estimate: free in Bright Nights 11 PM–6 AM. Assumes 29.2% of use is free (even hourly use; label assumes 35%).",
+        "note": "Estimate: free in Bright Nights 11 PM–6 AM. This is our guess: 29.2% free from an even 24-hour clock, not the label's own assumption (the label assumes 35%). A real home's use may differ.",
         "paidCentsPerKwh": 6.67,
         "freeSharePct": 29.166666666666668,
         "labelSharePct": 35
@@ -220976,7 +220976,7 @@
       "estimate": {
         "kind": "free_weekends",
         "uncertain": true,
-        "note": "Estimate: free in weekends all day Sat–Sun. Assumes 28.6% of use is free (even daily use; label assumes 30%).",
+        "note": "Estimate: free in weekends all day Sat–Sun. This is our guess: 28.6% free from an even 7-day clock, not the label's own assumption (the label assumes 30%). A real home's use may differ.",
         "paidCentsPerKwh": 10.3,
         "freeSharePct": 28.57142857142857,
         "labelSharePct": 30
@@ -221230,7 +221230,7 @@
       "estimate": {
         "kind": "free_nights",
         "uncertain": true,
-        "note": "Estimate: free in Bright Nights 11 PM–6 AM. Assumes 29.2% of use is free (even hourly use; label assumes 35%).",
+        "note": "Estimate: free in Bright Nights 11 PM–6 AM. This is our guess: 29.2% free from an even 24-hour clock, not the label's own assumption (the label assumes 35%). A real home's use may differ.",
         "paidCentsPerKwh": 6.47,
         "freeSharePct": 29.166666666666668,
         "labelSharePct": 35
