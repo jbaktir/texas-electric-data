@@ -4,25 +4,25 @@
     "snapshotLabel": "Dec 23, 2026 · 12:48 AM CT",
     "priceAsOf": "2026-12-23T004816",
     "priceAsOfLabel": "Dec 23, 2026 · 12:48 AM CT",
-    "labelsAsOf": "2026-12-23T001506",
-    "labelsAsOfLabel": "Dec 23, 2026 · 12:15 AM CT",
+    "labelsAsOf": "2026-12-23T004816",
+    "labelsAsOfLabel": "Dec 23, 2026 · 12:48 AM CT",
     "total": 944,
-    "readable": 892,
-    "verified": 828,
-    "fixedVerified": 767,
+    "readable": 895,
+    "verified": 831,
+    "fixedVerified": 770,
     "allIn": 5,
     "mismatch": 2,
     "timeOfUse": 41,
     "tiered": 6,
     "noEnergy": 10,
-    "stale": 52,
+    "stale": 49,
     "ambiguous": 0,
     "unreadable": 0,
     "unverified": 0,
     "inferredTdu": 201,
-    "readablePct": 94,
+    "readablePct": 95,
     "sources": {
-      "pdf": 828,
+      "pdf": 831,
       "html": 0,
       "octopus": 29,
       "sitecore": 35
@@ -35,14 +35,14 @@
       "region": "Dallas–Fort Worth and North Texas",
       "deliveryCents": 6.8673,
       "monthlyUsd": 4.06,
-      "agreement": 86.2,
+      "agreement": 86.3,
       "plans": 170,
-      "verified": 152,
-      "fixedVerified": 140,
+      "verified": 153,
+      "fixedVerified": 141,
       "energyMin": 2.23,
-      "energyMedian": 5.79,
+      "energyMedian": 5.8,
       "energyMax": 12.3267,
-      "advertisedMedian": 13.05,
+      "advertisedMedian": 13,
       "coop": false
     },
     {
@@ -117,12 +117,12 @@
       "monthlyUsd": 2.5,
       "agreement": 100,
       "plans": 102,
-      "verified": 86,
-      "fixedVerified": 84,
+      "verified": 88,
+      "fixedVerified": 86,
       "energyMin": 4.0747,
-      "energyMedian": 6.8,
+      "energyMedian": 6.75,
       "energyMax": 16.042,
-      "advertisedMedian": 13.05,
+      "advertisedMedian": 13,
       "coop": false
     },
     {
@@ -69080,52 +69080,49 @@
       "prepaid": false,
       "newCustomer": true,
       "advertised1000": 12.3,
-      "energy": null,
+      "energy": 5.942,
       "allIn": null,
-      "delivery": null,
-      "deliveryMonthly": null,
-      "deliveryStated": null,
-      "deliverySource": null,
-      "base": null,
+      "delivery": 6.008,
+      "deliveryMonthly": 2.5,
+      "deliveryStated": 6.008,
+      "deliverySource": "stated",
+      "base": 0,
       "oneTimeFees": 0,
       "dailyFees": 0,
       "monthlyCredit": 0,
       "credits": [],
       "creditsListed": [],
       "creditApplied": false,
-      "validation": "stale",
+      "validation": "match",
       "labelValidation": "match",
-      "labelMatch": "stale",
-      "priceChecked": false,
+      "labelMatch": "current",
+      "priceChecked": true,
       "labelAdvertised1000": 12.3,
-      "labelFailure": {
-        "reason": "HTTP 429",
-        "url": "https://artemis-api.apge.com/api/v1/document?documentId=73&offerCode=SRBTX_LPL_NA_NA_RES_FPR_SD0_T14_NEW"
-      },
+      "labelFailure": null,
       "inferredTdu": false,
-      "labelDate": null,
-      "labelAgeDays": null,
+      "labelDate": "2026-12-23",
+      "labelAgeDays": 0,
       "labelStale": false,
       "factsUrl": "https://artemis-api.apge.com/api/v1/document?documentId=73&offerCode=SRBTX_LPL_NA_NA_RES_FPR_SD0_T14_NEW",
       "enrollUrl": "https://www.apge.com/enroll#/offer?offerCode=SRBTX_LPL_NA_NA_RES_FPR_SD0_T14_NEW&deploymentName=TX%20State%20Rate%20Board",
       "feesCredits": "",
       "bills": {
-        "500": null,
-        "600": null,
-        "700": null,
-        "800": null,
-        "900": null,
-        "1000": null,
-        "1100": null,
-        "1200": null,
-        "1300": null,
-        "1400": null,
-        "1500": null,
-        "1600": null,
-        "1700": null,
-        "1800": null,
-        "1900": null,
-        "2000": null
+        "500": 62.25,
+        "600": 74.2,
+        "700": 86.15,
+        "800": 98.1,
+        "900": 110.05,
+        "1000": 122,
+        "1100": 133.95,
+        "1200": 145.9,
+        "1300": 157.85,
+        "1400": 169.8,
+        "1500": 181.75,
+        "1600": 193.7,
+        "1700": 205.65,
+        "1800": 217.6,
+        "1900": 229.55,
+        "2000": 241.5
       },
       "standard": {
         "schema_version": 1,
@@ -69210,76 +69207,93 @@
           }
         }
       },
-      "deepStatus": "unverified",
-      "deepVerified": false,
-      "deepReasons": [
-        {
-          "code": "label_refresh_failed",
-          "label": "Fact sheet refresh failed; older label kept",
-          "detail": "The last refresh failed: HTTP 429"
-        }
-      ],
+      "deepStatus": "verified",
+      "deepVerified": true,
+      "deepReasons": [],
       "deepValidation": {
-        "status": "unverified",
-        "reasons": [
+        "status": "verified",
+        "reasons": [],
+        "averages": [
           {
-            "code": "label_refresh_failed",
-            "detail": "The last refresh failed: HTTP 429"
+            "usageKwh": 500,
+            "stated": 12.5,
+            "computedNoCredit": 12.45,
+            "computedWithCredit": 12.45,
+            "diff": 0.05,
+            "pass": true,
+            "usedCredit": false
+          },
+          {
+            "usageKwh": 1000,
+            "stated": 12.2,
+            "computedNoCredit": 12.2,
+            "computedWithCredit": 12.2,
+            "diff": 0,
+            "pass": true,
+            "usedCredit": false
+          },
+          {
+            "usageKwh": 2000,
+            "stated": 12.1,
+            "computedNoCredit": 12.075,
+            "computedWithCredit": 12.075,
+            "diff": 0.025,
+            "pass": true,
+            "usedCredit": false
           }
         ],
-        "averages": [],
         "secondRead": {
-          "method": "unavailable",
-          "status": "unavailable",
+          "method": "pdftotext-fixed",
+          "status": "agree",
           "mismatchedFields": [],
-          "detail": "The last refresh failed: HTTP 429"
+          "detail": null
         },
         "date": {
           "labelDate": "2026-12-23",
-          "ageDays": null,
-          "current": false
+          "ageDays": 0,
+          "current": true
         },
         "advertised": {
           "price": 12.3,
-          "implied": null,
-          "labelValidation": null
+          "implied": 12.2,
+          "labelValidation": "match"
         }
       },
       "estimateBills": {
-        "500": null,
-        "600": null,
-        "700": null,
-        "800": null,
-        "900": null,
-        "1000": null,
-        "1100": null,
-        "1200": null,
-        "1300": null,
-        "1400": null,
-        "1500": null,
-        "1600": null,
-        "1700": null,
-        "1800": null,
-        "1900": null,
-        "2000": null
+        "500": 62.25,
+        "600": 74.2,
+        "700": 86.15,
+        "800": 98.1,
+        "900": 110.05,
+        "1000": 122,
+        "1100": 133.95,
+        "1200": 145.9,
+        "1300": 157.85,
+        "1400": 169.8,
+        "1500": 181.75,
+        "1600": 193.7,
+        "1700": 205.65,
+        "1800": 217.6,
+        "1900": 229.55,
+        "2000": 241.5
       },
       "householdBills": [
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null
+        40.14,
+        77.9,
+        66.55,
+        101.33,
+        80.65,
+        139.33,
+        221.54,
+        268.03,
+        330.05,
+        291.93,
+        120.21,
+        77.79
       ],
-      "householdYear": null,
+      "householdYear": 1815.45,
       "hasCredit": false,
-      "creditKnown": false,
+      "creditKnown": true,
       "noExitFee": false
     },
     {
@@ -72781,52 +72795,61 @@
       "prepaid": false,
       "newCustomer": true,
       "advertised1000": 6.2,
-      "energy": null,
+      "energy": 11.427,
       "allIn": null,
-      "delivery": null,
-      "deliveryMonthly": null,
-      "deliveryStated": null,
-      "deliverySource": null,
-      "base": null,
+      "delivery": 6.8673,
+      "deliveryMonthly": 4.06,
+      "deliveryStated": 6.8673,
+      "deliverySource": "stated",
+      "base": 0,
       "oneTimeFees": 0,
       "dailyFees": 0,
       "monthlyCredit": 0,
-      "credits": [],
-      "creditsListed": [],
-      "creditApplied": false,
-      "validation": "stale",
+      "credits": [
+        {
+          "amountUsd": 125,
+          "thresholdKwh": 1000,
+          "thresholdStrict": false
+        }
+      ],
+      "creditsListed": [
+        {
+          "amountUsd": 125,
+          "thresholdKwh": 1000,
+          "thresholdStrict": false
+        }
+      ],
+      "creditApplied": true,
+      "validation": "match_with_credit",
       "labelValidation": "match_with_credit",
-      "labelMatch": "stale",
-      "priceChecked": false,
+      "labelMatch": "current",
+      "priceChecked": true,
       "labelAdvertised1000": 6.2,
-      "labelFailure": {
-        "reason": "HTTP 429",
-        "url": "https://artemis-api.apge.com/api/v1/document?documentId=73&offerCode=SRBBUC_ONC_NA_NA_RES_F125M_SD0_T12_NEW"
-      },
+      "labelFailure": null,
       "inferredTdu": false,
-      "labelDate": null,
-      "labelAgeDays": null,
+      "labelDate": "2026-12-23",
+      "labelAgeDays": 0,
       "labelStale": false,
       "factsUrl": "https://artemis-api.apge.com/api/v1/document?documentId=73&offerCode=SRBBUC_ONC_NA_NA_RES_F125M_SD0_T12_NEW",
       "enrollUrl": "https://www.apge.com/enroll#/offer?offerCode=SRBBUC_ONC_NA_NA_RES_F125M_SD0_T12_NEW&deploymentName=TX%20State%20Rate%20Board",
       "feesCredits": "$125 bill credit when usage is at least 1000 kWh for the next 12 months.",
       "bills": {
-        "500": null,
-        "600": null,
-        "700": null,
-        "800": null,
-        "900": null,
-        "1000": null,
-        "1100": null,
-        "1200": null,
-        "1300": null,
-        "1400": null,
-        "1500": null,
-        "1600": null,
-        "1700": null,
-        "1800": null,
-        "1900": null,
-        "2000": null
+        "500": 95.53,
+        "600": 113.83,
+        "700": 132.12,
+        "800": 150.41,
+        "900": 168.71,
+        "1000": 62,
+        "1100": 80.3,
+        "1200": 98.59,
+        "1300": 116.89,
+        "1400": 135.18,
+        "1500": 153.47,
+        "1600": 171.77,
+        "1700": 190.06,
+        "1800": 208.36,
+        "1900": 226.65,
+        "2000": 244.95
       },
       "standard": {
         "schema_version": 1,
@@ -72924,76 +72947,93 @@
           }
         }
       },
-      "deepStatus": "unverified",
-      "deepVerified": false,
-      "deepReasons": [
-        {
-          "code": "label_refresh_failed",
-          "label": "Fact sheet refresh failed; older label kept",
-          "detail": "The last refresh failed: HTTP 429"
-        }
-      ],
+      "deepStatus": "verified",
+      "deepVerified": true,
+      "deepReasons": [],
       "deepValidation": {
-        "status": "unverified",
-        "reasons": [
+        "status": "verified",
+        "reasons": [],
+        "averages": [
           {
-            "code": "label_refresh_failed",
-            "detail": "The last refresh failed: HTTP 429"
+            "usageKwh": 500,
+            "stated": 19.1,
+            "computedNoCredit": 19.106,
+            "computedWithCredit": 19.106,
+            "diff": 0.006,
+            "pass": true,
+            "usedCredit": false
+          },
+          {
+            "usageKwh": 1000,
+            "stated": 6.2,
+            "computedNoCredit": 18.7,
+            "computedWithCredit": 6.2,
+            "diff": 0,
+            "pass": true,
+            "usedCredit": true
+          },
+          {
+            "usageKwh": 2000,
+            "stated": 12.2,
+            "computedNoCredit": 18.497,
+            "computedWithCredit": 12.247,
+            "diff": 0.047,
+            "pass": true,
+            "usedCredit": true
           }
         ],
-        "averages": [],
         "secondRead": {
-          "method": "unavailable",
-          "status": "unavailable",
+          "method": "pdftotext-fixed",
+          "status": "agree",
           "mismatchedFields": [],
-          "detail": "The last refresh failed: HTTP 429"
+          "detail": null
         },
         "date": {
           "labelDate": "2026-12-23",
-          "ageDays": null,
-          "current": false
+          "ageDays": 0,
+          "current": true
         },
         "advertised": {
           "price": 6.2,
-          "implied": null,
-          "labelValidation": null
+          "implied": 18.7003,
+          "labelValidation": "match_with_credit"
         }
       },
       "estimateBills": {
-        "500": null,
-        "600": null,
-        "700": null,
-        "800": null,
-        "900": null,
-        "1000": null,
-        "1100": null,
-        "1200": null,
-        "1300": null,
-        "1400": null,
-        "1500": null,
-        "1600": null,
-        "1700": null,
-        "1800": null,
-        "1900": null,
-        "2000": null
+        "500": 95.53,
+        "600": 113.83,
+        "700": 132.12,
+        "800": 150.41,
+        "900": 168.71,
+        "1000": 62,
+        "1100": 80.3,
+        "1200": 98.59,
+        "1300": 116.89,
+        "1400": 135.18,
+        "1500": 153.47,
+        "1600": 171.77,
+        "1700": 190.06,
+        "1800": 208.36,
+        "1900": 226.65,
+        "2000": 244.95
       },
       "householdBills": [
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null
+        61.69,
+        119.5,
+        102.12,
+        155.35,
+        123.7,
+        88.53,
+        214.39,
+        285.56,
+        380.51,
+        322.15,
+        184.26,
+        119.31
       ],
-      "householdYear": null,
+      "householdYear": 2157.07,
       "hasCredit": true,
-      "creditKnown": false,
+      "creditKnown": true,
       "noExitFee": false
     },
     {
@@ -83897,52 +83937,49 @@
       "prepaid": false,
       "newCustomer": true,
       "advertised1000": 12.2,
-      "energy": null,
+      "energy": 5.942,
       "allIn": null,
-      "delivery": null,
-      "deliveryMonthly": null,
-      "deliveryStated": null,
-      "deliverySource": null,
-      "base": null,
+      "delivery": 6.008,
+      "deliveryMonthly": 2.5,
+      "deliveryStated": 6.008,
+      "deliverySource": "stated",
+      "base": 0,
       "oneTimeFees": 0,
       "dailyFees": 0,
       "monthlyCredit": 0,
       "credits": [],
       "creditsListed": [],
       "creditApplied": false,
-      "validation": "stale",
+      "validation": "match",
       "labelValidation": "match",
-      "labelMatch": "stale",
-      "priceChecked": false,
+      "labelMatch": "current",
+      "priceChecked": true,
       "labelAdvertised1000": 12.2,
-      "labelFailure": {
-        "reason": "HTTP 429",
-        "url": "https://artemis-api.apge.com/api/v1/document?documentId=73&offerCode=SRBTX_LPL_NA_NA_RES_FPR_SD0_T12_NEW"
-      },
+      "labelFailure": null,
       "inferredTdu": false,
-      "labelDate": null,
-      "labelAgeDays": null,
+      "labelDate": "2026-12-23",
+      "labelAgeDays": 0,
       "labelStale": false,
       "factsUrl": "https://artemis-api.apge.com/api/v1/document?documentId=73&offerCode=SRBTX_LPL_NA_NA_RES_FPR_SD0_T12_NEW",
       "enrollUrl": "https://www.apge.com/enroll#/offer?offerCode=SRBTX_LPL_NA_NA_RES_FPR_SD0_T12_NEW&deploymentName=TX%20State%20Rate%20Board",
       "feesCredits": "",
       "bills": {
-        "500": null,
-        "600": null,
-        "700": null,
-        "800": null,
-        "900": null,
-        "1000": null,
-        "1100": null,
-        "1200": null,
-        "1300": null,
-        "1400": null,
-        "1500": null,
-        "1600": null,
-        "1700": null,
-        "1800": null,
-        "1900": null,
-        "2000": null
+        "500": 62.25,
+        "600": 74.2,
+        "700": 86.15,
+        "800": 98.1,
+        "900": 110.05,
+        "1000": 122,
+        "1100": 133.95,
+        "1200": 145.9,
+        "1300": 157.85,
+        "1400": 169.8,
+        "1500": 181.75,
+        "1600": 193.7,
+        "1700": 205.65,
+        "1800": 217.6,
+        "1900": 229.55,
+        "2000": 241.5
       },
       "standard": {
         "schema_version": 1,
@@ -84027,76 +84064,93 @@
           }
         }
       },
-      "deepStatus": "unverified",
-      "deepVerified": false,
-      "deepReasons": [
-        {
-          "code": "label_refresh_failed",
-          "label": "Fact sheet refresh failed; older label kept",
-          "detail": "The last refresh failed: HTTP 429"
-        }
-      ],
+      "deepStatus": "verified",
+      "deepVerified": true,
+      "deepReasons": [],
       "deepValidation": {
-        "status": "unverified",
-        "reasons": [
+        "status": "verified",
+        "reasons": [],
+        "averages": [
           {
-            "code": "label_refresh_failed",
-            "detail": "The last refresh failed: HTTP 429"
+            "usageKwh": 500,
+            "stated": 12.5,
+            "computedNoCredit": 12.45,
+            "computedWithCredit": 12.45,
+            "diff": 0.05,
+            "pass": true,
+            "usedCredit": false
+          },
+          {
+            "usageKwh": 1000,
+            "stated": 12.2,
+            "computedNoCredit": 12.2,
+            "computedWithCredit": 12.2,
+            "diff": 0,
+            "pass": true,
+            "usedCredit": false
+          },
+          {
+            "usageKwh": 2000,
+            "stated": 12.1,
+            "computedNoCredit": 12.075,
+            "computedWithCredit": 12.075,
+            "diff": 0.025,
+            "pass": true,
+            "usedCredit": false
           }
         ],
-        "averages": [],
         "secondRead": {
-          "method": "unavailable",
-          "status": "unavailable",
+          "method": "pdftotext-fixed",
+          "status": "agree",
           "mismatchedFields": [],
-          "detail": "The last refresh failed: HTTP 429"
+          "detail": null
         },
         "date": {
           "labelDate": "2026-12-23",
-          "ageDays": null,
-          "current": false
+          "ageDays": 0,
+          "current": true
         },
         "advertised": {
           "price": 12.2,
-          "implied": null,
-          "labelValidation": null
+          "implied": 12.2,
+          "labelValidation": "match"
         }
       },
       "estimateBills": {
-        "500": null,
-        "600": null,
-        "700": null,
-        "800": null,
-        "900": null,
-        "1000": null,
-        "1100": null,
-        "1200": null,
-        "1300": null,
-        "1400": null,
-        "1500": null,
-        "1600": null,
-        "1700": null,
-        "1800": null,
-        "1900": null,
-        "2000": null
+        "500": 62.25,
+        "600": 74.2,
+        "700": 86.15,
+        "800": 98.1,
+        "900": 110.05,
+        "1000": 122,
+        "1100": 133.95,
+        "1200": 145.9,
+        "1300": 157.85,
+        "1400": 169.8,
+        "1500": 181.75,
+        "1600": 193.7,
+        "1700": 205.65,
+        "1800": 217.6,
+        "1900": 229.55,
+        "2000": 241.5
       },
       "householdBills": [
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null
+        40.14,
+        77.9,
+        66.55,
+        101.33,
+        80.65,
+        139.33,
+        221.54,
+        268.03,
+        330.05,
+        291.93,
+        120.21,
+        77.79
       ],
-      "householdYear": null,
+      "householdYear": 1815.45,
       "hasCredit": false,
-      "creditKnown": false,
+      "creditKnown": true,
       "noExitFee": false
     },
     {
@@ -104598,7 +104652,7 @@
       "priceChecked": false,
       "labelAdvertised1000": 15.5,
       "labelFailure": {
-        "reason": "skipped: webs.taraenergy.com failed repeatedly",
+        "reason": "fetch to webs.taraenergy.com timed out after 30s",
         "url": "https://webs.taraenergy.com/Generate_Docs/Generate_EflLinks.aspx?RID=ZLQfjOoVTQc=&RCID=cacW2cvK/I0=&L=6f+Ch9flI7k="
       },
       "inferredTdu": false,
@@ -104715,7 +104769,7 @@
         {
           "code": "label_refresh_failed",
           "label": "Fact sheet refresh failed; older label kept",
-          "detail": "The last refresh failed: skipped: webs.taraenergy.com failed repeatedly"
+          "detail": "The last refresh failed: fetch to webs.taraenergy.com timed out after 30s"
         }
       ],
       "deepValidation": {
@@ -104723,7 +104777,7 @@
         "reasons": [
           {
             "code": "label_refresh_failed",
-            "detail": "The last refresh failed: skipped: webs.taraenergy.com failed repeatedly"
+            "detail": "The last refresh failed: fetch to webs.taraenergy.com timed out after 30s"
           }
         ],
         "averages": [],
@@ -104731,7 +104785,7 @@
           "method": "unavailable",
           "status": "unavailable",
           "mismatchedFields": [],
-          "detail": "The last refresh failed: skipped: webs.taraenergy.com failed repeatedly"
+          "detail": "The last refresh failed: fetch to webs.taraenergy.com timed out after 30s"
         },
         "date": {
           "labelDate": "2026-12-04",
@@ -116896,7 +116950,7 @@
       "priceChecked": false,
       "labelAdvertised1000": 8.9,
       "labelFailure": {
-        "reason": "skipped: webs.amigoenergy.com failed repeatedly",
+        "reason": "fetch to webs.amigoenergy.com timed out after 30s",
         "url": "https://webs.amigoenergy.com/Generate_Docs/Generate_EflLinks.aspx?RID=eb1t1wIDNjY=&RCID=rv5fvOkFHh4=&L=6f+Ch9flI7k="
       },
       "inferredTdu": false,
@@ -117026,7 +117080,7 @@
         {
           "code": "label_refresh_failed",
           "label": "Fact sheet refresh failed; older label kept",
-          "detail": "The last refresh failed: skipped: webs.amigoenergy.com failed repeatedly"
+          "detail": "The last refresh failed: fetch to webs.amigoenergy.com timed out after 30s"
         }
       ],
       "deepValidation": {
@@ -117034,7 +117088,7 @@
         "reasons": [
           {
             "code": "label_refresh_failed",
-            "detail": "The last refresh failed: skipped: webs.amigoenergy.com failed repeatedly"
+            "detail": "The last refresh failed: fetch to webs.amigoenergy.com timed out after 30s"
           }
         ],
         "averages": [],
@@ -117042,7 +117096,7 @@
           "method": "unavailable",
           "status": "unavailable",
           "mismatchedFields": [],
-          "detail": "The last refresh failed: skipped: webs.amigoenergy.com failed repeatedly"
+          "detail": "The last refresh failed: fetch to webs.amigoenergy.com timed out after 30s"
         },
         "date": {
           "labelDate": "2026-12-04",
@@ -125748,7 +125802,7 @@
       "priceChecked": false,
       "labelAdvertised1000": 16.9,
       "labelFailure": {
-        "reason": "skipped: webs.amigoenergy.com failed repeatedly",
+        "reason": "fetch to webs.amigoenergy.com timed out after 30s",
         "url": "https://webs.amigoenergy.com/Generate_Docs/Generate_EflLinks.aspx?RID=iKbu8oNVhHg=&RCID=rv5fvOkFHh4=&L=6f+Ch9flI7k="
       },
       "inferredTdu": false,
@@ -125865,7 +125919,7 @@
         {
           "code": "label_refresh_failed",
           "label": "Fact sheet refresh failed; older label kept",
-          "detail": "The last refresh failed: skipped: webs.amigoenergy.com failed repeatedly"
+          "detail": "The last refresh failed: fetch to webs.amigoenergy.com timed out after 30s"
         }
       ],
       "deepValidation": {
@@ -125873,7 +125927,7 @@
         "reasons": [
           {
             "code": "label_refresh_failed",
-            "detail": "The last refresh failed: skipped: webs.amigoenergy.com failed repeatedly"
+            "detail": "The last refresh failed: fetch to webs.amigoenergy.com timed out after 30s"
           }
         ],
         "averages": [],
@@ -125881,7 +125935,7 @@
           "method": "unavailable",
           "status": "unavailable",
           "mismatchedFields": [],
-          "detail": "The last refresh failed: skipped: webs.amigoenergy.com failed repeatedly"
+          "detail": "The last refresh failed: fetch to webs.amigoenergy.com timed out after 30s"
         },
         "date": {
           "labelDate": "2026-12-04",
@@ -128052,7 +128106,7 @@
       "priceChecked": false,
       "labelAdvertised1000": 14.5,
       "labelFailure": {
-        "reason": "skipped: webs.amigoenergy.com failed repeatedly",
+        "reason": "fetch to webs.amigoenergy.com timed out after 30s",
         "url": "https://webs.amigoenergy.com/Generate_Docs/Generate_EflLinks.aspx?RID=KoZWbD3dNI4=&RCID=rv5fvOkFHh4=&L=6f+Ch9flI7k="
       },
       "inferredTdu": false,
@@ -128169,7 +128223,7 @@
         {
           "code": "label_refresh_failed",
           "label": "Fact sheet refresh failed; older label kept",
-          "detail": "The last refresh failed: skipped: webs.amigoenergy.com failed repeatedly"
+          "detail": "The last refresh failed: fetch to webs.amigoenergy.com timed out after 30s"
         }
       ],
       "deepValidation": {
@@ -128177,7 +128231,7 @@
         "reasons": [
           {
             "code": "label_refresh_failed",
-            "detail": "The last refresh failed: skipped: webs.amigoenergy.com failed repeatedly"
+            "detail": "The last refresh failed: fetch to webs.amigoenergy.com timed out after 30s"
           }
         ],
         "averages": [],
@@ -128185,7 +128239,7 @@
           "method": "unavailable",
           "status": "unavailable",
           "mismatchedFields": [],
-          "detail": "The last refresh failed: skipped: webs.amigoenergy.com failed repeatedly"
+          "detail": "The last refresh failed: fetch to webs.amigoenergy.com timed out after 30s"
         },
         "date": {
           "labelDate": "2026-12-04",
@@ -128976,7 +129030,7 @@
       "priceChecked": false,
       "labelAdvertised1000": 14.9,
       "labelFailure": {
-        "reason": "skipped: webs.amigoenergy.com failed repeatedly",
+        "reason": "fetch to webs.amigoenergy.com timed out after 30s",
         "url": "https://webs.amigoenergy.com/Generate_Docs/Generate_EflLinks.aspx?RID=FmU1axfKZP4=&RCID=rv5fvOkFHh4=&L=6f+Ch9flI7k="
       },
       "inferredTdu": false,
@@ -129093,7 +129147,7 @@
         {
           "code": "label_refresh_failed",
           "label": "Fact sheet refresh failed; older label kept",
-          "detail": "The last refresh failed: skipped: webs.amigoenergy.com failed repeatedly"
+          "detail": "The last refresh failed: fetch to webs.amigoenergy.com timed out after 30s"
         }
       ],
       "deepValidation": {
@@ -129101,7 +129155,7 @@
         "reasons": [
           {
             "code": "label_refresh_failed",
-            "detail": "The last refresh failed: skipped: webs.amigoenergy.com failed repeatedly"
+            "detail": "The last refresh failed: fetch to webs.amigoenergy.com timed out after 30s"
           }
         ],
         "averages": [],
@@ -129109,7 +129163,7 @@
           "method": "unavailable",
           "status": "unavailable",
           "mismatchedFields": [],
-          "detail": "The last refresh failed: skipped: webs.amigoenergy.com failed repeatedly"
+          "detail": "The last refresh failed: fetch to webs.amigoenergy.com timed out after 30s"
         },
         "date": {
           "labelDate": "2026-12-04",
@@ -224129,14 +224183,14 @@
   "usageSource": "EIA Texas average month shape (August about 1.8× April); Texas Electricity Examiner home-size table (Dec 2026); 0.63 kWh per sq ft per month. Estimate only.",
   "validationReport": {
     "total": 944,
-    "verified": 828,
+    "verified": 831,
     "allIn": 5,
-    "failed": 111,
+    "failed": 108,
     "reasons": [
       {
         "code": "label_refresh_failed",
         "label": "Fact sheet refresh failed; older label kept",
-        "count": 52
+        "count": 49
       },
       {
         "code": "time_of_use",
@@ -224160,20 +224214,20 @@
       }
     ],
     "secondRead": {
-      "agree": 892,
+      "agree": 895,
       "mismatch": 0,
-      "unavailable": 52,
+      "unavailable": 49,
       "byMethod": {
-        "pdftotext-fixed": 863,
+        "pdftotext-fixed": 866,
         "second-pass": 29,
-        "unavailable": 52
+        "unavailable": 49
       }
     },
     "averages": {
-      "checked": 2568,
-      "matchedAt500": 835,
-      "matchedAt1000": 835,
-      "matchedAt2000": 835,
+      "checked": 2577,
+      "matchedAt500": 838,
+      "matchedAt1000": 838,
+      "matchedAt2000": 838,
       "toleranceCents": 1,
       "dateCurrentDays": 30
     }
