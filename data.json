@@ -333,7 +333,7 @@
       "pre2027Fallback": true,
       "effectiveDate": "2027-01-01",
       "status": "unconfirmed",
-      "note": "No January 1, 2027 TDU delivery rate filing could be confirmed in PUCT Project No. 58511, so the current rate is kept and shown as the pre-2027 rate."
+      "note": "No published 2027 TDU delivery rate found. Checked PUCT Project No. 58511 filings, the PUCT TDU rate reports page, and Lubbock Power & Light's FY 2026-2027 Delivery Service Tariff (effective Nov 1, 2026). The current rate is kept and shown as the pre-2027 rate."
     },
     {
       "slug": "nueces-coop",
@@ -352,7 +352,7 @@
       "pre2027Fallback": true,
       "effectiveDate": "2027-01-01",
       "status": "unconfirmed",
-      "note": "No January 1, 2027 TDU delivery rate filing could be confirmed in PUCT Project No. 58511, so the current rate is kept and shown as the pre-2027 rate."
+      "note": "No published 2027 TDU delivery rate found. Checked PUCT Project No. 58511 filings, the PUCT TDU rate reports page, and Nueces Electric Cooperative's Rates & Fees and full tariff pages. The current rate is kept and shown as the pre-2027 rate."
     }
   ],
   "plans": [
