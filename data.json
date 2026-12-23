@@ -233980,5 +233980,120 @@
       "toleranceCents": 1,
       "dateCurrentDays": 30
     }
+  },
+  "reconciliation": {
+    "feedOffers": 1877,
+    "sitePlans": 944,
+    "matchedOffers": 944,
+    "missingOffers": 933,
+    "explainedOffers": 933,
+    "duplicateCollapsed": 0,
+    "realGaps": 0,
+    "rules": [
+      {
+        "id": "duplicate_other_tdu",
+        "label": "Duplicate of the same plan in another TDU",
+        "description": "The same REP, plan, term and rate type is already held for another utility area; the extra row collapses into one plan.",
+        "count": 0,
+        "examples": []
+      },
+      {
+        "id": "not_residential",
+        "label": "Not residential",
+        "description": "The row is not a residential offer. The PowerToChoose feed used here is residential-only.",
+        "count": 0,
+        "examples": []
+      },
+      {
+        "id": "not_english",
+        "label": "Not English",
+        "description": "A Spanish-language row for the same plan. The English row is the plan shown on the site.",
+        "count": 933,
+        "examples": [
+          {
+            "rep": "TRUE POWER",
+            "plan": "True Value 36",
+            "tdu": "ONCOR ELECTRIC DELIVERY COMPANY",
+            "language": "Spanish",
+            "detail": "language: Spanish"
+          },
+          {
+            "rep": "REVOLUTION ENERGY LLC",
+            "plan": "Stars and Stripes 36",
+            "tdu": "TEXAS-NEW MEXICO POWER COMPANY",
+            "language": "Spanish",
+            "detail": "language: Spanish"
+          },
+          {
+            "rep": "Octopus Energy",
+            "plan": "Octo Simple 6",
+            "tdu": "LUBBOCK POWER & LIGHT SYSTEM",
+            "language": "Spanish",
+            "detail": "language: Spanish"
+          },
+          {
+            "rep": "JUST ENERGY",
+            "plan": "Sustainable Living Bundle - 3",
+            "tdu": "TEXAS-NEW MEXICO POWER COMPANY",
+            "language": "Spanish",
+            "detail": "language: Spanish"
+          },
+          {
+            "rep": "VARSITY ENERGY LLC",
+            "plan": "TOUCHDOWN 12",
+            "tdu": "CENTERPOINT ENERGY HOUSTON ELECTRIC LLC",
+            "language": "Spanish",
+            "detail": "language: Spanish"
+          }
+        ]
+      },
+      {
+        "id": "prepaid",
+        "label": "Prepaid",
+        "description": "A prepaid plan excluded by the site's plan rules.",
+        "count": 0,
+        "examples": []
+      },
+      {
+        "id": "tou_or_tiered",
+        "label": "TOU or tiered",
+        "description": "A time-of-use or usage-tiered label with no single energy rate.",
+        "count": 0,
+        "examples": []
+      },
+      {
+        "id": "no_efl_label",
+        "label": "No EFL label",
+        "description": "No Electricity Facts Label URL or label record is available for the row.",
+        "count": 0,
+        "examples": []
+      },
+      {
+        "id": "dead_host",
+        "label": "Dead host",
+        "description": "The label host is unreachable and the row is inside its retry cooldown.",
+        "count": 0,
+        "examples": []
+      },
+      {
+        "id": "real_gap",
+        "label": "Real gap",
+        "description": "An eligible row the site does not hold. This must be visible and fixed, never hidden.",
+        "count": 0,
+        "examples": []
+      }
+    ],
+    "counts": {
+      "duplicate_other_tdu": 0,
+      "not_residential": 0,
+      "not_english": 933,
+      "prepaid": 0,
+      "tou_or_tiered": 0,
+      "no_efl_label": 0,
+      "dead_host": 0,
+      "real_gap": 0
+    },
+    "accountedFor": 1877,
+    "unaccounted": 0
   }
 }
