@@ -11,10 +11,10 @@
     "verified": 831,
     "fixedVerified": 770,
     "allIn": 5,
-    "mismatch": 2,
+    "mismatch": 7,
     "timeOfUse": 41,
     "tiered": 6,
-    "noEnergy": 10,
+    "noEnergy": 5,
     "stale": 49,
     "ambiguous": 0,
     "unreadable": 0,
@@ -1335,7 +1335,7 @@
       "priceChecked": false,
       "labelAdvertised1000": 14.5,
       "labelFailure": {
-        "reason": "fetch to webs.taraenergy.com timed out after 30s",
+        "reason": "label host unreachable: webs.taraenergy.com",
         "url": "https://webs.taraenergy.com/Generate_Docs/Generate_EflLinks.aspx?RID=z53lHZPGRUg=&RCID=cacW2cvK/I0=&L=6f+Ch9flI7k="
       },
       "inferredTdu": false,
@@ -1452,7 +1452,7 @@
         {
           "code": "label_refresh_failed",
           "label": "Fact sheet refresh failed; older label kept",
-          "detail": "The last refresh failed: fetch to webs.taraenergy.com timed out after 30s"
+          "detail": "The last refresh failed: label host unreachable: webs.taraenergy.com"
         }
       ],
       "deepValidation": {
@@ -1460,7 +1460,7 @@
         "reasons": [
           {
             "code": "label_refresh_failed",
-            "detail": "The last refresh failed: fetch to webs.taraenergy.com timed out after 30s"
+            "detail": "The last refresh failed: label host unreachable: webs.taraenergy.com"
           }
         ],
         "averages": [],
@@ -1468,7 +1468,7 @@
           "method": "unavailable",
           "status": "unavailable",
           "mismatchedFields": [],
-          "detail": "The last refresh failed: fetch to webs.taraenergy.com timed out after 30s"
+          "detail": "The last refresh failed: label host unreachable: webs.taraenergy.com"
         },
         "date": {
           "labelDate": "2026-12-04",
@@ -3840,7 +3840,7 @@
       "priceChecked": false,
       "labelAdvertised1000": 8.9,
       "labelFailure": {
-        "reason": "HTTP 522",
+        "reason": "label host unreachable: webs.justenergydeals.com",
         "url": "https://webs.justenergydeals.com/Generate_Docs/Generate_EflLinks.aspx?RID=Pnb1YDLgCDU=&RCID=gNASPlhlupI=&L=6f+Ch9flI7k="
       },
       "inferredTdu": false,
@@ -3970,7 +3970,7 @@
         {
           "code": "label_refresh_failed",
           "label": "Fact sheet refresh failed; older label kept",
-          "detail": "The last refresh failed: HTTP 522"
+          "detail": "The last refresh failed: label host unreachable: webs.justenergydeals.com"
         }
       ],
       "deepValidation": {
@@ -3978,7 +3978,7 @@
         "reasons": [
           {
             "code": "label_refresh_failed",
-            "detail": "The last refresh failed: HTTP 522"
+            "detail": "The last refresh failed: label host unreachable: webs.justenergydeals.com"
           }
         ],
         "averages": [],
@@ -3986,7 +3986,7 @@
           "method": "unavailable",
           "status": "unavailable",
           "mismatchedFields": [],
-          "detail": "The last refresh failed: HTTP 522"
+          "detail": "The last refresh failed: label host unreachable: webs.justenergydeals.com"
         },
         "date": {
           "labelDate": "2026-12-04",
@@ -11777,7 +11777,7 @@
       "priceChecked": false,
       "labelAdvertised1000": 14.5,
       "labelFailure": {
-        "reason": "fetch to webs.taraenergy.com timed out after 30s",
+        "reason": "label host unreachable: webs.taraenergy.com",
         "url": "https://webs.taraenergy.com/Generate_Docs/Generate_EflLinks.aspx?RID=ik4SlTGPA6o=&RCID=cacW2cvK/I0=&L=6f+Ch9flI7k="
       },
       "inferredTdu": false,
@@ -11894,7 +11894,7 @@
         {
           "code": "label_refresh_failed",
           "label": "Fact sheet refresh failed; older label kept",
-          "detail": "The last refresh failed: fetch to webs.taraenergy.com timed out after 30s"
+          "detail": "The last refresh failed: label host unreachable: webs.taraenergy.com"
         }
       ],
       "deepValidation": {
@@ -11902,7 +11902,7 @@
         "reasons": [
           {
             "code": "label_refresh_failed",
-            "detail": "The last refresh failed: fetch to webs.taraenergy.com timed out after 30s"
+            "detail": "The last refresh failed: label host unreachable: webs.taraenergy.com"
           }
         ],
         "averages": [],
@@ -11910,7 +11910,7 @@
           "method": "unavailable",
           "status": "unavailable",
           "mismatchedFields": [],
-          "detail": "The last refresh failed: fetch to webs.taraenergy.com timed out after 30s"
+          "detail": "The last refresh failed: label host unreachable: webs.taraenergy.com"
         },
         "date": {
           "labelDate": "2026-12-04",
@@ -18760,7 +18760,7 @@
       "priceChecked": false,
       "labelAdvertised1000": 16.9,
       "labelFailure": {
-        "reason": "fetch to webs.taraenergy.com timed out after 30s",
+        "reason": "label host unreachable: webs.taraenergy.com",
         "url": "https://webs.taraenergy.com/Generate_Docs/Generate_EflLinks.aspx?RID=a6q2yx0OMmM=&RCID=cacW2cvK/I0=&L=6f+Ch9flI7k="
       },
       "inferredTdu": false,
@@ -18877,7 +18877,7 @@
         {
           "code": "label_refresh_failed",
           "label": "Fact sheet refresh failed; older label kept",
-          "detail": "The last refresh failed: fetch to webs.taraenergy.com timed out after 30s"
+          "detail": "The last refresh failed: label host unreachable: webs.taraenergy.com"
         }
       ],
       "deepValidation": {
@@ -18885,7 +18885,7 @@
         "reasons": [
           {
             "code": "label_refresh_failed",
-            "detail": "The last refresh failed: fetch to webs.taraenergy.com timed out after 30s"
+            "detail": "The last refresh failed: label host unreachable: webs.taraenergy.com"
           }
         ],
         "averages": [],
@@ -18893,7 +18893,7 @@
           "method": "unavailable",
           "status": "unavailable",
           "mismatchedFields": [],
-          "detail": "The last refresh failed: fetch to webs.taraenergy.com timed out after 30s"
+          "detail": "The last refresh failed: label host unreachable: webs.taraenergy.com"
         },
         "date": {
           "labelDate": "2026-12-04",
@@ -22268,7 +22268,7 @@
       "priceChecked": false,
       "labelAdvertised1000": 16.9,
       "labelFailure": {
-        "reason": "HTTP 522",
+        "reason": "label host unreachable: webs.justenergydeals.com",
         "url": "https://webs.justenergydeals.com/Generate_Docs/Generate_EflLinks.aspx?RID=IIbX7HYX5+A=&RCID=gNASPlhlupI=&L=6f+Ch9flI7k="
       },
       "inferredTdu": false,
@@ -22385,7 +22385,7 @@
         {
           "code": "label_refresh_failed",
           "label": "Fact sheet refresh failed; older label kept",
-          "detail": "The last refresh failed: HTTP 522"
+          "detail": "The last refresh failed: label host unreachable: webs.justenergydeals.com"
         }
       ],
       "deepValidation": {
@@ -22393,7 +22393,7 @@
         "reasons": [
           {
             "code": "label_refresh_failed",
-            "detail": "The last refresh failed: HTTP 522"
+            "detail": "The last refresh failed: label host unreachable: webs.justenergydeals.com"
           }
         ],
         "averages": [],
@@ -22401,7 +22401,7 @@
           "method": "unavailable",
           "status": "unavailable",
           "mismatchedFields": [],
-          "detail": "The last refresh failed: HTTP 522"
+          "detail": "The last refresh failed: label host unreachable: webs.justenergydeals.com"
         },
         "date": {
           "labelDate": "2026-12-04",
@@ -22712,7 +22712,7 @@
       "priceChecked": false,
       "labelAdvertised1000": 15.5,
       "labelFailure": {
-        "reason": "HTTP 522",
+        "reason": "label host unreachable: webs.justenergydeals.com",
         "url": "https://webs.justenergydeals.com/Generate_Docs/Generate_EflLinks.aspx?RID=F8VRfORJhdo=&RCID=gNASPlhlupI=&L=6f+Ch9flI7k="
       },
       "inferredTdu": false,
@@ -22829,7 +22829,7 @@
         {
           "code": "label_refresh_failed",
           "label": "Fact sheet refresh failed; older label kept",
-          "detail": "The last refresh failed: HTTP 522"
+          "detail": "The last refresh failed: label host unreachable: webs.justenergydeals.com"
         }
       ],
       "deepValidation": {
@@ -22837,7 +22837,7 @@
         "reasons": [
           {
             "code": "label_refresh_failed",
-            "detail": "The last refresh failed: HTTP 522"
+            "detail": "The last refresh failed: label host unreachable: webs.justenergydeals.com"
           }
         ],
         "averages": [],
@@ -22845,7 +22845,7 @@
           "method": "unavailable",
           "status": "unavailable",
           "mismatchedFields": [],
-          "detail": "The last refresh failed: HTTP 522"
+          "detail": "The last refresh failed: label host unreachable: webs.justenergydeals.com"
         },
         "date": {
           "labelDate": "2026-12-04",
@@ -28022,7 +28022,7 @@
       "priceChecked": false,
       "labelAdvertised1000": 9.3,
       "labelFailure": {
-        "reason": "fetch to webs.amigoenergy.com timed out after 30s",
+        "reason": "label host unreachable: webs.amigoenergy.com",
         "url": "https://webs.amigoenergy.com/Generate_Docs/Generate_EflLinks.aspx?RID=sgF65r4YM3I=&RCID=rv5fvOkFHh4=&L=6f+Ch9flI7k="
       },
       "inferredTdu": false,
@@ -28152,7 +28152,7 @@
         {
           "code": "label_refresh_failed",
           "label": "Fact sheet refresh failed; older label kept",
-          "detail": "The last refresh failed: fetch to webs.amigoenergy.com timed out after 30s"
+          "detail": "The last refresh failed: label host unreachable: webs.amigoenergy.com"
         }
       ],
       "deepValidation": {
@@ -28160,7 +28160,7 @@
         "reasons": [
           {
             "code": "label_refresh_failed",
-            "detail": "The last refresh failed: fetch to webs.amigoenergy.com timed out after 30s"
+            "detail": "The last refresh failed: label host unreachable: webs.amigoenergy.com"
           }
         ],
         "averages": [],
@@ -28168,7 +28168,7 @@
           "method": "unavailable",
           "status": "unavailable",
           "mismatchedFields": [],
-          "detail": "The last refresh failed: fetch to webs.amigoenergy.com timed out after 30s"
+          "detail": "The last refresh failed: label host unreachable: webs.amigoenergy.com"
         },
         "date": {
           "labelDate": "2026-12-04",
@@ -29060,7 +29060,7 @@
         {
           "code": "no_energy",
           "label": "No energy rate found",
-          "detail": "No energy charge was found on the label."
+          "detail": "No flat energy charge was found on the label; variable or bundled rates without a matching table are not verified."
         }
       ],
       "deepValidation": {
@@ -29068,7 +29068,7 @@
         "reasons": [
           {
             "code": "no_energy",
-            "detail": "No energy charge was found on the label."
+            "detail": "No flat energy charge was found on the label; variable or bundled rates without a matching table are not verified."
           }
         ],
         "averages": [
@@ -33919,7 +33919,7 @@
       "priceChecked": false,
       "labelAdvertised1000": 15.5,
       "labelFailure": {
-        "reason": "fetch to webs.amigoenergy.com timed out after 30s",
+        "reason": "label host unreachable: webs.amigoenergy.com",
         "url": "https://webs.amigoenergy.com/Generate_Docs/Generate_EflLinks.aspx?RID=BfnIuuEZljQ=&RCID=rv5fvOkFHh4=&L=6f+Ch9flI7k="
       },
       "inferredTdu": false,
@@ -34036,7 +34036,7 @@
         {
           "code": "label_refresh_failed",
           "label": "Fact sheet refresh failed; older label kept",
-          "detail": "The last refresh failed: fetch to webs.amigoenergy.com timed out after 30s"
+          "detail": "The last refresh failed: label host unreachable: webs.amigoenergy.com"
         }
       ],
       "deepValidation": {
@@ -34044,7 +34044,7 @@
         "reasons": [
           {
             "code": "label_refresh_failed",
-            "detail": "The last refresh failed: fetch to webs.amigoenergy.com timed out after 30s"
+            "detail": "The last refresh failed: label host unreachable: webs.amigoenergy.com"
           }
         ],
         "averages": [],
@@ -34052,7 +34052,7 @@
           "method": "unavailable",
           "status": "unavailable",
           "mismatchedFields": [],
-          "detail": "The last refresh failed: fetch to webs.amigoenergy.com timed out after 30s"
+          "detail": "The last refresh failed: label host unreachable: webs.amigoenergy.com"
         },
         "date": {
           "labelDate": "2026-12-04",
@@ -44111,7 +44111,7 @@
       "priceChecked": false,
       "labelAdvertised1000": 11.7,
       "labelFailure": {
-        "reason": "fetch to webs.taraenergy.com timed out after 30s",
+        "reason": "label host unreachable: webs.taraenergy.com",
         "url": "https://webs.taraenergy.com/Generate_Docs/Generate_EflLinks.aspx?RID=1H6L2MrwSIE=&RCID=cacW2cvK/I0=&L=6f+Ch9flI7k="
       },
       "inferredTdu": false,
@@ -44241,7 +44241,7 @@
         {
           "code": "label_refresh_failed",
           "label": "Fact sheet refresh failed; older label kept",
-          "detail": "The last refresh failed: fetch to webs.taraenergy.com timed out after 30s"
+          "detail": "The last refresh failed: label host unreachable: webs.taraenergy.com"
         }
       ],
       "deepValidation": {
@@ -44249,7 +44249,7 @@
         "reasons": [
           {
             "code": "label_refresh_failed",
-            "detail": "The last refresh failed: fetch to webs.taraenergy.com timed out after 30s"
+            "detail": "The last refresh failed: label host unreachable: webs.taraenergy.com"
           }
         ],
         "averages": [],
@@ -44257,7 +44257,7 @@
           "method": "unavailable",
           "status": "unavailable",
           "mismatchedFields": [],
-          "detail": "The last refresh failed: fetch to webs.taraenergy.com timed out after 30s"
+          "detail": "The last refresh failed: label host unreachable: webs.taraenergy.com"
         },
         "date": {
           "labelDate": "2026-12-04",
@@ -49561,7 +49561,7 @@
         {
           "code": "no_energy",
           "label": "No energy rate found",
-          "detail": "No energy charge was found on the label."
+          "detail": "No flat energy charge was found on the label; variable or bundled rates without a matching table are not verified."
         }
       ],
       "deepValidation": {
@@ -49569,7 +49569,7 @@
         "reasons": [
           {
             "code": "no_energy",
-            "detail": "No energy charge was found on the label."
+            "detail": "No flat energy charge was found on the label; variable or bundled rates without a matching table are not verified."
           }
         ],
         "averages": [
@@ -51121,7 +51121,7 @@
       "priceChecked": false,
       "labelAdvertised1000": 14.5,
       "labelFailure": {
-        "reason": "fetch to webs.amigoenergy.com timed out after 30s",
+        "reason": "label host unreachable: webs.amigoenergy.com",
         "url": "https://webs.amigoenergy.com/Generate_Docs/Generate_EflLinks.aspx?RID=CKis5l54v4Q=&RCID=rv5fvOkFHh4=&L=6f+Ch9flI7k="
       },
       "inferredTdu": false,
@@ -51238,7 +51238,7 @@
         {
           "code": "label_refresh_failed",
           "label": "Fact sheet refresh failed; older label kept",
-          "detail": "The last refresh failed: fetch to webs.amigoenergy.com timed out after 30s"
+          "detail": "The last refresh failed: label host unreachable: webs.amigoenergy.com"
         }
       ],
       "deepValidation": {
@@ -51246,7 +51246,7 @@
         "reasons": [
           {
             "code": "label_refresh_failed",
-            "detail": "The last refresh failed: fetch to webs.amigoenergy.com timed out after 30s"
+            "detail": "The last refresh failed: label host unreachable: webs.amigoenergy.com"
           }
         ],
         "averages": [],
@@ -51254,7 +51254,7 @@
           "method": "unavailable",
           "status": "unavailable",
           "mismatchedFields": [],
-          "detail": "The last refresh failed: fetch to webs.amigoenergy.com timed out after 30s"
+          "detail": "The last refresh failed: label host unreachable: webs.amigoenergy.com"
         },
         "date": {
           "labelDate": "2026-12-04",
@@ -53404,7 +53404,7 @@
       "newCustomer": true,
       "advertised1000": 19.8,
       "energy": null,
-      "allIn": null,
+      "allIn": 17.43,
       "delivery": 6.5611,
       "deliveryMonthly": 4.9,
       "deliveryStated": null,
@@ -53416,8 +53416,8 @@
       "credits": [],
       "creditsListed": [],
       "creditApplied": false,
-      "validation": "no_energy",
-      "labelValidation": "no_energy",
+      "validation": "mismatch",
+      "labelValidation": "mismatch",
       "labelMatch": "current",
       "priceChecked": false,
       "labelAdvertised1000": 19.8,
@@ -53451,15 +53451,21 @@
         "schema_version": 1,
         "energy": {
           "centsPerKwh": null,
-          "allInCentsPerKwh": null,
-          "parts": []
+          "allInCentsPerKwh": 17.43,
+          "parts": [
+            {
+              "label": "Bundle Rate",
+              "amount": 17.43,
+              "unit": "cents_per_kwh"
+            }
+          ]
         },
         "baseMonthlyUsd": null,
         "delivery": {
           "perKwhCents": null,
           "monthlyUsd": null,
           "stated": false,
-          "inferred": true
+          "inferred": false
         },
         "credits": [],
         "fees": {
@@ -53530,45 +53536,45 @@
       "deepVerified": false,
       "deepReasons": [
         {
-          "code": "no_energy",
-          "label": "No energy rate found",
-          "detail": "No energy charge was found on the label."
+          "code": "price_mismatch",
+          "label": "Charges do not match the listing price",
+          "detail": "The label's charges rebuild to 18.6¢ at 1,000 kWh, against 19.8¢ advertised."
         }
       ],
       "deepValidation": {
         "status": "unverified",
         "reasons": [
           {
-            "code": "no_energy",
-            "detail": "No energy charge was found on the label."
+            "code": "price_mismatch",
+            "detail": "The label's charges rebuild to 18.6¢ at 1,000 kWh, against 19.8¢ advertised."
           }
         ],
         "averages": [
           {
             "usageKwh": 500,
             "stated": 19.8,
-            "computedNoCredit": null,
-            "computedWithCredit": null,
-            "diff": null,
-            "pass": null,
+            "computedNoCredit": 19.77,
+            "computedWithCredit": 19.77,
+            "diff": 0.03,
+            "pass": true,
             "usedCredit": false
           },
           {
             "usageKwh": 1000,
             "stated": 18.6,
-            "computedNoCredit": null,
-            "computedWithCredit": null,
-            "diff": null,
-            "pass": null,
+            "computedNoCredit": 18.6,
+            "computedWithCredit": 18.6,
+            "diff": 0,
+            "pass": true,
             "usedCredit": false
           },
           {
             "usageKwh": 2000,
             "stated": 18,
-            "computedNoCredit": null,
-            "computedWithCredit": null,
-            "diff": null,
-            "pass": null,
+            "computedNoCredit": 18.015,
+            "computedWithCredit": 18.015,
+            "diff": 0.015,
+            "pass": true,
             "usedCredit": false
           }
         ],
@@ -53585,43 +53591,43 @@
         },
         "advertised": {
           "price": 19.8,
-          "implied": null,
-          "labelValidation": "no_energy"
+          "implied": 18.6,
+          "labelValidation": "mismatch"
         }
       },
       "estimateBills": {
-        "500": null,
-        "600": null,
-        "700": null,
-        "800": null,
-        "900": null,
-        "1000": null,
-        "1100": null,
-        "1200": null,
-        "1300": null,
-        "1400": null,
-        "1500": null,
-        "1600": null,
-        "1700": null,
-        "1800": null,
-        "1900": null,
-        "2000": null
+        "500": 98.85,
+        "600": 116.28,
+        "700": 133.71,
+        "800": 151.14,
+        "900": 168.57,
+        "1000": 186,
+        "1100": 203.43,
+        "1200": 220.86,
+        "1300": 238.29,
+        "1400": 255.72,
+        "1500": 273.15,
+        "1600": 290.58,
+        "1700": 308.01,
+        "1800": 325.44,
+        "1900": 342.87,
+        "2000": 360.3
       },
       "householdBills": [
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null
+        66.6,
+        121.68,
+        105.12,
+        155.85,
+        125.69,
+        211.27,
+        331.19,
+        398.99,
+        489.46,
+        433.85,
+        183.39,
+        121.51
       ],
-      "householdYear": null,
+      "householdYear": 2744.6,
       "hasCredit": false,
       "creditKnown": true,
       "noExitFee": true
@@ -58550,7 +58556,7 @@
       "newCustomer": true,
       "advertised1000": 18.8,
       "energy": null,
-      "allIn": null,
+      "allIn": 16.63,
       "delivery": 5.5751,
       "deliveryMonthly": 3.24,
       "deliveryStated": null,
@@ -58562,8 +58568,8 @@
       "credits": [],
       "creditsListed": [],
       "creditApplied": false,
-      "validation": "no_energy",
-      "labelValidation": "no_energy",
+      "validation": "mismatch",
+      "labelValidation": "mismatch",
       "labelMatch": "current",
       "priceChecked": false,
       "labelAdvertised1000": 18.8,
@@ -58597,15 +58603,21 @@
         "schema_version": 1,
         "energy": {
           "centsPerKwh": null,
-          "allInCentsPerKwh": null,
-          "parts": []
+          "allInCentsPerKwh": 16.63,
+          "parts": [
+            {
+              "label": "Bundle Rate",
+              "amount": 16.63,
+              "unit": "cents_per_kwh"
+            }
+          ]
         },
         "baseMonthlyUsd": null,
         "delivery": {
           "perKwhCents": null,
           "monthlyUsd": null,
           "stated": false,
-          "inferred": true
+          "inferred": false
         },
         "credits": [],
         "fees": {
@@ -58676,45 +58688,45 @@
       "deepVerified": false,
       "deepReasons": [
         {
-          "code": "no_energy",
-          "label": "No energy rate found",
-          "detail": "No energy charge was found on the label."
+          "code": "price_mismatch",
+          "label": "Charges do not match the listing price",
+          "detail": "The label's charges rebuild to 17.8¢ at 1,000 kWh, against 18.8¢ advertised."
         }
       ],
       "deepValidation": {
         "status": "unverified",
         "reasons": [
           {
-            "code": "no_energy",
-            "detail": "No energy charge was found on the label."
+            "code": "price_mismatch",
+            "detail": "The label's charges rebuild to 17.8¢ at 1,000 kWh, against 18.8¢ advertised."
           }
         ],
         "averages": [
           {
             "usageKwh": 500,
             "stated": 19,
-            "computedNoCredit": null,
-            "computedWithCredit": null,
-            "diff": null,
-            "pass": null,
+            "computedNoCredit": 18.97,
+            "computedWithCredit": 18.97,
+            "diff": 0.03,
+            "pass": true,
             "usedCredit": false
           },
           {
             "usageKwh": 1000,
             "stated": 17.8,
-            "computedNoCredit": null,
-            "computedWithCredit": null,
-            "diff": null,
-            "pass": null,
+            "computedNoCredit": 17.8,
+            "computedWithCredit": 17.8,
+            "diff": 0,
+            "pass": true,
             "usedCredit": false
           },
           {
             "usageKwh": 2000,
             "stated": 17.2,
-            "computedNoCredit": null,
-            "computedWithCredit": null,
-            "diff": null,
-            "pass": null,
+            "computedNoCredit": 17.215,
+            "computedWithCredit": 17.215,
+            "diff": 0.015,
+            "pass": true,
             "usedCredit": false
           }
         ],
@@ -58731,43 +58743,43 @@
         },
         "advertised": {
           "price": 18.8,
-          "implied": null,
-          "labelValidation": "no_energy"
+          "implied": 17.8,
+          "labelValidation": "mismatch"
         }
       },
       "estimateBills": {
-        "500": null,
-        "600": null,
-        "700": null,
-        "800": null,
-        "900": null,
-        "1000": null,
-        "1100": null,
-        "1200": null,
-        "1300": null,
-        "1400": null,
-        "1500": null,
-        "1600": null,
-        "1700": null,
-        "1800": null,
-        "1900": null,
-        "2000": null
+        "500": 94.85,
+        "600": 111.48,
+        "700": 128.11,
+        "800": 144.74,
+        "900": 161.37,
+        "1000": 178,
+        "1100": 194.63,
+        "1200": 211.26,
+        "1300": 227.89,
+        "1400": 244.52,
+        "1500": 261.15,
+        "1600": 277.78,
+        "1700": 294.41,
+        "1800": 311.04,
+        "1900": 327.67,
+        "2000": 344.3
       },
       "householdBills": [
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null
+        64.08,
+        116.64,
+        100.84,
+        149.23,
+        120.46,
+        202.11,
+        316.53,
+        381.22,
+        467.53,
+        414.48,
+        175.51,
+        116.47
       ],
-      "householdYear": null,
+      "householdYear": 2625.1,
       "hasCredit": false,
       "creditKnown": true,
       "noExitFee": true
@@ -62123,7 +62135,7 @@
       "priceChecked": false,
       "labelAdvertised1000": 14.9,
       "labelFailure": {
-        "reason": "HTTP 522",
+        "reason": "label host unreachable: webs.justenergydeals.com",
         "url": "https://webs.justenergydeals.com/Generate_Docs/Generate_EflLinks.aspx?RID=ffiZbWf+Qi8=&RCID=gNASPlhlupI=&L=6f+Ch9flI7k="
       },
       "inferredTdu": false,
@@ -62240,7 +62252,7 @@
         {
           "code": "label_refresh_failed",
           "label": "Fact sheet refresh failed; older label kept",
-          "detail": "The last refresh failed: HTTP 522"
+          "detail": "The last refresh failed: label host unreachable: webs.justenergydeals.com"
         }
       ],
       "deepValidation": {
@@ -62248,7 +62260,7 @@
         "reasons": [
           {
             "code": "label_refresh_failed",
-            "detail": "The last refresh failed: HTTP 522"
+            "detail": "The last refresh failed: label host unreachable: webs.justenergydeals.com"
           }
         ],
         "averages": [],
@@ -62256,7 +62268,7 @@
           "method": "unavailable",
           "status": "unavailable",
           "mismatchedFields": [],
-          "detail": "The last refresh failed: HTTP 522"
+          "detail": "The last refresh failed: label host unreachable: webs.justenergydeals.com"
         },
         "date": {
           "labelDate": "2026-12-04",
@@ -67475,7 +67487,7 @@
       "priceChecked": false,
       "labelAdvertised1000": 15.5,
       "labelFailure": {
-        "reason": "fetch to webs.amigoenergy.com timed out after 30s",
+        "reason": "label host unreachable: webs.amigoenergy.com",
         "url": "https://webs.amigoenergy.com/Generate_Docs/Generate_EflLinks.aspx?RID=A273rW86gpk=&RCID=rv5fvOkFHh4=&L=6f+Ch9flI7k="
       },
       "inferredTdu": false,
@@ -67592,7 +67604,7 @@
         {
           "code": "label_refresh_failed",
           "label": "Fact sheet refresh failed; older label kept",
-          "detail": "The last refresh failed: fetch to webs.amigoenergy.com timed out after 30s"
+          "detail": "The last refresh failed: label host unreachable: webs.amigoenergy.com"
         }
       ],
       "deepValidation": {
@@ -67600,7 +67612,7 @@
         "reasons": [
           {
             "code": "label_refresh_failed",
-            "detail": "The last refresh failed: fetch to webs.amigoenergy.com timed out after 30s"
+            "detail": "The last refresh failed: label host unreachable: webs.amigoenergy.com"
           }
         ],
         "averages": [],
@@ -67608,7 +67620,7 @@
           "method": "unavailable",
           "status": "unavailable",
           "mismatchedFields": [],
-          "detail": "The last refresh failed: fetch to webs.amigoenergy.com timed out after 30s"
+          "detail": "The last refresh failed: label host unreachable: webs.amigoenergy.com"
         },
         "date": {
           "labelDate": "2026-12-04",
@@ -68390,7 +68402,7 @@
       "priceChecked": false,
       "labelAdvertised1000": 10.1,
       "labelFailure": {
-        "reason": "fetch to webs.amigoenergy.com timed out after 30s",
+        "reason": "label host unreachable: webs.amigoenergy.com",
         "url": "https://webs.amigoenergy.com/Generate_Docs/Generate_EflLinks.aspx?RID=1tFJk6jBoZw=&RCID=rv5fvOkFHh4=&L=6f+Ch9flI7k="
       },
       "inferredTdu": false,
@@ -68520,7 +68532,7 @@
         {
           "code": "label_refresh_failed",
           "label": "Fact sheet refresh failed; older label kept",
-          "detail": "The last refresh failed: fetch to webs.amigoenergy.com timed out after 30s"
+          "detail": "The last refresh failed: label host unreachable: webs.amigoenergy.com"
         }
       ],
       "deepValidation": {
@@ -68528,7 +68540,7 @@
         "reasons": [
           {
             "code": "label_refresh_failed",
-            "detail": "The last refresh failed: fetch to webs.amigoenergy.com timed out after 30s"
+            "detail": "The last refresh failed: label host unreachable: webs.amigoenergy.com"
           }
         ],
         "averages": [],
@@ -68536,7 +68548,7 @@
           "method": "unavailable",
           "status": "unavailable",
           "mismatchedFields": [],
-          "detail": "The last refresh failed: fetch to webs.amigoenergy.com timed out after 30s"
+          "detail": "The last refresh failed: label host unreachable: webs.amigoenergy.com"
         },
         "date": {
           "labelDate": "2026-12-04",
@@ -72344,7 +72356,7 @@
       "priceChecked": false,
       "labelAdvertised1000": 11.7,
       "labelFailure": {
-        "reason": "fetch to webs.amigoenergy.com timed out after 30s",
+        "reason": "label host unreachable: webs.amigoenergy.com",
         "url": "https://webs.amigoenergy.com/Generate_Docs/Generate_EflLinks.aspx?RID=mFeFgerGRqA=&RCID=rv5fvOkFHh4=&L=6f+Ch9flI7k="
       },
       "inferredTdu": false,
@@ -72474,7 +72486,7 @@
         {
           "code": "label_refresh_failed",
           "label": "Fact sheet refresh failed; older label kept",
-          "detail": "The last refresh failed: fetch to webs.amigoenergy.com timed out after 30s"
+          "detail": "The last refresh failed: label host unreachable: webs.amigoenergy.com"
         }
       ],
       "deepValidation": {
@@ -72482,7 +72494,7 @@
         "reasons": [
           {
             "code": "label_refresh_failed",
-            "detail": "The last refresh failed: fetch to webs.amigoenergy.com timed out after 30s"
+            "detail": "The last refresh failed: label host unreachable: webs.amigoenergy.com"
           }
         ],
         "averages": [],
@@ -72490,7 +72502,7 @@
           "method": "unavailable",
           "status": "unavailable",
           "mismatchedFields": [],
-          "detail": "The last refresh failed: fetch to webs.amigoenergy.com timed out after 30s"
+          "detail": "The last refresh failed: label host unreachable: webs.amigoenergy.com"
         },
         "date": {
           "labelDate": "2026-12-04",
@@ -73780,7 +73792,7 @@
       "priceChecked": false,
       "labelAdvertised1000": 15.5,
       "labelFailure": {
-        "reason": "fetch to webs.taraenergy.com timed out after 30s",
+        "reason": "label host unreachable: webs.taraenergy.com",
         "url": "https://webs.taraenergy.com/Generate_Docs/Generate_EflLinks.aspx?RID=iNRG+F19+3M=&RCID=cacW2cvK/I0=&L=6f+Ch9flI7k="
       },
       "inferredTdu": false,
@@ -73897,7 +73909,7 @@
         {
           "code": "label_refresh_failed",
           "label": "Fact sheet refresh failed; older label kept",
-          "detail": "The last refresh failed: fetch to webs.taraenergy.com timed out after 30s"
+          "detail": "The last refresh failed: label host unreachable: webs.taraenergy.com"
         }
       ],
       "deepValidation": {
@@ -73905,7 +73917,7 @@
         "reasons": [
           {
             "code": "label_refresh_failed",
-            "detail": "The last refresh failed: fetch to webs.taraenergy.com timed out after 30s"
+            "detail": "The last refresh failed: label host unreachable: webs.taraenergy.com"
           }
         ],
         "averages": [],
@@ -73913,7 +73925,7 @@
           "method": "unavailable",
           "status": "unavailable",
           "mismatchedFields": [],
-          "detail": "The last refresh failed: fetch to webs.taraenergy.com timed out after 30s"
+          "detail": "The last refresh failed: label host unreachable: webs.taraenergy.com"
         },
         "date": {
           "labelDate": "2026-12-04",
@@ -80981,7 +80993,7 @@
       "priceChecked": false,
       "labelAdvertised1000": 10.3,
       "labelFailure": {
-        "reason": "fetch to webs.taraenergy.com timed out after 30s",
+        "reason": "label host unreachable: webs.taraenergy.com",
         "url": "https://webs.taraenergy.com/Generate_Docs/Generate_EflLinks.aspx?RID=rK2y5sPrSWk=&RCID=cacW2cvK/I0=&L=6f+Ch9flI7k="
       },
       "inferredTdu": false,
@@ -81111,7 +81123,7 @@
         {
           "code": "label_refresh_failed",
           "label": "Fact sheet refresh failed; older label kept",
-          "detail": "The last refresh failed: fetch to webs.taraenergy.com timed out after 30s"
+          "detail": "The last refresh failed: label host unreachable: webs.taraenergy.com"
         }
       ],
       "deepValidation": {
@@ -81119,7 +81131,7 @@
         "reasons": [
           {
             "code": "label_refresh_failed",
-            "detail": "The last refresh failed: fetch to webs.taraenergy.com timed out after 30s"
+            "detail": "The last refresh failed: label host unreachable: webs.taraenergy.com"
           }
         ],
         "averages": [],
@@ -81127,7 +81139,7 @@
           "method": "unavailable",
           "status": "unavailable",
           "mismatchedFields": [],
-          "detail": "The last refresh failed: fetch to webs.taraenergy.com timed out after 30s"
+          "detail": "The last refresh failed: label host unreachable: webs.taraenergy.com"
         },
         "date": {
           "labelDate": "2026-12-04",
@@ -82596,7 +82608,7 @@
       "priceChecked": false,
       "labelAdvertised1000": 16.9,
       "labelFailure": {
-        "reason": "HTTP 522",
+        "reason": "label host unreachable: webs.justenergydeals.com",
         "url": "https://webs.justenergydeals.com/Generate_Docs/Generate_EflLinks.aspx?RID=NHOcd2Hkv3E=&RCID=gNASPlhlupI=&L=6f+Ch9flI7k="
       },
       "inferredTdu": false,
@@ -82713,7 +82725,7 @@
         {
           "code": "label_refresh_failed",
           "label": "Fact sheet refresh failed; older label kept",
-          "detail": "The last refresh failed: HTTP 522"
+          "detail": "The last refresh failed: label host unreachable: webs.justenergydeals.com"
         }
       ],
       "deepValidation": {
@@ -82721,7 +82733,7 @@
         "reasons": [
           {
             "code": "label_refresh_failed",
-            "detail": "The last refresh failed: HTTP 522"
+            "detail": "The last refresh failed: label host unreachable: webs.justenergydeals.com"
           }
         ],
         "averages": [],
@@ -82729,7 +82741,7 @@
           "method": "unavailable",
           "status": "unavailable",
           "mismatchedFields": [],
-          "detail": "The last refresh failed: HTTP 522"
+          "detail": "The last refresh failed: label host unreachable: webs.justenergydeals.com"
         },
         "date": {
           "labelDate": "2026-12-04",
@@ -85116,7 +85128,7 @@
       "priceChecked": false,
       "labelAdvertised1000": 9.3,
       "labelFailure": {
-        "reason": "fetch to webs.taraenergy.com timed out after 30s",
+        "reason": "label host unreachable: webs.taraenergy.com",
         "url": "https://webs.taraenergy.com/Generate_Docs/Generate_EflLinks.aspx?RID=BHXcf9ee7oA=&RCID=cacW2cvK/I0=&L=6f+Ch9flI7k="
       },
       "inferredTdu": false,
@@ -85246,7 +85258,7 @@
         {
           "code": "label_refresh_failed",
           "label": "Fact sheet refresh failed; older label kept",
-          "detail": "The last refresh failed: fetch to webs.taraenergy.com timed out after 30s"
+          "detail": "The last refresh failed: label host unreachable: webs.taraenergy.com"
         }
       ],
       "deepValidation": {
@@ -85254,7 +85266,7 @@
         "reasons": [
           {
             "code": "label_refresh_failed",
-            "detail": "The last refresh failed: fetch to webs.taraenergy.com timed out after 30s"
+            "detail": "The last refresh failed: label host unreachable: webs.taraenergy.com"
           }
         ],
         "averages": [],
@@ -85262,7 +85274,7 @@
           "method": "unavailable",
           "status": "unavailable",
           "mismatchedFields": [],
-          "detail": "The last refresh failed: fetch to webs.taraenergy.com timed out after 30s"
+          "detail": "The last refresh failed: label host unreachable: webs.taraenergy.com"
         },
         "date": {
           "labelDate": "2026-12-04",
@@ -87879,7 +87891,7 @@
       "priceChecked": false,
       "labelAdvertised1000": 14.5,
       "labelFailure": {
-        "reason": "fetch to webs.taraenergy.com timed out after 30s",
+        "reason": "label host unreachable: webs.taraenergy.com",
         "url": "https://webs.taraenergy.com/Generate_Docs/Generate_EflLinks.aspx?RID=zdVg5Zt/4FY=&RCID=cacW2cvK/I0=&L=6f+Ch9flI7k="
       },
       "inferredTdu": false,
@@ -87996,7 +88008,7 @@
         {
           "code": "label_refresh_failed",
           "label": "Fact sheet refresh failed; older label kept",
-          "detail": "The last refresh failed: fetch to webs.taraenergy.com timed out after 30s"
+          "detail": "The last refresh failed: label host unreachable: webs.taraenergy.com"
         }
       ],
       "deepValidation": {
@@ -88004,7 +88016,7 @@
         "reasons": [
           {
             "code": "label_refresh_failed",
-            "detail": "The last refresh failed: fetch to webs.taraenergy.com timed out after 30s"
+            "detail": "The last refresh failed: label host unreachable: webs.taraenergy.com"
           }
         ],
         "averages": [],
@@ -88012,7 +88024,7 @@
           "method": "unavailable",
           "status": "unavailable",
           "mismatchedFields": [],
-          "detail": "The last refresh failed: fetch to webs.taraenergy.com timed out after 30s"
+          "detail": "The last refresh failed: label host unreachable: webs.taraenergy.com"
         },
         "date": {
           "labelDate": "2026-12-04",
@@ -88794,7 +88806,7 @@
       "priceChecked": false,
       "labelAdvertised1000": 15.5,
       "labelFailure": {
-        "reason": "fetch to webs.taraenergy.com timed out after 30s",
+        "reason": "label host unreachable: webs.taraenergy.com",
         "url": "https://webs.taraenergy.com/Generate_Docs/Generate_EflLinks.aspx?RID=jbDVWLK5VfU=&RCID=cacW2cvK/I0=&L=6f+Ch9flI7k="
       },
       "inferredTdu": false,
@@ -88911,7 +88923,7 @@
         {
           "code": "label_refresh_failed",
           "label": "Fact sheet refresh failed; older label kept",
-          "detail": "The last refresh failed: fetch to webs.taraenergy.com timed out after 30s"
+          "detail": "The last refresh failed: label host unreachable: webs.taraenergy.com"
         }
       ],
       "deepValidation": {
@@ -88919,7 +88931,7 @@
         "reasons": [
           {
             "code": "label_refresh_failed",
-            "detail": "The last refresh failed: fetch to webs.taraenergy.com timed out after 30s"
+            "detail": "The last refresh failed: label host unreachable: webs.taraenergy.com"
           }
         ],
         "averages": [],
@@ -88927,7 +88939,7 @@
           "method": "unavailable",
           "status": "unavailable",
           "mismatchedFields": [],
-          "detail": "The last refresh failed: fetch to webs.taraenergy.com timed out after 30s"
+          "detail": "The last refresh failed: label host unreachable: webs.taraenergy.com"
         },
         "date": {
           "labelDate": "2026-12-04",
@@ -92276,7 +92288,7 @@
       "priceChecked": false,
       "labelAdvertised1000": 14.9,
       "labelFailure": {
-        "reason": "fetch to webs.taraenergy.com timed out after 30s",
+        "reason": "label host unreachable: webs.taraenergy.com",
         "url": "https://webs.taraenergy.com/Generate_Docs/Generate_EflLinks.aspx?RID=9go1u2iCjqo=&RCID=cacW2cvK/I0=&L=6f+Ch9flI7k="
       },
       "inferredTdu": false,
@@ -92393,7 +92405,7 @@
         {
           "code": "label_refresh_failed",
           "label": "Fact sheet refresh failed; older label kept",
-          "detail": "The last refresh failed: fetch to webs.taraenergy.com timed out after 30s"
+          "detail": "The last refresh failed: label host unreachable: webs.taraenergy.com"
         }
       ],
       "deepValidation": {
@@ -92401,7 +92413,7 @@
         "reasons": [
           {
             "code": "label_refresh_failed",
-            "detail": "The last refresh failed: fetch to webs.taraenergy.com timed out after 30s"
+            "detail": "The last refresh failed: label host unreachable: webs.taraenergy.com"
           }
         ],
         "averages": [],
@@ -92409,7 +92421,7 @@
           "method": "unavailable",
           "status": "unavailable",
           "mismatchedFields": [],
-          "detail": "The last refresh failed: fetch to webs.taraenergy.com timed out after 30s"
+          "detail": "The last refresh failed: label host unreachable: webs.taraenergy.com"
         },
         "date": {
           "labelDate": "2026-12-04",
@@ -97397,7 +97409,7 @@
       "priceChecked": false,
       "labelAdvertised1000": 15.5,
       "labelFailure": {
-        "reason": "fetch to webs.taraenergy.com timed out after 30s",
+        "reason": "label host unreachable: webs.taraenergy.com",
         "url": "https://webs.taraenergy.com/Generate_Docs/Generate_EflLinks.aspx?RID=XNXhI5oJzC8=&RCID=cacW2cvK/I0=&L=6f+Ch9flI7k="
       },
       "inferredTdu": false,
@@ -97514,7 +97526,7 @@
         {
           "code": "label_refresh_failed",
           "label": "Fact sheet refresh failed; older label kept",
-          "detail": "The last refresh failed: fetch to webs.taraenergy.com timed out after 30s"
+          "detail": "The last refresh failed: label host unreachable: webs.taraenergy.com"
         }
       ],
       "deepValidation": {
@@ -97522,7 +97534,7 @@
         "reasons": [
           {
             "code": "label_refresh_failed",
-            "detail": "The last refresh failed: fetch to webs.taraenergy.com timed out after 30s"
+            "detail": "The last refresh failed: label host unreachable: webs.taraenergy.com"
           }
         ],
         "averages": [],
@@ -97530,7 +97542,7 @@
           "method": "unavailable",
           "status": "unavailable",
           "mismatchedFields": [],
-          "detail": "The last refresh failed: fetch to webs.taraenergy.com timed out after 30s"
+          "detail": "The last refresh failed: label host unreachable: webs.taraenergy.com"
         },
         "date": {
           "labelDate": "2026-12-04",
@@ -103839,7 +103851,7 @@
         {
           "code": "no_energy",
           "label": "No energy rate found",
-          "detail": "No energy charge was found on the label."
+          "detail": "No flat energy charge was found on the label; variable or bundled rates without a matching table are not verified."
         }
       ],
       "deepValidation": {
@@ -103847,7 +103859,7 @@
         "reasons": [
           {
             "code": "no_energy",
-            "detail": "No energy charge was found on the label."
+            "detail": "No flat energy charge was found on the label; variable or bundled rates without a matching table are not verified."
           }
         ],
         "averages": [
@@ -104652,7 +104664,7 @@
       "priceChecked": false,
       "labelAdvertised1000": 15.5,
       "labelFailure": {
-        "reason": "fetch to webs.taraenergy.com timed out after 30s",
+        "reason": "label host unreachable: webs.taraenergy.com",
         "url": "https://webs.taraenergy.com/Generate_Docs/Generate_EflLinks.aspx?RID=ZLQfjOoVTQc=&RCID=cacW2cvK/I0=&L=6f+Ch9flI7k="
       },
       "inferredTdu": false,
@@ -104769,7 +104781,7 @@
         {
           "code": "label_refresh_failed",
           "label": "Fact sheet refresh failed; older label kept",
-          "detail": "The last refresh failed: fetch to webs.taraenergy.com timed out after 30s"
+          "detail": "The last refresh failed: label host unreachable: webs.taraenergy.com"
         }
       ],
       "deepValidation": {
@@ -104777,7 +104789,7 @@
         "reasons": [
           {
             "code": "label_refresh_failed",
-            "detail": "The last refresh failed: fetch to webs.taraenergy.com timed out after 30s"
+            "detail": "The last refresh failed: label host unreachable: webs.taraenergy.com"
           }
         ],
         "averages": [],
@@ -104785,7 +104797,7 @@
           "method": "unavailable",
           "status": "unavailable",
           "mismatchedFields": [],
-          "detail": "The last refresh failed: fetch to webs.taraenergy.com timed out after 30s"
+          "detail": "The last refresh failed: label host unreachable: webs.taraenergy.com"
         },
         "date": {
           "labelDate": "2026-12-04",
@@ -110105,7 +110117,7 @@
         {
           "code": "no_energy",
           "label": "No energy rate found",
-          "detail": "No energy charge was found on the label."
+          "detail": "No flat energy charge was found on the label; variable or bundled rates without a matching table are not verified."
         }
       ],
       "deepValidation": {
@@ -110113,7 +110125,7 @@
         "reasons": [
           {
             "code": "no_energy",
-            "detail": "No energy charge was found on the label."
+            "detail": "No flat energy charge was found on the label; variable or bundled rates without a matching table are not verified."
           }
         ],
         "averages": [
@@ -114903,7 +114915,7 @@
       "priceChecked": false,
       "labelAdvertised1000": 14.5,
       "labelFailure": {
-        "reason": "skipped: webs.justenergydeals.com failed repeatedly",
+        "reason": "label host unreachable: webs.justenergydeals.com",
         "url": "https://webs.justenergydeals.com/Generate_Docs/Generate_EflLinks.aspx?RID=JeLj3Asxp+g=&RCID=gNASPlhlupI=&L=6f+Ch9flI7k="
       },
       "inferredTdu": false,
@@ -115020,7 +115032,7 @@
         {
           "code": "label_refresh_failed",
           "label": "Fact sheet refresh failed; older label kept",
-          "detail": "The last refresh failed: skipped: webs.justenergydeals.com failed repeatedly"
+          "detail": "The last refresh failed: label host unreachable: webs.justenergydeals.com"
         }
       ],
       "deepValidation": {
@@ -115028,7 +115040,7 @@
         "reasons": [
           {
             "code": "label_refresh_failed",
-            "detail": "The last refresh failed: skipped: webs.justenergydeals.com failed repeatedly"
+            "detail": "The last refresh failed: label host unreachable: webs.justenergydeals.com"
           }
         ],
         "averages": [],
@@ -115036,7 +115048,7 @@
           "method": "unavailable",
           "status": "unavailable",
           "mismatchedFields": [],
-          "detail": "The last refresh failed: skipped: webs.justenergydeals.com failed repeatedly"
+          "detail": "The last refresh failed: label host unreachable: webs.justenergydeals.com"
         },
         "date": {
           "labelDate": "2026-12-04",
@@ -116950,7 +116962,7 @@
       "priceChecked": false,
       "labelAdvertised1000": 8.9,
       "labelFailure": {
-        "reason": "fetch to webs.amigoenergy.com timed out after 30s",
+        "reason": "label host unreachable: webs.amigoenergy.com",
         "url": "https://webs.amigoenergy.com/Generate_Docs/Generate_EflLinks.aspx?RID=eb1t1wIDNjY=&RCID=rv5fvOkFHh4=&L=6f+Ch9flI7k="
       },
       "inferredTdu": false,
@@ -117080,7 +117092,7 @@
         {
           "code": "label_refresh_failed",
           "label": "Fact sheet refresh failed; older label kept",
-          "detail": "The last refresh failed: fetch to webs.amigoenergy.com timed out after 30s"
+          "detail": "The last refresh failed: label host unreachable: webs.amigoenergy.com"
         }
       ],
       "deepValidation": {
@@ -117088,7 +117100,7 @@
         "reasons": [
           {
             "code": "label_refresh_failed",
-            "detail": "The last refresh failed: fetch to webs.amigoenergy.com timed out after 30s"
+            "detail": "The last refresh failed: label host unreachable: webs.amigoenergy.com"
           }
         ],
         "averages": [],
@@ -117096,7 +117108,7 @@
           "method": "unavailable",
           "status": "unavailable",
           "mismatchedFields": [],
-          "detail": "The last refresh failed: fetch to webs.amigoenergy.com timed out after 30s"
+          "detail": "The last refresh failed: label host unreachable: webs.amigoenergy.com"
         },
         "date": {
           "labelDate": "2026-12-04",
@@ -124039,7 +124051,7 @@
         {
           "code": "no_energy",
           "label": "No energy rate found",
-          "detail": "No energy charge was found on the label."
+          "detail": "No flat energy charge was found on the label; variable or bundled rates without a matching table are not verified."
         }
       ],
       "deepValidation": {
@@ -124047,7 +124059,7 @@
         "reasons": [
           {
             "code": "no_energy",
-            "detail": "No energy charge was found on the label."
+            "detail": "No flat energy charge was found on the label; variable or bundled rates without a matching table are not verified."
           }
         ],
         "averages": [
@@ -125802,7 +125814,7 @@
       "priceChecked": false,
       "labelAdvertised1000": 16.9,
       "labelFailure": {
-        "reason": "fetch to webs.amigoenergy.com timed out after 30s",
+        "reason": "label host unreachable: webs.amigoenergy.com",
         "url": "https://webs.amigoenergy.com/Generate_Docs/Generate_EflLinks.aspx?RID=iKbu8oNVhHg=&RCID=rv5fvOkFHh4=&L=6f+Ch9flI7k="
       },
       "inferredTdu": false,
@@ -125919,7 +125931,7 @@
         {
           "code": "label_refresh_failed",
           "label": "Fact sheet refresh failed; older label kept",
-          "detail": "The last refresh failed: fetch to webs.amigoenergy.com timed out after 30s"
+          "detail": "The last refresh failed: label host unreachable: webs.amigoenergy.com"
         }
       ],
       "deepValidation": {
@@ -125927,7 +125939,7 @@
         "reasons": [
           {
             "code": "label_refresh_failed",
-            "detail": "The last refresh failed: fetch to webs.amigoenergy.com timed out after 30s"
+            "detail": "The last refresh failed: label host unreachable: webs.amigoenergy.com"
           }
         ],
         "averages": [],
@@ -125935,7 +125947,7 @@
           "method": "unavailable",
           "status": "unavailable",
           "mismatchedFields": [],
-          "detail": "The last refresh failed: fetch to webs.amigoenergy.com timed out after 30s"
+          "detail": "The last refresh failed: label host unreachable: webs.amigoenergy.com"
         },
         "date": {
           "labelDate": "2026-12-04",
@@ -128106,7 +128118,7 @@
       "priceChecked": false,
       "labelAdvertised1000": 14.5,
       "labelFailure": {
-        "reason": "fetch to webs.amigoenergy.com timed out after 30s",
+        "reason": "label host unreachable: webs.amigoenergy.com",
         "url": "https://webs.amigoenergy.com/Generate_Docs/Generate_EflLinks.aspx?RID=KoZWbD3dNI4=&RCID=rv5fvOkFHh4=&L=6f+Ch9flI7k="
       },
       "inferredTdu": false,
@@ -128223,7 +128235,7 @@
         {
           "code": "label_refresh_failed",
           "label": "Fact sheet refresh failed; older label kept",
-          "detail": "The last refresh failed: fetch to webs.amigoenergy.com timed out after 30s"
+          "detail": "The last refresh failed: label host unreachable: webs.amigoenergy.com"
         }
       ],
       "deepValidation": {
@@ -128231,7 +128243,7 @@
         "reasons": [
           {
             "code": "label_refresh_failed",
-            "detail": "The last refresh failed: fetch to webs.amigoenergy.com timed out after 30s"
+            "detail": "The last refresh failed: label host unreachable: webs.amigoenergy.com"
           }
         ],
         "averages": [],
@@ -128239,7 +128251,7 @@
           "method": "unavailable",
           "status": "unavailable",
           "mismatchedFields": [],
-          "detail": "The last refresh failed: fetch to webs.amigoenergy.com timed out after 30s"
+          "detail": "The last refresh failed: label host unreachable: webs.amigoenergy.com"
         },
         "date": {
           "labelDate": "2026-12-04",
@@ -128573,7 +128585,7 @@
       "priceChecked": false,
       "labelAdvertised1000": 9.2,
       "labelFailure": {
-        "reason": "skipped: webs.taraenergy.com failed repeatedly",
+        "reason": "label host unreachable: webs.taraenergy.com",
         "url": "https://webs.taraenergy.com/Generate_Docs/Generate_EflLinks.aspx?RID=oJ6//wWTPmg=&RCID=cacW2cvK/I0=&L=6f+Ch9flI7k="
       },
       "inferredTdu": false,
@@ -128703,7 +128715,7 @@
         {
           "code": "label_refresh_failed",
           "label": "Fact sheet refresh failed; older label kept",
-          "detail": "The last refresh failed: skipped: webs.taraenergy.com failed repeatedly"
+          "detail": "The last refresh failed: label host unreachable: webs.taraenergy.com"
         }
       ],
       "deepValidation": {
@@ -128711,7 +128723,7 @@
         "reasons": [
           {
             "code": "label_refresh_failed",
-            "detail": "The last refresh failed: skipped: webs.taraenergy.com failed repeatedly"
+            "detail": "The last refresh failed: label host unreachable: webs.taraenergy.com"
           }
         ],
         "averages": [],
@@ -128719,7 +128731,7 @@
           "method": "unavailable",
           "status": "unavailable",
           "mismatchedFields": [],
-          "detail": "The last refresh failed: skipped: webs.taraenergy.com failed repeatedly"
+          "detail": "The last refresh failed: label host unreachable: webs.taraenergy.com"
         },
         "date": {
           "labelDate": "2026-12-04",
@@ -129030,7 +129042,7 @@
       "priceChecked": false,
       "labelAdvertised1000": 14.9,
       "labelFailure": {
-        "reason": "fetch to webs.amigoenergy.com timed out after 30s",
+        "reason": "label host unreachable: webs.amigoenergy.com",
         "url": "https://webs.amigoenergy.com/Generate_Docs/Generate_EflLinks.aspx?RID=FmU1axfKZP4=&RCID=rv5fvOkFHh4=&L=6f+Ch9flI7k="
       },
       "inferredTdu": false,
@@ -129147,7 +129159,7 @@
         {
           "code": "label_refresh_failed",
           "label": "Fact sheet refresh failed; older label kept",
-          "detail": "The last refresh failed: fetch to webs.amigoenergy.com timed out after 30s"
+          "detail": "The last refresh failed: label host unreachable: webs.amigoenergy.com"
         }
       ],
       "deepValidation": {
@@ -129155,7 +129167,7 @@
         "reasons": [
           {
             "code": "label_refresh_failed",
-            "detail": "The last refresh failed: fetch to webs.amigoenergy.com timed out after 30s"
+            "detail": "The last refresh failed: label host unreachable: webs.amigoenergy.com"
           }
         ],
         "averages": [],
@@ -129163,7 +129175,7 @@
           "method": "unavailable",
           "status": "unavailable",
           "mismatchedFields": [],
-          "detail": "The last refresh failed: fetch to webs.amigoenergy.com timed out after 30s"
+          "detail": "The last refresh failed: label host unreachable: webs.amigoenergy.com"
         },
         "date": {
           "labelDate": "2026-12-04",
@@ -129474,7 +129486,7 @@
       "priceChecked": false,
       "labelAdvertised1000": 11.7,
       "labelFailure": {
-        "reason": "skipped: webs.justenergydeals.com failed repeatedly",
+        "reason": "label host unreachable: webs.justenergydeals.com",
         "url": "https://webs.justenergydeals.com/Generate_Docs/Generate_EflLinks.aspx?RID=Ba5zvyMb9IA=&RCID=gNASPlhlupI=&L=6f+Ch9flI7k="
       },
       "inferredTdu": false,
@@ -129604,7 +129616,7 @@
         {
           "code": "label_refresh_failed",
           "label": "Fact sheet refresh failed; older label kept",
-          "detail": "The last refresh failed: skipped: webs.justenergydeals.com failed repeatedly"
+          "detail": "The last refresh failed: label host unreachable: webs.justenergydeals.com"
         }
       ],
       "deepValidation": {
@@ -129612,7 +129624,7 @@
         "reasons": [
           {
             "code": "label_refresh_failed",
-            "detail": "The last refresh failed: skipped: webs.justenergydeals.com failed repeatedly"
+            "detail": "The last refresh failed: label host unreachable: webs.justenergydeals.com"
           }
         ],
         "averages": [],
@@ -129620,7 +129632,7 @@
           "method": "unavailable",
           "status": "unavailable",
           "mismatchedFields": [],
-          "detail": "The last refresh failed: skipped: webs.justenergydeals.com failed repeatedly"
+          "detail": "The last refresh failed: label host unreachable: webs.justenergydeals.com"
         },
         "date": {
           "labelDate": "2026-12-04",
@@ -138599,7 +138611,7 @@
       "priceChecked": false,
       "labelAdvertised1000": 15.5,
       "labelFailure": {
-        "reason": "skipped: webs.amigoenergy.com failed repeatedly",
+        "reason": "label host unreachable: webs.amigoenergy.com",
         "url": "https://webs.amigoenergy.com/Generate_Docs/Generate_EflLinks.aspx?RID=X+DerimDMy8=&RCID=rv5fvOkFHh4=&L=6f+Ch9flI7k="
       },
       "inferredTdu": false,
@@ -138716,7 +138728,7 @@
         {
           "code": "label_refresh_failed",
           "label": "Fact sheet refresh failed; older label kept",
-          "detail": "The last refresh failed: skipped: webs.amigoenergy.com failed repeatedly"
+          "detail": "The last refresh failed: label host unreachable: webs.amigoenergy.com"
         }
       ],
       "deepValidation": {
@@ -138724,7 +138736,7 @@
         "reasons": [
           {
             "code": "label_refresh_failed",
-            "detail": "The last refresh failed: skipped: webs.amigoenergy.com failed repeatedly"
+            "detail": "The last refresh failed: label host unreachable: webs.amigoenergy.com"
           }
         ],
         "averages": [],
@@ -138732,7 +138744,7 @@
           "method": "unavailable",
           "status": "unavailable",
           "mismatchedFields": [],
-          "detail": "The last refresh failed: skipped: webs.amigoenergy.com failed repeatedly"
+          "detail": "The last refresh failed: label host unreachable: webs.amigoenergy.com"
         },
         "date": {
           "labelDate": "2026-12-04",
@@ -140662,7 +140674,7 @@
       "priceChecked": false,
       "labelAdvertised1000": 10.1,
       "labelFailure": {
-        "reason": "skipped: webs.justenergydeals.com failed repeatedly",
+        "reason": "label host unreachable: webs.justenergydeals.com",
         "url": "https://webs.justenergydeals.com/Generate_Docs/Generate_EflLinks.aspx?RID=xzHEKmkXD0A=&RCID=gNASPlhlupI=&L=6f+Ch9flI7k="
       },
       "inferredTdu": false,
@@ -140792,7 +140804,7 @@
         {
           "code": "label_refresh_failed",
           "label": "Fact sheet refresh failed; older label kept",
-          "detail": "The last refresh failed: skipped: webs.justenergydeals.com failed repeatedly"
+          "detail": "The last refresh failed: label host unreachable: webs.justenergydeals.com"
         }
       ],
       "deepValidation": {
@@ -140800,7 +140812,7 @@
         "reasons": [
           {
             "code": "label_refresh_failed",
-            "detail": "The last refresh failed: skipped: webs.justenergydeals.com failed repeatedly"
+            "detail": "The last refresh failed: label host unreachable: webs.justenergydeals.com"
           }
         ],
         "averages": [],
@@ -140808,7 +140820,7 @@
           "method": "unavailable",
           "status": "unavailable",
           "mismatchedFields": [],
-          "detail": "The last refresh failed: skipped: webs.justenergydeals.com failed repeatedly"
+          "detail": "The last refresh failed: label host unreachable: webs.justenergydeals.com"
         },
         "date": {
           "labelDate": "2026-12-04",
@@ -142519,7 +142531,7 @@
       "priceChecked": false,
       "labelAdvertised1000": 14.9,
       "labelFailure": {
-        "reason": "skipped: webs.amigoenergy.com failed repeatedly",
+        "reason": "label host unreachable: webs.amigoenergy.com",
         "url": "https://webs.amigoenergy.com/Generate_Docs/Generate_EflLinks.aspx?RID=S8UvhovVo/k=&RCID=rv5fvOkFHh4=&L=6f+Ch9flI7k="
       },
       "inferredTdu": false,
@@ -142636,7 +142648,7 @@
         {
           "code": "label_refresh_failed",
           "label": "Fact sheet refresh failed; older label kept",
-          "detail": "The last refresh failed: skipped: webs.amigoenergy.com failed repeatedly"
+          "detail": "The last refresh failed: label host unreachable: webs.amigoenergy.com"
         }
       ],
       "deepValidation": {
@@ -142644,7 +142656,7 @@
         "reasons": [
           {
             "code": "label_refresh_failed",
-            "detail": "The last refresh failed: skipped: webs.amigoenergy.com failed repeatedly"
+            "detail": "The last refresh failed: label host unreachable: webs.amigoenergy.com"
           }
         ],
         "averages": [],
@@ -142652,7 +142664,7 @@
           "method": "unavailable",
           "status": "unavailable",
           "mismatchedFields": [],
-          "detail": "The last refresh failed: skipped: webs.amigoenergy.com failed repeatedly"
+          "detail": "The last refresh failed: label host unreachable: webs.amigoenergy.com"
         },
         "date": {
           "labelDate": "2026-12-04",
@@ -148083,7 +148095,7 @@
       "priceChecked": false,
       "labelAdvertised1000": 9.2,
       "labelFailure": {
-        "reason": "skipped: webs.amigoenergy.com failed repeatedly",
+        "reason": "label host unreachable: webs.amigoenergy.com",
         "url": "https://webs.amigoenergy.com/Generate_Docs/Generate_EflLinks.aspx?RID=c+WwLiGtG8g=&RCID=rv5fvOkFHh4=&L=6f+Ch9flI7k="
       },
       "inferredTdu": false,
@@ -148213,7 +148225,7 @@
         {
           "code": "label_refresh_failed",
           "label": "Fact sheet refresh failed; older label kept",
-          "detail": "The last refresh failed: skipped: webs.amigoenergy.com failed repeatedly"
+          "detail": "The last refresh failed: label host unreachable: webs.amigoenergy.com"
         }
       ],
       "deepValidation": {
@@ -148221,7 +148233,7 @@
         "reasons": [
           {
             "code": "label_refresh_failed",
-            "detail": "The last refresh failed: skipped: webs.amigoenergy.com failed repeatedly"
+            "detail": "The last refresh failed: label host unreachable: webs.amigoenergy.com"
           }
         ],
         "averages": [],
@@ -148229,7 +148241,7 @@
           "method": "unavailable",
           "status": "unavailable",
           "mismatchedFields": [],
-          "detail": "The last refresh failed: skipped: webs.amigoenergy.com failed repeatedly"
+          "detail": "The last refresh failed: label host unreachable: webs.amigoenergy.com"
         },
         "date": {
           "labelDate": "2026-12-04",
@@ -148540,7 +148552,7 @@
       "priceChecked": false,
       "labelAdvertised1000": 16.9,
       "labelFailure": {
-        "reason": "skipped: webs.taraenergy.com failed repeatedly",
+        "reason": "label host unreachable: webs.taraenergy.com",
         "url": "https://webs.taraenergy.com/Generate_Docs/Generate_EflLinks.aspx?RID=bhlhtD45O98=&RCID=cacW2cvK/I0=&L=6f+Ch9flI7k="
       },
       "inferredTdu": false,
@@ -148657,7 +148669,7 @@
         {
           "code": "label_refresh_failed",
           "label": "Fact sheet refresh failed; older label kept",
-          "detail": "The last refresh failed: skipped: webs.taraenergy.com failed repeatedly"
+          "detail": "The last refresh failed: label host unreachable: webs.taraenergy.com"
         }
       ],
       "deepValidation": {
@@ -148665,7 +148677,7 @@
         "reasons": [
           {
             "code": "label_refresh_failed",
-            "detail": "The last refresh failed: skipped: webs.taraenergy.com failed repeatedly"
+            "detail": "The last refresh failed: label host unreachable: webs.taraenergy.com"
           }
         ],
         "averages": [],
@@ -148673,7 +148685,7 @@
           "method": "unavailable",
           "status": "unavailable",
           "mismatchedFields": [],
-          "detail": "The last refresh failed: skipped: webs.taraenergy.com failed repeatedly"
+          "detail": "The last refresh failed: label host unreachable: webs.taraenergy.com"
         },
         "date": {
           "labelDate": "2026-12-04",
@@ -166865,7 +166877,7 @@
       "newCustomer": true,
       "advertised1000": 21,
       "energy": null,
-      "allIn": null,
+      "allIn": 18.63,
       "delivery": 6.8673,
       "deliveryMonthly": 4.06,
       "deliveryStated": null,
@@ -166877,8 +166889,8 @@
       "credits": [],
       "creditsListed": [],
       "creditApplied": false,
-      "validation": "no_energy",
-      "labelValidation": "no_energy",
+      "validation": "mismatch",
+      "labelValidation": "mismatch",
       "labelMatch": "current",
       "priceChecked": false,
       "labelAdvertised1000": 21,
@@ -166912,15 +166924,21 @@
         "schema_version": 1,
         "energy": {
           "centsPerKwh": null,
-          "allInCentsPerKwh": null,
-          "parts": []
+          "allInCentsPerKwh": 18.63,
+          "parts": [
+            {
+              "label": "Bundle Rate",
+              "amount": 18.63,
+              "unit": "cents_per_kwh"
+            }
+          ]
         },
         "baseMonthlyUsd": null,
         "delivery": {
           "perKwhCents": null,
           "monthlyUsd": null,
           "stated": false,
-          "inferred": true
+          "inferred": false
         },
         "credits": [],
         "fees": {
@@ -166991,45 +167009,45 @@
       "deepVerified": false,
       "deepReasons": [
         {
-          "code": "no_energy",
-          "label": "No energy rate found",
-          "detail": "No energy charge was found on the label."
+          "code": "price_mismatch",
+          "label": "Charges do not match the listing price",
+          "detail": "The label's charges rebuild to 19.8¢ at 1,000 kWh, against 21¢ advertised."
         }
       ],
       "deepValidation": {
         "status": "unverified",
         "reasons": [
           {
-            "code": "no_energy",
-            "detail": "No energy charge was found on the label."
+            "code": "price_mismatch",
+            "detail": "The label's charges rebuild to 19.8¢ at 1,000 kWh, against 21¢ advertised."
           }
         ],
         "averages": [
           {
             "usageKwh": 500,
             "stated": 21,
-            "computedNoCredit": null,
-            "computedWithCredit": null,
-            "diff": null,
-            "pass": null,
+            "computedNoCredit": 20.97,
+            "computedWithCredit": 20.97,
+            "diff": 0.03,
+            "pass": true,
             "usedCredit": false
           },
           {
             "usageKwh": 1000,
             "stated": 19.8,
-            "computedNoCredit": null,
-            "computedWithCredit": null,
-            "diff": null,
-            "pass": null,
+            "computedNoCredit": 19.8,
+            "computedWithCredit": 19.8,
+            "diff": 0,
+            "pass": true,
             "usedCredit": false
           },
           {
             "usageKwh": 2000,
             "stated": 19.2,
-            "computedNoCredit": null,
-            "computedWithCredit": null,
-            "diff": null,
-            "pass": null,
+            "computedNoCredit": 19.215,
+            "computedWithCredit": 19.215,
+            "diff": 0.015,
+            "pass": true,
             "usedCredit": false
           }
         ],
@@ -167046,43 +167064,43 @@
         },
         "advertised": {
           "price": 21,
-          "implied": null,
-          "labelValidation": "no_energy"
+          "implied": 19.8,
+          "labelValidation": "mismatch"
         }
       },
       "estimateBills": {
-        "500": null,
-        "600": null,
-        "700": null,
-        "800": null,
-        "900": null,
-        "1000": null,
-        "1100": null,
-        "1200": null,
-        "1300": null,
-        "1400": null,
-        "1500": null,
-        "1600": null,
-        "1700": null,
-        "1800": null,
-        "1900": null,
-        "2000": null
+        "500": 104.85,
+        "600": 123.48,
+        "700": 142.11,
+        "800": 160.74,
+        "900": 179.37,
+        "1000": 198,
+        "1100": 216.63,
+        "1200": 235.26,
+        "1300": 253.89,
+        "1400": 272.52,
+        "1500": 291.15,
+        "1600": 309.78,
+        "1700": 328.41,
+        "1800": 347.04,
+        "1900": 365.67,
+        "2000": 384.3
       },
       "householdBills": [
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null
+        70.38,
+        129.26,
+        111.56,
+        165.77,
+        133.54,
+        225.01,
+        353.19,
+        425.66,
+        522.35,
+        462.92,
+        195.21,
+        129.07
       ],
-      "householdYear": null,
+      "householdYear": 2923.92,
       "hasCredit": false,
       "creditKnown": true,
       "noExitFee": true
@@ -169664,7 +169682,7 @@
       "priceChecked": false,
       "labelAdvertised1000": 14.5,
       "labelFailure": {
-        "reason": "skipped: webs.amigoenergy.com failed repeatedly",
+        "reason": "label host unreachable: webs.amigoenergy.com",
         "url": "https://webs.amigoenergy.com/Generate_Docs/Generate_EflLinks.aspx?RID=lQWxZCCORvQ=&RCID=rv5fvOkFHh4=&L=6f+Ch9flI7k="
       },
       "inferredTdu": false,
@@ -169781,7 +169799,7 @@
         {
           "code": "label_refresh_failed",
           "label": "Fact sheet refresh failed; older label kept",
-          "detail": "The last refresh failed: skipped: webs.amigoenergy.com failed repeatedly"
+          "detail": "The last refresh failed: label host unreachable: webs.amigoenergy.com"
         }
       ],
       "deepValidation": {
@@ -169789,7 +169807,7 @@
         "reasons": [
           {
             "code": "label_refresh_failed",
-            "detail": "The last refresh failed: skipped: webs.amigoenergy.com failed repeatedly"
+            "detail": "The last refresh failed: label host unreachable: webs.amigoenergy.com"
           }
         ],
         "averages": [],
@@ -169797,7 +169815,7 @@
           "method": "unavailable",
           "status": "unavailable",
           "mismatchedFields": [],
-          "detail": "The last refresh failed: skipped: webs.amigoenergy.com failed repeatedly"
+          "detail": "The last refresh failed: label host unreachable: webs.amigoenergy.com"
         },
         "date": {
           "labelDate": "2026-12-04",
@@ -170121,7 +170139,7 @@
       "priceChecked": false,
       "labelAdvertised1000": 14.5,
       "labelFailure": {
-        "reason": "skipped: webs.taraenergy.com failed repeatedly",
+        "reason": "label host unreachable: webs.taraenergy.com",
         "url": "https://webs.taraenergy.com/Generate_Docs/Generate_EflLinks.aspx?RID=pJNCMM5RNHQ=&RCID=cacW2cvK/I0=&L=6f+Ch9flI7k="
       },
       "inferredTdu": false,
@@ -170238,7 +170256,7 @@
         {
           "code": "label_refresh_failed",
           "label": "Fact sheet refresh failed; older label kept",
-          "detail": "The last refresh failed: skipped: webs.taraenergy.com failed repeatedly"
+          "detail": "The last refresh failed: label host unreachable: webs.taraenergy.com"
         }
       ],
       "deepValidation": {
@@ -170246,7 +170264,7 @@
         "reasons": [
           {
             "code": "label_refresh_failed",
-            "detail": "The last refresh failed: skipped: webs.taraenergy.com failed repeatedly"
+            "detail": "The last refresh failed: label host unreachable: webs.taraenergy.com"
           }
         ],
         "averages": [],
@@ -170254,7 +170272,7 @@
           "method": "unavailable",
           "status": "unavailable",
           "mismatchedFields": [],
-          "detail": "The last refresh failed: skipped: webs.taraenergy.com failed repeatedly"
+          "detail": "The last refresh failed: label host unreachable: webs.taraenergy.com"
         },
         "date": {
           "labelDate": "2026-12-04",
@@ -170835,7 +170853,7 @@
       "priceChecked": false,
       "labelAdvertised1000": 14.9,
       "labelFailure": {
-        "reason": "skipped: webs.taraenergy.com failed repeatedly",
+        "reason": "label host unreachable: webs.taraenergy.com",
         "url": "https://webs.taraenergy.com/Generate_Docs/Generate_EflLinks.aspx?RID=px8nNPR0SyU=&RCID=cacW2cvK/I0=&L=6f+Ch9flI7k="
       },
       "inferredTdu": false,
@@ -170952,7 +170970,7 @@
         {
           "code": "label_refresh_failed",
           "label": "Fact sheet refresh failed; older label kept",
-          "detail": "The last refresh failed: skipped: webs.taraenergy.com failed repeatedly"
+          "detail": "The last refresh failed: label host unreachable: webs.taraenergy.com"
         }
       ],
       "deepValidation": {
@@ -170960,7 +170978,7 @@
         "reasons": [
           {
             "code": "label_refresh_failed",
-            "detail": "The last refresh failed: skipped: webs.taraenergy.com failed repeatedly"
+            "detail": "The last refresh failed: label host unreachable: webs.taraenergy.com"
           }
         ],
         "averages": [],
@@ -170968,7 +170986,7 @@
           "method": "unavailable",
           "status": "unavailable",
           "mismatchedFields": [],
-          "detail": "The last refresh failed: skipped: webs.taraenergy.com failed repeatedly"
+          "detail": "The last refresh failed: label host unreachable: webs.taraenergy.com"
         },
         "date": {
           "labelDate": "2026-12-04",
@@ -171050,7 +171068,7 @@
       "priceChecked": false,
       "labelAdvertised1000": 10.3,
       "labelFailure": {
-        "reason": "skipped: webs.amigoenergy.com failed repeatedly",
+        "reason": "label host unreachable: webs.amigoenergy.com",
         "url": "https://webs.amigoenergy.com/Generate_Docs/Generate_EflLinks.aspx?RID=cjKwZCUAdx8=&RCID=rv5fvOkFHh4=&L=6f+Ch9flI7k="
       },
       "inferredTdu": false,
@@ -171180,7 +171198,7 @@
         {
           "code": "label_refresh_failed",
           "label": "Fact sheet refresh failed; older label kept",
-          "detail": "The last refresh failed: skipped: webs.amigoenergy.com failed repeatedly"
+          "detail": "The last refresh failed: label host unreachable: webs.amigoenergy.com"
         }
       ],
       "deepValidation": {
@@ -171188,7 +171206,7 @@
         "reasons": [
           {
             "code": "label_refresh_failed",
-            "detail": "The last refresh failed: skipped: webs.amigoenergy.com failed repeatedly"
+            "detail": "The last refresh failed: label host unreachable: webs.amigoenergy.com"
           }
         ],
         "averages": [],
@@ -171196,7 +171214,7 @@
           "method": "unavailable",
           "status": "unavailable",
           "mismatchedFields": [],
-          "detail": "The last refresh failed: skipped: webs.amigoenergy.com failed repeatedly"
+          "detail": "The last refresh failed: label host unreachable: webs.amigoenergy.com"
         },
         "date": {
           "labelDate": "2026-12-04",
@@ -171278,7 +171296,7 @@
       "priceChecked": false,
       "labelAdvertised1000": 9.3,
       "labelFailure": {
-        "reason": "skipped: webs.justenergydeals.com failed repeatedly",
+        "reason": "label host unreachable: webs.justenergydeals.com",
         "url": "https://webs.justenergydeals.com/Generate_Docs/Generate_EflLinks.aspx?RID=zGBBqBsStak=&RCID=gNASPlhlupI=&L=6f+Ch9flI7k="
       },
       "inferredTdu": false,
@@ -171408,7 +171426,7 @@
         {
           "code": "label_refresh_failed",
           "label": "Fact sheet refresh failed; older label kept",
-          "detail": "The last refresh failed: skipped: webs.justenergydeals.com failed repeatedly"
+          "detail": "The last refresh failed: label host unreachable: webs.justenergydeals.com"
         }
       ],
       "deepValidation": {
@@ -171416,7 +171434,7 @@
         "reasons": [
           {
             "code": "label_refresh_failed",
-            "detail": "The last refresh failed: skipped: webs.justenergydeals.com failed repeatedly"
+            "detail": "The last refresh failed: label host unreachable: webs.justenergydeals.com"
           }
         ],
         "averages": [],
@@ -171424,7 +171442,7 @@
           "method": "unavailable",
           "status": "unavailable",
           "mismatchedFields": [],
-          "detail": "The last refresh failed: skipped: webs.justenergydeals.com failed repeatedly"
+          "detail": "The last refresh failed: label host unreachable: webs.justenergydeals.com"
         },
         "date": {
           "labelDate": "2026-12-04",
@@ -175904,7 +175922,7 @@
       "priceChecked": false,
       "labelAdvertised1000": 15.5,
       "labelFailure": {
-        "reason": "skipped: webs.justenergydeals.com failed repeatedly",
+        "reason": "label host unreachable: webs.justenergydeals.com",
         "url": "https://webs.justenergydeals.com/Generate_Docs/Generate_EflLinks.aspx?RID=1pgisBt1Zfg=&RCID=gNASPlhlupI=&L=6f+Ch9flI7k="
       },
       "inferredTdu": false,
@@ -176021,7 +176039,7 @@
         {
           "code": "label_refresh_failed",
           "label": "Fact sheet refresh failed; older label kept",
-          "detail": "The last refresh failed: skipped: webs.justenergydeals.com failed repeatedly"
+          "detail": "The last refresh failed: label host unreachable: webs.justenergydeals.com"
         }
       ],
       "deepValidation": {
@@ -176029,7 +176047,7 @@
         "reasons": [
           {
             "code": "label_refresh_failed",
-            "detail": "The last refresh failed: skipped: webs.justenergydeals.com failed repeatedly"
+            "detail": "The last refresh failed: label host unreachable: webs.justenergydeals.com"
           }
         ],
         "averages": [],
@@ -176037,7 +176055,7 @@
           "method": "unavailable",
           "status": "unavailable",
           "mismatchedFields": [],
-          "detail": "The last refresh failed: skipped: webs.justenergydeals.com failed repeatedly"
+          "detail": "The last refresh failed: label host unreachable: webs.justenergydeals.com"
         },
         "date": {
           "labelDate": "2026-12-04",
@@ -177519,7 +177537,7 @@
       "priceChecked": false,
       "labelAdvertised1000": 10.1,
       "labelFailure": {
-        "reason": "skipped: webs.taraenergy.com failed repeatedly",
+        "reason": "label host unreachable: webs.taraenergy.com",
         "url": "https://webs.taraenergy.com/Generate_Docs/Generate_EflLinks.aspx?RID=BZ7/2cP8Zs8=&RCID=cacW2cvK/I0=&L=6f+Ch9flI7k="
       },
       "inferredTdu": false,
@@ -177649,7 +177667,7 @@
         {
           "code": "label_refresh_failed",
           "label": "Fact sheet refresh failed; older label kept",
-          "detail": "The last refresh failed: skipped: webs.taraenergy.com failed repeatedly"
+          "detail": "The last refresh failed: label host unreachable: webs.taraenergy.com"
         }
       ],
       "deepValidation": {
@@ -177657,7 +177675,7 @@
         "reasons": [
           {
             "code": "label_refresh_failed",
-            "detail": "The last refresh failed: skipped: webs.taraenergy.com failed repeatedly"
+            "detail": "The last refresh failed: label host unreachable: webs.taraenergy.com"
           }
         ],
         "averages": [],
@@ -177665,7 +177683,7 @@
           "method": "unavailable",
           "status": "unavailable",
           "mismatchedFields": [],
-          "detail": "The last refresh failed: skipped: webs.taraenergy.com failed repeatedly"
+          "detail": "The last refresh failed: label host unreachable: webs.taraenergy.com"
         },
         "date": {
           "labelDate": "2026-12-04",
@@ -178416,7 +178434,7 @@
       "newCustomer": true,
       "advertised1000": 21.5,
       "energy": null,
-      "allIn": null,
+      "allIn": 19.13,
       "delivery": 7.771,
       "deliveryMonthly": 7.56,
       "deliveryStated": null,
@@ -178428,8 +178446,8 @@
       "credits": [],
       "creditsListed": [],
       "creditApplied": false,
-      "validation": "no_energy",
-      "labelValidation": "no_energy",
+      "validation": "mismatch",
+      "labelValidation": "mismatch",
       "labelMatch": "current",
       "priceChecked": false,
       "labelAdvertised1000": 21.5,
@@ -178463,15 +178481,21 @@
         "schema_version": 1,
         "energy": {
           "centsPerKwh": null,
-          "allInCentsPerKwh": null,
-          "parts": []
+          "allInCentsPerKwh": 19.13,
+          "parts": [
+            {
+              "label": "Bundle Rate",
+              "amount": 19.13,
+              "unit": "cents_per_kwh"
+            }
+          ]
         },
         "baseMonthlyUsd": null,
         "delivery": {
           "perKwhCents": null,
           "monthlyUsd": null,
           "stated": false,
-          "inferred": true
+          "inferred": false
         },
         "credits": [],
         "fees": {
@@ -178542,45 +178566,45 @@
       "deepVerified": false,
       "deepReasons": [
         {
-          "code": "no_energy",
-          "label": "No energy rate found",
-          "detail": "No energy charge was found on the label."
+          "code": "price_mismatch",
+          "label": "Charges do not match the listing price",
+          "detail": "The label's charges rebuild to 20.3¢ at 1,000 kWh, against 21.5¢ advertised."
         }
       ],
       "deepValidation": {
         "status": "unverified",
         "reasons": [
           {
-            "code": "no_energy",
-            "detail": "No energy charge was found on the label."
+            "code": "price_mismatch",
+            "detail": "The label's charges rebuild to 20.3¢ at 1,000 kWh, against 21.5¢ advertised."
           }
         ],
         "averages": [
           {
             "usageKwh": 500,
             "stated": 21.5,
-            "computedNoCredit": null,
-            "computedWithCredit": null,
-            "diff": null,
-            "pass": null,
+            "computedNoCredit": 21.47,
+            "computedWithCredit": 21.47,
+            "diff": 0.03,
+            "pass": true,
             "usedCredit": false
           },
           {
             "usageKwh": 1000,
             "stated": 20.3,
-            "computedNoCredit": null,
-            "computedWithCredit": null,
-            "diff": null,
-            "pass": null,
+            "computedNoCredit": 20.3,
+            "computedWithCredit": 20.3,
+            "diff": 0,
+            "pass": true,
             "usedCredit": false
           },
           {
             "usageKwh": 2000,
             "stated": 19.7,
-            "computedNoCredit": null,
-            "computedWithCredit": null,
-            "diff": null,
-            "pass": null,
+            "computedNoCredit": 19.715,
+            "computedWithCredit": 19.715,
+            "diff": 0.015,
+            "pass": true,
             "usedCredit": false
           }
         ],
@@ -178597,43 +178621,43 @@
         },
         "advertised": {
           "price": 21.5,
-          "implied": null,
-          "labelValidation": "no_energy"
+          "implied": 20.3,
+          "labelValidation": "mismatch"
         }
       },
       "estimateBills": {
-        "500": null,
-        "600": null,
-        "700": null,
-        "800": null,
-        "900": null,
-        "1000": null,
-        "1100": null,
-        "1200": null,
-        "1300": null,
-        "1400": null,
-        "1500": null,
-        "1600": null,
-        "1700": null,
-        "1800": null,
-        "1900": null,
-        "2000": null
+        "500": 107.35,
+        "600": 126.48,
+        "700": 145.61,
+        "800": 164.74,
+        "900": 183.87,
+        "1000": 203,
+        "1100": 222.13,
+        "1200": 241.26,
+        "1300": 260.39,
+        "1400": 279.52,
+        "1500": 298.65,
+        "1600": 317.78,
+        "1700": 336.91,
+        "1800": 356.04,
+        "1900": 375.17,
+        "2000": 394.3
       },
       "householdBills": [
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null
+        71.96,
+        132.41,
+        114.24,
+        169.91,
+        136.81,
+        230.74,
+        362.35,
+        436.77,
+        536.05,
+        475.03,
+        200.13,
+        132.22
       ],
-      "householdYear": null,
+      "householdYear": 2998.62,
       "hasCredit": false,
       "creditKnown": true,
       "noExitFee": true
@@ -179838,7 +179862,7 @@
       "priceChecked": false,
       "labelAdvertised1000": 8.9,
       "labelFailure": {
-        "reason": "skipped: webs.taraenergy.com failed repeatedly",
+        "reason": "label host unreachable: webs.taraenergy.com",
         "url": "https://webs.taraenergy.com/Generate_Docs/Generate_EflLinks.aspx?RID=9Drkhe8qmnI=&RCID=cacW2cvK/I0=&L=6f+Ch9flI7k="
       },
       "inferredTdu": false,
@@ -179968,7 +179992,7 @@
         {
           "code": "label_refresh_failed",
           "label": "Fact sheet refresh failed; older label kept",
-          "detail": "The last refresh failed: skipped: webs.taraenergy.com failed repeatedly"
+          "detail": "The last refresh failed: label host unreachable: webs.taraenergy.com"
         }
       ],
       "deepValidation": {
@@ -179976,7 +180000,7 @@
         "reasons": [
           {
             "code": "label_refresh_failed",
-            "detail": "The last refresh failed: skipped: webs.taraenergy.com failed repeatedly"
+            "detail": "The last refresh failed: label host unreachable: webs.taraenergy.com"
           }
         ],
         "averages": [],
@@ -179984,7 +180008,7 @@
           "method": "unavailable",
           "status": "unavailable",
           "mismatchedFields": [],
-          "detail": "The last refresh failed: skipped: webs.taraenergy.com failed repeatedly"
+          "detail": "The last refresh failed: label host unreachable: webs.taraenergy.com"
         },
         "date": {
           "labelDate": "2026-12-04",
@@ -189119,7 +189143,7 @@
       "priceChecked": false,
       "labelAdvertised1000": 16.9,
       "labelFailure": {
-        "reason": "skipped: webs.amigoenergy.com failed repeatedly",
+        "reason": "label host unreachable: webs.amigoenergy.com",
         "url": "https://webs.amigoenergy.com/Generate_Docs/Generate_EflLinks.aspx?RID=Oxim7uXg5Ag=&RCID=rv5fvOkFHh4=&L=6f+Ch9flI7k="
       },
       "inferredTdu": false,
@@ -189236,7 +189260,7 @@
         {
           "code": "label_refresh_failed",
           "label": "Fact sheet refresh failed; older label kept",
-          "detail": "The last refresh failed: skipped: webs.amigoenergy.com failed repeatedly"
+          "detail": "The last refresh failed: label host unreachable: webs.amigoenergy.com"
         }
       ],
       "deepValidation": {
@@ -189244,7 +189268,7 @@
         "reasons": [
           {
             "code": "label_refresh_failed",
-            "detail": "The last refresh failed: skipped: webs.amigoenergy.com failed repeatedly"
+            "detail": "The last refresh failed: label host unreachable: webs.amigoenergy.com"
           }
         ],
         "averages": [],
@@ -189252,7 +189276,7 @@
           "method": "unavailable",
           "status": "unavailable",
           "mismatchedFields": [],
-          "detail": "The last refresh failed: skipped: webs.amigoenergy.com failed repeatedly"
+          "detail": "The last refresh failed: label host unreachable: webs.amigoenergy.com"
         },
         "date": {
           "labelDate": "2026-12-04",
@@ -190715,7 +190739,7 @@
       "newCustomer": true,
       "advertised1000": 18.9,
       "energy": null,
-      "allIn": null,
+      "allIn": 16.63,
       "delivery": 5.6898,
       "deliveryMonthly": 3.24,
       "deliveryStated": null,
@@ -190727,8 +190751,8 @@
       "credits": [],
       "creditsListed": [],
       "creditApplied": false,
-      "validation": "no_energy",
-      "labelValidation": "no_energy",
+      "validation": "mismatch",
+      "labelValidation": "mismatch",
       "labelMatch": "current",
       "priceChecked": false,
       "labelAdvertised1000": 18.9,
@@ -190762,15 +190786,21 @@
         "schema_version": 1,
         "energy": {
           "centsPerKwh": null,
-          "allInCentsPerKwh": null,
-          "parts": []
+          "allInCentsPerKwh": 16.63,
+          "parts": [
+            {
+              "label": "Bundle Rate",
+              "amount": 16.63,
+              "unit": "cents_per_kwh"
+            }
+          ]
         },
         "baseMonthlyUsd": null,
         "delivery": {
           "perKwhCents": null,
           "monthlyUsd": null,
           "stated": false,
-          "inferred": true
+          "inferred": false
         },
         "credits": [],
         "fees": {
@@ -190841,45 +190871,45 @@
       "deepVerified": false,
       "deepReasons": [
         {
-          "code": "no_energy",
-          "label": "No energy rate found",
-          "detail": "No energy charge was found on the label."
+          "code": "price_mismatch",
+          "label": "Charges do not match the listing price",
+          "detail": "The label's charges rebuild to 17.8¢ at 1,000 kWh, against 18.9¢ advertised."
         }
       ],
       "deepValidation": {
         "status": "unverified",
         "reasons": [
           {
-            "code": "no_energy",
-            "detail": "No energy charge was found on the label."
+            "code": "price_mismatch",
+            "detail": "The label's charges rebuild to 17.8¢ at 1,000 kWh, against 18.9¢ advertised."
           }
         ],
         "averages": [
           {
             "usageKwh": 500,
             "stated": 19,
-            "computedNoCredit": null,
-            "computedWithCredit": null,
-            "diff": null,
-            "pass": null,
+            "computedNoCredit": 18.97,
+            "computedWithCredit": 18.97,
+            "diff": 0.03,
+            "pass": true,
             "usedCredit": false
           },
           {
             "usageKwh": 1000,
             "stated": 17.8,
-            "computedNoCredit": null,
-            "computedWithCredit": null,
-            "diff": null,
-            "pass": null,
+            "computedNoCredit": 17.8,
+            "computedWithCredit": 17.8,
+            "diff": 0,
+            "pass": true,
             "usedCredit": false
           },
           {
             "usageKwh": 2000,
             "stated": 17.2,
-            "computedNoCredit": null,
-            "computedWithCredit": null,
-            "diff": null,
-            "pass": null,
+            "computedNoCredit": 17.215,
+            "computedWithCredit": 17.215,
+            "diff": 0.015,
+            "pass": true,
             "usedCredit": false
           }
         ],
@@ -190896,43 +190926,43 @@
         },
         "advertised": {
           "price": 18.9,
-          "implied": null,
-          "labelValidation": "no_energy"
+          "implied": 17.8,
+          "labelValidation": "mismatch"
         }
       },
       "estimateBills": {
-        "500": null,
-        "600": null,
-        "700": null,
-        "800": null,
-        "900": null,
-        "1000": null,
-        "1100": null,
-        "1200": null,
-        "1300": null,
-        "1400": null,
-        "1500": null,
-        "1600": null,
-        "1700": null,
-        "1800": null,
-        "1900": null,
-        "2000": null
+        "500": 94.85,
+        "600": 111.48,
+        "700": 128.11,
+        "800": 144.74,
+        "900": 161.37,
+        "1000": 178,
+        "1100": 194.63,
+        "1200": 211.26,
+        "1300": 227.89,
+        "1400": 244.52,
+        "1500": 261.15,
+        "1600": 277.78,
+        "1700": 294.41,
+        "1800": 311.04,
+        "1900": 327.67,
+        "2000": 344.3
       },
       "householdBills": [
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null
+        64.08,
+        116.64,
+        100.84,
+        149.23,
+        120.46,
+        202.11,
+        316.53,
+        381.22,
+        467.53,
+        414.48,
+        175.51,
+        116.47
       ],
-      "householdYear": null,
+      "householdYear": 2625.1,
       "hasCredit": false,
       "creditKnown": true,
       "noExitFee": true
@@ -195852,7 +195882,7 @@
       "priceChecked": false,
       "labelAdvertised1000": 14.5,
       "labelFailure": {
-        "reason": "skipped: webs.justenergydeals.com failed repeatedly",
+        "reason": "label host unreachable: webs.justenergydeals.com",
         "url": "https://webs.justenergydeals.com/Generate_Docs/Generate_EflLinks.aspx?RID=QG8KHv864bs=&RCID=gNASPlhlupI=&L=6f+Ch9flI7k="
       },
       "inferredTdu": false,
@@ -195969,7 +195999,7 @@
         {
           "code": "label_refresh_failed",
           "label": "Fact sheet refresh failed; older label kept",
-          "detail": "The last refresh failed: skipped: webs.justenergydeals.com failed repeatedly"
+          "detail": "The last refresh failed: label host unreachable: webs.justenergydeals.com"
         }
       ],
       "deepValidation": {
@@ -195977,7 +196007,7 @@
         "reasons": [
           {
             "code": "label_refresh_failed",
-            "detail": "The last refresh failed: skipped: webs.justenergydeals.com failed repeatedly"
+            "detail": "The last refresh failed: label host unreachable: webs.justenergydeals.com"
           }
         ],
         "averages": [],
@@ -195985,7 +196015,7 @@
           "method": "unavailable",
           "status": "unavailable",
           "mismatchedFields": [],
-          "detail": "The last refresh failed: skipped: webs.justenergydeals.com failed repeatedly"
+          "detail": "The last refresh failed: label host unreachable: webs.justenergydeals.com"
         },
         "date": {
           "labelDate": "2026-12-04",
@@ -207451,7 +207481,7 @@
       "priceChecked": false,
       "labelAdvertised1000": 10.3,
       "labelFailure": {
-        "reason": "skipped: webs.justenergydeals.com failed repeatedly",
+        "reason": "label host unreachable: webs.justenergydeals.com",
         "url": "https://webs.justenergydeals.com/Generate_Docs/Generate_EflLinks.aspx?RID=QieiW0b85Ow=&RCID=gNASPlhlupI=&L=6f+Ch9flI7k="
       },
       "inferredTdu": false,
@@ -207581,7 +207611,7 @@
         {
           "code": "label_refresh_failed",
           "label": "Fact sheet refresh failed; older label kept",
-          "detail": "The last refresh failed: skipped: webs.justenergydeals.com failed repeatedly"
+          "detail": "The last refresh failed: label host unreachable: webs.justenergydeals.com"
         }
       ],
       "deepValidation": {
@@ -207589,7 +207619,7 @@
         "reasons": [
           {
             "code": "label_refresh_failed",
-            "detail": "The last refresh failed: skipped: webs.justenergydeals.com failed repeatedly"
+            "detail": "The last refresh failed: label host unreachable: webs.justenergydeals.com"
           }
         ],
         "averages": [],
@@ -207597,7 +207627,7 @@
           "method": "unavailable",
           "status": "unavailable",
           "mismatchedFields": [],
-          "detail": "The last refresh failed: skipped: webs.justenergydeals.com failed repeatedly"
+          "detail": "The last refresh failed: label host unreachable: webs.justenergydeals.com"
         },
         "date": {
           "labelDate": "2026-12-04",
@@ -209997,7 +210027,7 @@
       "priceChecked": false,
       "labelAdvertised1000": 14.5,
       "labelFailure": {
-        "reason": "skipped: webs.amigoenergy.com failed repeatedly",
+        "reason": "label host unreachable: webs.amigoenergy.com",
         "url": "https://webs.amigoenergy.com/Generate_Docs/Generate_EflLinks.aspx?RID=P/8RJayq+FA=&RCID=rv5fvOkFHh4=&L=6f+Ch9flI7k="
       },
       "inferredTdu": false,
@@ -210114,7 +210144,7 @@
         {
           "code": "label_refresh_failed",
           "label": "Fact sheet refresh failed; older label kept",
-          "detail": "The last refresh failed: skipped: webs.amigoenergy.com failed repeatedly"
+          "detail": "The last refresh failed: label host unreachable: webs.amigoenergy.com"
         }
       ],
       "deepValidation": {
@@ -210122,7 +210152,7 @@
         "reasons": [
           {
             "code": "label_refresh_failed",
-            "detail": "The last refresh failed: skipped: webs.amigoenergy.com failed repeatedly"
+            "detail": "The last refresh failed: label host unreachable: webs.amigoenergy.com"
           }
         ],
         "averages": [],
@@ -210130,7 +210160,7 @@
           "method": "unavailable",
           "status": "unavailable",
           "mismatchedFields": [],
-          "detail": "The last refresh failed: skipped: webs.amigoenergy.com failed repeatedly"
+          "detail": "The last refresh failed: label host unreachable: webs.amigoenergy.com"
         },
         "date": {
           "labelDate": "2026-12-04",
@@ -212744,7 +212774,7 @@
       "priceChecked": false,
       "labelAdvertised1000": 9.2,
       "labelFailure": {
-        "reason": "skipped: webs.justenergydeals.com failed repeatedly",
+        "reason": "label host unreachable: webs.justenergydeals.com",
         "url": "https://webs.justenergydeals.com/Generate_Docs/Generate_EflLinks.aspx?RID=BHXZlePVhiw=&RCID=gNASPlhlupI=&L=6f+Ch9flI7k="
       },
       "inferredTdu": false,
@@ -212874,7 +212904,7 @@
         {
           "code": "label_refresh_failed",
           "label": "Fact sheet refresh failed; older label kept",
-          "detail": "The last refresh failed: skipped: webs.justenergydeals.com failed repeatedly"
+          "detail": "The last refresh failed: label host unreachable: webs.justenergydeals.com"
         }
       ],
       "deepValidation": {
@@ -212882,7 +212912,7 @@
         "reasons": [
           {
             "code": "label_refresh_failed",
-            "detail": "The last refresh failed: skipped: webs.justenergydeals.com failed repeatedly"
+            "detail": "The last refresh failed: label host unreachable: webs.justenergydeals.com"
           }
         ],
         "averages": [],
@@ -212890,7 +212920,7 @@
           "method": "unavailable",
           "status": "unavailable",
           "mismatchedFields": [],
-          "detail": "The last refresh failed: skipped: webs.justenergydeals.com failed repeatedly"
+          "detail": "The last refresh failed: label host unreachable: webs.justenergydeals.com"
         },
         "date": {
           "labelDate": "2026-12-04",
@@ -215829,7 +215859,7 @@
       "priceChecked": false,
       "labelAdvertised1000": 15.5,
       "labelFailure": {
-        "reason": "skipped: webs.amigoenergy.com failed repeatedly",
+        "reason": "label host unreachable: webs.amigoenergy.com",
         "url": "https://webs.amigoenergy.com/Generate_Docs/Generate_EflLinks.aspx?RID=eAhGgfwqGU8=&RCID=rv5fvOkFHh4=&L=6f+Ch9flI7k="
       },
       "inferredTdu": false,
@@ -215946,7 +215976,7 @@
         {
           "code": "label_refresh_failed",
           "label": "Fact sheet refresh failed; older label kept",
-          "detail": "The last refresh failed: skipped: webs.amigoenergy.com failed repeatedly"
+          "detail": "The last refresh failed: label host unreachable: webs.amigoenergy.com"
         }
       ],
       "deepValidation": {
@@ -215954,7 +215984,7 @@
         "reasons": [
           {
             "code": "label_refresh_failed",
-            "detail": "The last refresh failed: skipped: webs.amigoenergy.com failed repeatedly"
+            "detail": "The last refresh failed: label host unreachable: webs.amigoenergy.com"
           }
         ],
         "averages": [],
@@ -215962,7 +215992,7 @@
           "method": "unavailable",
           "status": "unavailable",
           "mismatchedFields": [],
-          "detail": "The last refresh failed: skipped: webs.amigoenergy.com failed repeatedly"
+          "detail": "The last refresh failed: label host unreachable: webs.amigoenergy.com"
         },
         "date": {
           "labelDate": "2026-12-04",
@@ -224198,9 +224228,9 @@
         "count": 41
       },
       {
-        "code": "no_energy",
-        "label": "No energy rate found",
-        "count": 10
+        "code": "price_mismatch",
+        "label": "Charges do not match the listing price",
+        "count": 7
       },
       {
         "code": "tiered",
@@ -224208,9 +224238,9 @@
         "count": 6
       },
       {
-        "code": "price_mismatch",
-        "label": "Charges do not match the listing price",
-        "count": 2
+        "code": "no_energy",
+        "label": "No energy rate found",
+        "count": 5
       }
     ],
     "secondRead": {
@@ -224224,10 +224254,10 @@
       }
     },
     "averages": {
-      "checked": 2577,
-      "matchedAt500": 838,
-      "matchedAt1000": 838,
-      "matchedAt2000": 838,
+      "checked": 2592,
+      "matchedAt500": 843,
+      "matchedAt1000": 843,
+      "matchedAt2000": 843,
       "toleranceCents": 1,
       "dateCurrentDays": 30
     }
