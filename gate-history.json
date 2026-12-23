@@ -1,0 +1,70 @@
+{
+  "schemaVersion": 1,
+  "maxDays": 14,
+  "updatedAt": "2026-12-23T12:45:23.652Z",
+  "alertCount": 0,
+  "lastAlert": null,
+  "days": [
+    {
+      "date": "2026-12-23",
+      "snapshot": "2026-12-23T061505",
+      "labelsAsOfLabel": "Dec 23, 2026 · 12:48 AM CT",
+      "recordedAt": "2026-12-23T12:45:23.652Z",
+      "alert": false,
+      "alertLine": "No verified plan clears the $25.00 gate at a start date Joe can sign.",
+      "startDates": [
+        {
+          "id": "today",
+          "label": "Starts today",
+          "startDate": "2026-12-23",
+          "startDateLabel": "Dec 23, 2026",
+          "stayTotalToEndUsd": 147.1,
+          "bestPlanKey": "6b1dda87c9c9",
+          "bestRep": "TRUE POWER",
+          "bestName": "True Value 12",
+          "bestTotalToEndUsd": 168.63,
+          "differenceUsd": -21.53,
+          "clearsGate": false,
+          "gapToGateUsd": 46.53,
+          "gateRateCentsPerKwh": 1.4183,
+          "clearPlanCount": 0,
+          "line": "Starts Dec 23, 2026: True Value 12 — TRUE POWER costs $168.63 to term end. Staying costs $147.10 to Mar 16, 2027. The best plan costs $21.53 more than staying; the $25.00 gate is $46.53 away. The gate needs an energy rate of 1.42¢/kWh or lower at this start date, computed for Dec 23, 2026."
+        },
+        {
+          "id": "shop-window",
+          "label": "Starts in shop window",
+          "startDate": "2027-01-30",
+          "startDateLabel": "Jan 30, 2027",
+          "stayTotalToEndUsd": 93.49,
+          "bestPlanKey": "6b1dda87c9c9",
+          "bestRep": "TRUE POWER",
+          "bestName": "True Value 12",
+          "bestTotalToEndUsd": 108.96,
+          "differenceUsd": -15.47,
+          "clearsGate": false,
+          "gapToGateUsd": 40.47,
+          "gateRateCentsPerKwh": 0.3261,
+          "clearPlanCount": 0,
+          "line": "Starts Jan 30, 2027: True Value 12 — TRUE POWER costs $108.96 to term end. Staying costs $93.49 to Mar 16, 2027. The best plan costs $15.47 more than staying; the $25.00 gate is $40.47 away. The gate needs an energy rate of 0.33¢/kWh or lower at this start date, computed for Jan 30, 2027."
+        },
+        {
+          "id": "shop-window-target",
+          "label": "Starts at shop window target",
+          "startDate": "2027-02-20",
+          "startDateLabel": "Feb 20, 2027",
+          "stayTotalToEndUsd": 47.62,
+          "bestPlanKey": "6b1dda87c9c9",
+          "bestRep": "TRUE POWER",
+          "bestName": "True Value 12",
+          "bestTotalToEndUsd": 55.38,
+          "differenceUsd": -7.76,
+          "clearsGate": false,
+          "gapToGateUsd": 32.76,
+          "gateRateCentsPerKwh": -2.3173,
+          "clearPlanCount": 0,
+          "line": "Starts Feb 20, 2027: True Value 12 — TRUE POWER costs $55.38 to term end. Staying costs $47.62 to Mar 16, 2027. The best plan costs $7.76 more than staying; the $25.00 gate is $32.76 away. The gate needs an energy rate of -2.32¢/kWh, which is impossible at this start date, computed for Feb 20, 2027."
+        }
+      ]
+    }
+  ]
+}
