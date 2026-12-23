@@ -8,10 +8,10 @@
     "labelsAsOfLabel": "Dec 23, 2026 · 12:48 AM CT",
     "total": 944,
     "readable": 895,
-    "verified": 831,
-    "fixedVerified": 770,
-    "allIn": 5,
-    "mismatch": 7,
+    "verified": 833,
+    "fixedVerified": 772,
+    "allIn": 10,
+    "mismatch": 0,
     "timeOfUse": 41,
     "tiered": 6,
     "noEnergy": 5,
@@ -81,8 +81,8 @@
       "delivery2027Effective": "2027-01-01",
       "agreement": 93.9,
       "plans": 167,
-      "verified": 146,
-      "fixedVerified": 135,
+      "verified": 147,
+      "fixedVerified": 136,
       "energyMin": 2.0475,
       "energyMedian": 5.75,
       "energyMax": 12.4862,
@@ -121,8 +121,8 @@
       "delivery2027Effective": "2027-01-01",
       "agreement": 77.3,
       "plans": 167,
-      "verified": 145,
-      "fixedVerified": 133,
+      "verified": 146,
+      "fixedVerified": 134,
       "energyMin": 2.28,
       "energyMedian": 6,
       "energyMax": 12.82,
@@ -12243,10 +12243,10 @@
       "credits": [],
       "creditsListed": [],
       "creditApplied": false,
-      "validation": "mismatch",
-      "labelValidation": "mismatch",
+      "validation": "match",
+      "labelValidation": "match",
       "labelMatch": "current",
-      "priceChecked": false,
+      "priceChecked": true,
       "labelAdvertised1000": 18,
       "labelFailure": null,
       "inferredTdu": false,
@@ -12257,22 +12257,22 @@
       "enrollUrl": "https://pronto-enroll.smartgridcis.net/?aid=ProntoFall26",
       "feesCredits": "",
       "bills": {
-        "500": null,
-        "600": null,
-        "700": null,
-        "800": null,
-        "900": null,
-        "1000": null,
-        "1100": null,
-        "1200": null,
-        "1300": null,
-        "1400": null,
-        "1500": null,
-        "1600": null,
-        "1700": null,
-        "1800": null,
-        "1900": null,
-        "2000": null
+        "500": 107.48,
+        "600": 125.12,
+        "700": 142.76,
+        "800": 160.4,
+        "900": 178.05,
+        "1000": 195.69,
+        "1100": 213.33,
+        "1200": 230.98,
+        "1300": 248.62,
+        "1400": 266.26,
+        "1500": 283.9,
+        "1600": 301.55,
+        "1700": 319.19,
+        "1800": 336.83,
+        "1900": 354.48,
+        "2000": 372.12
       },
       "standard": {
         "schema_version": 1,
@@ -12360,23 +12360,12 @@
           }
         }
       },
-      "deepStatus": "unverified",
-      "deepVerified": false,
-      "deepReasons": [
-        {
-          "code": "price_mismatch",
-          "label": "Charges do not match the listing price",
-          "detail": "The label's charges rebuild to 19.569000000000003¢ at 1,000 kWh, against 18¢ advertised."
-        }
-      ],
+      "deepStatus": "verified",
+      "deepVerified": true,
+      "deepReasons": [],
       "deepValidation": {
-        "status": "unverified",
-        "reasons": [
-          {
-            "code": "price_mismatch",
-            "detail": "The label's charges rebuild to 19.569000000000003¢ at 1,000 kWh, against 18¢ advertised."
-          }
-        ],
+        "status": "verified",
+        "reasons": [],
         "averages": [
           {
             "usageKwh": 500,
@@ -12420,7 +12409,9 @@
         "advertised": {
           "price": 18,
           "implied": 19.569000000000003,
-          "labelValidation": "mismatch"
+          "labelValidation": "match",
+          "labelPrice": 19.6,
+          "listingPriceDiffers": true
         }
       },
       "estimate": {
@@ -18031,71 +18022,71 @@
       "prepaid": false,
       "newCustomer": true,
       "advertised1000": 9.7,
-      "energy": 3.7806,
+      "energy": 4.1246,
       "allIn": null,
-      "delivery": 6.5611,
-      "deliveryMonthly": 4.9,
+      "delivery": 5.7164,
+      "deliveryMonthly": 3.24,
       "delivery2027": 5.7,
       "deliveryMonthly2027": 3.24,
       "delivery2027Pre2027Fallback": false,
       "delivery2027Effective": "2027-01-01",
-      "deliveryStated": 6.5611,
+      "deliveryStated": 5.7164,
       "deliverySource": "stated",
       "base": 0,
       "oneTimeFees": 0,
       "dailyFees": 0,
-      "monthlyCredit": 0,
+      "monthlyCredit": 5,
       "credits": [],
       "creditsListed": [],
-      "creditApplied": false,
-      "validation": "mismatch",
-      "labelValidation": "mismatch",
+      "creditApplied": true,
+      "validation": "match_with_credit",
+      "labelValidation": "match_with_credit",
       "labelMatch": "current",
-      "priceChecked": false,
+      "priceChecked": true,
       "labelAdvertised1000": 9.7,
       "labelFailure": null,
       "inferredTdu": false,
-      "labelDate": "2026-12-01",
-      "labelAgeDays": 22,
-      "labelStale": false,
+      "labelDate": "2026-10-26",
+      "labelAgeDays": 58,
+      "labelStale": true,
       "factsUrl": "https://octopusenergy.com/efl/OCTO-SIMPLE-3-CENTERPOINT-LZ_HOUSTON-202612010000/",
       "enrollUrl": "https://www.octopusenergy.com/affiliate/ptc",
       "feesCredits": "",
       "bills": {
-        "500": null,
-        "600": null,
-        "700": null,
-        "800": null,
-        "900": null,
-        "1000": null,
-        "1100": null,
-        "1200": null,
-        "1300": null,
-        "1400": null,
-        "1500": null,
-        "1600": null,
-        "1700": null,
-        "1800": null,
-        "1900": null,
-        "2000": null
+        "500": 47.45,
+        "600": 57.29,
+        "700": 67.13,
+        "800": 76.97,
+        "900": 86.81,
+        "1000": 96.65,
+        "1100": 106.49,
+        "1200": 116.33,
+        "1300": 126.17,
+        "1400": 136.01,
+        "1500": 145.86,
+        "1600": 155.7,
+        "1700": 165.54,
+        "1800": 175.38,
+        "1900": 185.22,
+        "2000": 195.06
       },
       "standard": {
         "schema_version": 1,
         "energy": {
-          "centsPerKwh": 3.7806,
+          "centsPerKwh": 4.1246,
           "allInCentsPerKwh": null,
           "parts": [
             {
               "label": "Octopus Energy Charge",
-              "amount": 3.7806,
+              "amount": 4.1246,
               "unit": "cents_per_kwh"
             }
           ]
         },
         "baseMonthlyUsd": 0,
         "delivery": {
-          "perKwhCents": 6.5611,
-          "monthlyUsd": 4.9,
+          "perKwhCents": 5.7164,
+          "monthlyUsd": 3.24,
           "stated": true,
           "inferred": false
         },
@@ -18159,14 +18150,14 @@
           "display": "Not stated"
         },
         "averages": {
-          "kwh500": 10.32,
-          "kwh1000": 10.33,
-          "kwh2000": 10.34
+          "kwh500": 9.49,
+          "kwh1000": 9.66,
+          "kwh2000": 9.75
         },
         "source": {
           "label_id": "10775b8ff266",
-          "efl_url": "https://octopusenergy.com/efl/OCTO-SIMPLE-3-CENTERPOINT-LZ_HOUSTON-202612010000/",
-          "pdf_date": "2026-12-01",
+          "efl_url": "https://octopusenergy.com/efl?productId=OCTO-SIMPLE-3&serviceProvider=AEP_TCC&loadZone=LZ_SOUTH",
+          "pdf_date": "2026-10-26",
           "label_source": "octopus",
           "pages": {
             "charges": 1,
@@ -18176,47 +18167,36 @@
           }
         }
       },
-      "deepStatus": "unverified",
-      "deepVerified": false,
-      "deepReasons": [
-        {
-          "code": "price_mismatch",
-          "label": "Charges do not match the listing price",
-          "detail": "The label's charges rebuild to 10.8317¢ at 1,000 kWh, against 9.7¢ advertised."
-        }
-      ],
+      "deepStatus": "verified",
+      "deepVerified": true,
+      "deepReasons": [],
       "deepValidation": {
-        "status": "unverified",
-        "reasons": [
-          {
-            "code": "price_mismatch",
-            "detail": "The label's charges rebuild to 10.8317¢ at 1,000 kWh, against 9.7¢ advertised."
-          }
-        ],
+        "status": "verified",
+        "reasons": [],
         "averages": [
           {
             "usageKwh": 500,
-            "stated": 10.32,
-            "computedNoCredit": 11.322,
-            "computedWithCredit": 10.322,
-            "diff": 0.002,
+            "stated": 9.49,
+            "computedNoCredit": 10.489,
+            "computedWithCredit": 9.489,
+            "diff": 0.001,
             "pass": true,
             "usedCredit": true
           },
           {
             "usageKwh": 1000,
-            "stated": 10.33,
-            "computedNoCredit": 10.832,
-            "computedWithCredit": 10.332,
-            "diff": 0.002,
+            "stated": 9.66,
+            "computedNoCredit": 10.165,
+            "computedWithCredit": 9.665,
+            "diff": 0.005,
             "pass": true,
             "usedCredit": true
           },
           {
             "usageKwh": 2000,
-            "stated": 10.34,
-            "computedNoCredit": 10.587,
-            "computedWithCredit": 10.337,
+            "stated": 9.75,
+            "computedNoCredit": 10.003,
+            "computedWithCredit": 9.753,
             "diff": 0.003,
             "pass": true,
             "usedCredit": true
@@ -18229,14 +18209,14 @@
           "detail": null
         },
         "date": {
-          "labelDate": "2026-12-01",
-          "ageDays": 22,
-          "current": true
+          "labelDate": "2026-10-26",
+          "ageDays": 58,
+          "current": false
         },
         "advertised": {
           "price": 9.7,
-          "implied": 10.8317,
-          "labelValidation": "mismatch"
+          "implied": 10.165000000000001,
+          "labelValidation": "match_with_credit"
         }
       },
       "estimate": {
@@ -18245,38 +18225,38 @@
         "note": null
       },
       "estimateBills": {
-        "500": 51.61,
-        "600": 61.95,
-        "700": 72.29,
-        "800": 82.63,
-        "900": 92.98,
-        "1000": 103.32,
-        "1100": 113.66,
-        "1200": 124,
-        "1300": 134.34,
-        "1400": 144.68,
-        "1500": 155.03,
-        "1600": 165.37,
-        "1700": 175.71,
-        "1800": 186.05,
-        "1900": 196.39,
-        "2000": 206.73
+        "500": 47.45,
+        "600": 57.29,
+        "700": 67.13,
+        "800": 76.97,
+        "900": 86.81,
+        "1000": 96.65,
+        "1100": 106.49,
+        "1200": 116.33,
+        "1300": 126.17,
+        "1400": 136.01,
+        "1500": 145.86,
+        "1600": 155.7,
+        "1700": 165.54,
+        "1800": 175.38,
+        "1900": 185.22,
+        "2000": 195.06
       },
       "householdBills": [
-        32.48,
-        65.16,
-        55.33,
-        85.43,
-        67.53,
-        118.31,
-        189.46,
-        229.69,
-        283.37,
-        250.38,
-        101.77,
-        65.05
+        29.24,
+        60.34,
+        50.99,
+        79.63,
+        62.6,
+        110.92,
+        178.63,
+        216.91,
+        267.98,
+        236.59,
+        95.17,
+        60.24
       ],
-      "householdYear": 1543.96,
+      "householdYear": 1449.24,
       "hasCredit": true,
       "creditKnown": true,
       "noExitFee": false
@@ -55946,8 +55926,8 @@
       "credits": [],
       "creditsListed": [],
       "creditApplied": false,
-      "validation": "mismatch",
-      "labelValidation": "mismatch",
+      "validation": "all_in_energy",
+      "labelValidation": "all_in_energy",
       "labelMatch": "current",
       "priceChecked": false,
       "labelAdvertised1000": 19.8,
@@ -55960,22 +55940,22 @@
       "enrollUrl": "https://pronto-enroll.smartgridcis.net/?aid=ProntoSaver1",
       "feesCredits": "",
       "bills": {
-        "500": null,
-        "600": null,
-        "700": null,
-        "800": null,
-        "900": null,
-        "1000": null,
-        "1100": null,
-        "1200": null,
-        "1300": null,
-        "1400": null,
-        "1500": null,
-        "1600": null,
-        "1700": null,
-        "1800": null,
-        "1900": null,
-        "2000": null
+        "500": 98.85,
+        "600": 116.28,
+        "700": 133.71,
+        "800": 151.14,
+        "900": 168.57,
+        "1000": 186,
+        "1100": 203.43,
+        "1200": 220.86,
+        "1300": 238.29,
+        "1400": 255.72,
+        "1500": 273.15,
+        "1600": 290.58,
+        "1700": 308.01,
+        "1800": 325.44,
+        "1900": 342.87,
+        "2000": 360.3
       },
       "standard": {
         "schema_version": 1,
@@ -56063,23 +56043,12 @@
           }
         }
       },
-      "deepStatus": "unverified",
+      "deepStatus": "all_in",
       "deepVerified": false,
-      "deepReasons": [
-        {
-          "code": "price_mismatch",
-          "label": "Charges do not match the listing price",
-          "detail": "The label's Bundle Rate plus daily fee rebuilds to 18.6¢ at 1,000 kWh (its 500 kWh average is 19.8¢), against 19.8¢ advertised. The label is consistent with itself; the listing price disagrees."
-        }
-      ],
+      "deepReasons": [],
       "deepValidation": {
-        "status": "unverified",
-        "reasons": [
-          {
-            "code": "price_mismatch",
-            "detail": "The label's Bundle Rate plus daily fee rebuilds to 18.6¢ at 1,000 kWh (its 500 kWh average is 19.8¢), against 19.8¢ advertised. The label is consistent with itself; the listing price disagrees."
-          }
-        ],
+        "status": "all_in",
+        "reasons": [],
         "averages": [
           {
             "usageKwh": 500,
@@ -56123,7 +56092,9 @@
         "advertised": {
           "price": 19.8,
           "implied": 18.6,
-          "labelValidation": "mismatch"
+          "labelValidation": "all_in_energy",
+          "labelPrice": 18.6,
+          "listingPriceDiffers": true
         }
       },
       "estimate": {
@@ -61324,8 +61295,8 @@
       "credits": [],
       "creditsListed": [],
       "creditApplied": false,
-      "validation": "mismatch",
-      "labelValidation": "mismatch",
+      "validation": "all_in_energy",
+      "labelValidation": "all_in_energy",
       "labelMatch": "current",
       "priceChecked": false,
       "labelAdvertised1000": 18.8,
@@ -61338,22 +61309,22 @@
       "enrollUrl": "https://pronto-enroll.smartgridcis.net/?aid=ProntoSaver1",
       "feesCredits": "",
       "bills": {
-        "500": null,
-        "600": null,
-        "700": null,
-        "800": null,
-        "900": null,
-        "1000": null,
-        "1100": null,
-        "1200": null,
-        "1300": null,
-        "1400": null,
-        "1500": null,
-        "1600": null,
-        "1700": null,
-        "1800": null,
-        "1900": null,
-        "2000": null
+        "500": 94.85,
+        "600": 111.48,
+        "700": 128.11,
+        "800": 144.74,
+        "900": 161.37,
+        "1000": 178,
+        "1100": 194.63,
+        "1200": 211.26,
+        "1300": 227.89,
+        "1400": 244.52,
+        "1500": 261.15,
+        "1600": 277.78,
+        "1700": 294.41,
+        "1800": 311.04,
+        "1900": 327.67,
+        "2000": 344.3
       },
       "standard": {
         "schema_version": 1,
@@ -61441,23 +61412,12 @@
           }
         }
       },
-      "deepStatus": "unverified",
+      "deepStatus": "all_in",
       "deepVerified": false,
-      "deepReasons": [
-        {
-          "code": "price_mismatch",
-          "label": "Charges do not match the listing price",
-          "detail": "The label's Bundle Rate plus daily fee rebuilds to 17.8¢ at 1,000 kWh (its 500 kWh average is 19¢), against 18.8¢ advertised. The label is consistent with itself; the listing price disagrees."
-        }
-      ],
+      "deepReasons": [],
       "deepValidation": {
-        "status": "unverified",
-        "reasons": [
-          {
-            "code": "price_mismatch",
-            "detail": "The label's Bundle Rate plus daily fee rebuilds to 17.8¢ at 1,000 kWh (its 500 kWh average is 19¢), against 18.8¢ advertised. The label is consistent with itself; the listing price disagrees."
-          }
-        ],
+        "status": "all_in",
+        "reasons": [],
         "averages": [
           {
             "usageKwh": 500,
@@ -61501,7 +61461,9 @@
         "advertised": {
           "price": 18.8,
           "implied": 17.8,
-          "labelValidation": "mismatch"
+          "labelValidation": "all_in_energy",
+          "labelPrice": 17.8,
+          "listingPriceDiffers": true
         }
       },
       "estimate": {
@@ -174374,8 +174336,8 @@
       "credits": [],
       "creditsListed": [],
       "creditApplied": false,
-      "validation": "mismatch",
-      "labelValidation": "mismatch",
+      "validation": "all_in_energy",
+      "labelValidation": "all_in_energy",
       "labelMatch": "current",
       "priceChecked": false,
       "labelAdvertised1000": 21,
@@ -174388,22 +174350,22 @@
       "enrollUrl": "https://pronto-enroll.smartgridcis.net/?aid=ProntoSaver1",
       "feesCredits": "",
       "bills": {
-        "500": null,
-        "600": null,
-        "700": null,
-        "800": null,
-        "900": null,
-        "1000": null,
-        "1100": null,
-        "1200": null,
-        "1300": null,
-        "1400": null,
-        "1500": null,
-        "1600": null,
-        "1700": null,
-        "1800": null,
-        "1900": null,
-        "2000": null
+        "500": 104.85,
+        "600": 123.48,
+        "700": 142.11,
+        "800": 160.74,
+        "900": 179.37,
+        "1000": 198,
+        "1100": 216.63,
+        "1200": 235.26,
+        "1300": 253.89,
+        "1400": 272.52,
+        "1500": 291.15,
+        "1600": 309.78,
+        "1700": 328.41,
+        "1800": 347.04,
+        "1900": 365.67,
+        "2000": 384.3
       },
       "standard": {
         "schema_version": 1,
@@ -174491,23 +174453,12 @@
           }
         }
       },
-      "deepStatus": "unverified",
+      "deepStatus": "all_in",
       "deepVerified": false,
-      "deepReasons": [
-        {
-          "code": "price_mismatch",
-          "label": "Charges do not match the listing price",
-          "detail": "The label's Bundle Rate plus daily fee rebuilds to 19.8¢ at 1,000 kWh (its 500 kWh average is 21¢), against 21¢ advertised. The label is consistent with itself; the listing price disagrees."
-        }
-      ],
+      "deepReasons": [],
       "deepValidation": {
-        "status": "unverified",
-        "reasons": [
-          {
-            "code": "price_mismatch",
-            "detail": "The label's Bundle Rate plus daily fee rebuilds to 19.8¢ at 1,000 kWh (its 500 kWh average is 21¢), against 21¢ advertised. The label is consistent with itself; the listing price disagrees."
-          }
-        ],
+        "status": "all_in",
+        "reasons": [],
         "averages": [
           {
             "usageKwh": 500,
@@ -174551,7 +174502,9 @@
         "advertised": {
           "price": 21,
           "implied": 19.8,
-          "labelValidation": "mismatch"
+          "labelValidation": "all_in_energy",
+          "labelPrice": 19.8,
+          "listingPriceDiffers": true
         }
       },
       "estimate": {
@@ -186447,8 +186400,8 @@
       "credits": [],
       "creditsListed": [],
       "creditApplied": false,
-      "validation": "mismatch",
-      "labelValidation": "mismatch",
+      "validation": "all_in_energy",
+      "labelValidation": "all_in_energy",
       "labelMatch": "current",
       "priceChecked": false,
       "labelAdvertised1000": 21.5,
@@ -186461,22 +186414,22 @@
       "enrollUrl": "https://pronto-enroll.smartgridcis.net/?aid=ProntoSaver1",
       "feesCredits": "",
       "bills": {
-        "500": null,
-        "600": null,
-        "700": null,
-        "800": null,
-        "900": null,
-        "1000": null,
-        "1100": null,
-        "1200": null,
-        "1300": null,
-        "1400": null,
-        "1500": null,
-        "1600": null,
-        "1700": null,
-        "1800": null,
-        "1900": null,
-        "2000": null
+        "500": 107.35,
+        "600": 126.48,
+        "700": 145.61,
+        "800": 164.74,
+        "900": 183.87,
+        "1000": 203,
+        "1100": 222.13,
+        "1200": 241.26,
+        "1300": 260.39,
+        "1400": 279.52,
+        "1500": 298.65,
+        "1600": 317.78,
+        "1700": 336.91,
+        "1800": 356.04,
+        "1900": 375.17,
+        "2000": 394.3
       },
       "standard": {
         "schema_version": 1,
@@ -186564,23 +186517,12 @@
           }
         }
       },
-      "deepStatus": "unverified",
+      "deepStatus": "all_in",
       "deepVerified": false,
-      "deepReasons": [
-        {
-          "code": "price_mismatch",
-          "label": "Charges do not match the listing price",
-          "detail": "The label's Bundle Rate plus daily fee rebuilds to 20.3¢ at 1,000 kWh (its 500 kWh average is 21.5¢), against 21.5¢ advertised. The label is consistent with itself; the listing price disagrees."
-        }
-      ],
+      "deepReasons": [],
       "deepValidation": {
-        "status": "unverified",
-        "reasons": [
-          {
-            "code": "price_mismatch",
-            "detail": "The label's Bundle Rate plus daily fee rebuilds to 20.3¢ at 1,000 kWh (its 500 kWh average is 21.5¢), against 21.5¢ advertised. The label is consistent with itself; the listing price disagrees."
-          }
-        ],
+        "status": "all_in",
+        "reasons": [],
         "averages": [
           {
             "usageKwh": 500,
@@ -186624,7 +186566,9 @@
         "advertised": {
           "price": 21.5,
           "implied": 20.3,
-          "labelValidation": "mismatch"
+          "labelValidation": "all_in_energy",
+          "labelPrice": 20.3,
+          "listingPriceDiffers": true
         }
       },
       "estimate": {
@@ -199289,8 +199233,8 @@
       "credits": [],
       "creditsListed": [],
       "creditApplied": false,
-      "validation": "mismatch",
-      "labelValidation": "mismatch",
+      "validation": "all_in_energy",
+      "labelValidation": "all_in_energy",
       "labelMatch": "current",
       "priceChecked": false,
       "labelAdvertised1000": 18.9,
@@ -199303,22 +199247,22 @@
       "enrollUrl": "https://pronto-enroll.smartgridcis.net/?aid=ProntoSaver1",
       "feesCredits": "",
       "bills": {
-        "500": null,
-        "600": null,
-        "700": null,
-        "800": null,
-        "900": null,
-        "1000": null,
-        "1100": null,
-        "1200": null,
-        "1300": null,
-        "1400": null,
-        "1500": null,
-        "1600": null,
-        "1700": null,
-        "1800": null,
-        "1900": null,
-        "2000": null
+        "500": 94.85,
+        "600": 111.48,
+        "700": 128.11,
+        "800": 144.74,
+        "900": 161.37,
+        "1000": 178,
+        "1100": 194.63,
+        "1200": 211.26,
+        "1300": 227.89,
+        "1400": 244.52,
+        "1500": 261.15,
+        "1600": 277.78,
+        "1700": 294.41,
+        "1800": 311.04,
+        "1900": 327.67,
+        "2000": 344.3
       },
       "standard": {
         "schema_version": 1,
@@ -199406,23 +199350,12 @@
           }
         }
       },
-      "deepStatus": "unverified",
+      "deepStatus": "all_in",
       "deepVerified": false,
-      "deepReasons": [
-        {
-          "code": "price_mismatch",
-          "label": "Charges do not match the listing price",
-          "detail": "The label's Bundle Rate plus daily fee rebuilds to 17.8¢ at 1,000 kWh (its 500 kWh average is 19¢), against 18.9¢ advertised. The label is consistent with itself; the listing price disagrees."
-        }
-      ],
+      "deepReasons": [],
       "deepValidation": {
-        "status": "unverified",
-        "reasons": [
-          {
-            "code": "price_mismatch",
-            "detail": "The label's Bundle Rate plus daily fee rebuilds to 17.8¢ at 1,000 kWh (its 500 kWh average is 19¢), against 18.9¢ advertised. The label is consistent with itself; the listing price disagrees."
-          }
-        ],
+        "status": "all_in",
+        "reasons": [],
         "averages": [
           {
             "usageKwh": 500,
@@ -199466,7 +199399,9 @@
         "advertised": {
           "price": 18.9,
           "implied": 17.8,
-          "labelValidation": "mismatch"
+          "labelValidation": "all_in_energy",
+          "labelPrice": 17.8,
+          "listingPriceDiffers": true
         }
       },
       "estimate": {
@@ -234002,9 +233937,9 @@
   "usageSource": "EIA Texas average month shape (August about 1.8× April); Texas Electricity Examiner home-size table (Dec 2026); 0.63 kWh per sq ft per month. Estimate only.",
   "validationReport": {
     "total": 944,
-    "verified": 831,
-    "allIn": 5,
-    "failed": 108,
+    "verified": 833,
+    "allIn": 10,
+    "failed": 101,
     "reasons": [
       {
         "code": "label_refresh_failed",
@@ -234015,11 +233950,6 @@
         "code": "time_of_use",
         "label": "Time-of-use rates (no single rate)",
         "count": 41
-      },
-      {
-        "code": "price_mismatch",
-        "label": "Charges do not match the listing price",
-        "count": 7
       },
       {
         "code": "tiered",
