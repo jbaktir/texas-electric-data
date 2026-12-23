@@ -1,1 +1,1 @@
-{"schema":1,"maxAgeHours":24,"snapshot":"2026-12-23T041458","snapshotAt":"2026-12-23T10:14:58.915Z","lastRun":{"id":"2026-12-23T041458","capturedAt":"2026-12-23T10:14:58.915Z","status":"unchanged","offers":1877,"error":null,"failedSteps":[]},"builtAt":"2026-12-23T10:15:03.947Z"}
+{"schema":1,"maxAgeHours":24,"snapshot":"2026-12-23T043639","snapshotAt":"2026-12-23T10:36:39.220Z","lastRun":{"id":"2026-12-23T043639","capturedAt":"2026-12-23T10:36:39.220Z","status":"unchanged","offers":1877,"error":null,"failedSteps":[]},"builtAt":"2026-12-23T10:36:46.478Z"}
