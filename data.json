@@ -53538,7 +53538,7 @@
         {
           "code": "price_mismatch",
           "label": "Charges do not match the listing price",
-          "detail": "The label's charges rebuild to 18.6¢ at 1,000 kWh, against 19.8¢ advertised."
+          "detail": "The label's Bundle Rate plus daily fee rebuilds to 18.6¢ at 1,000 kWh (its 500 kWh average is 19.8¢), against 19.8¢ advertised. The label is consistent with itself; the listing price disagrees."
         }
       ],
       "deepValidation": {
@@ -53546,7 +53546,7 @@
         "reasons": [
           {
             "code": "price_mismatch",
-            "detail": "The label's charges rebuild to 18.6¢ at 1,000 kWh, against 19.8¢ advertised."
+            "detail": "The label's Bundle Rate plus daily fee rebuilds to 18.6¢ at 1,000 kWh (its 500 kWh average is 19.8¢), against 19.8¢ advertised. The label is consistent with itself; the listing price disagrees."
           }
         ],
         "averages": [
@@ -58690,7 +58690,7 @@
         {
           "code": "price_mismatch",
           "label": "Charges do not match the listing price",
-          "detail": "The label's charges rebuild to 17.8¢ at 1,000 kWh, against 18.8¢ advertised."
+          "detail": "The label's Bundle Rate plus daily fee rebuilds to 17.8¢ at 1,000 kWh (its 500 kWh average is 19¢), against 18.8¢ advertised. The label is consistent with itself; the listing price disagrees."
         }
       ],
       "deepValidation": {
@@ -58698,7 +58698,7 @@
         "reasons": [
           {
             "code": "price_mismatch",
-            "detail": "The label's charges rebuild to 17.8¢ at 1,000 kWh, against 18.8¢ advertised."
+            "detail": "The label's Bundle Rate plus daily fee rebuilds to 17.8¢ at 1,000 kWh (its 500 kWh average is 19¢), against 18.8¢ advertised. The label is consistent with itself; the listing price disagrees."
           }
         ],
         "averages": [
@@ -167011,7 +167011,7 @@
         {
           "code": "price_mismatch",
           "label": "Charges do not match the listing price",
-          "detail": "The label's charges rebuild to 19.8¢ at 1,000 kWh, against 21¢ advertised."
+          "detail": "The label's Bundle Rate plus daily fee rebuilds to 19.8¢ at 1,000 kWh (its 500 kWh average is 21¢), against 21¢ advertised. The label is consistent with itself; the listing price disagrees."
         }
       ],
       "deepValidation": {
@@ -167019,7 +167019,7 @@
         "reasons": [
           {
             "code": "price_mismatch",
-            "detail": "The label's charges rebuild to 19.8¢ at 1,000 kWh, against 21¢ advertised."
+            "detail": "The label's Bundle Rate plus daily fee rebuilds to 19.8¢ at 1,000 kWh (its 500 kWh average is 21¢), against 21¢ advertised. The label is consistent with itself; the listing price disagrees."
           }
         ],
         "averages": [
@@ -178568,7 +178568,7 @@
         {
           "code": "price_mismatch",
           "label": "Charges do not match the listing price",
-          "detail": "The label's charges rebuild to 20.3¢ at 1,000 kWh, against 21.5¢ advertised."
+          "detail": "The label's Bundle Rate plus daily fee rebuilds to 20.3¢ at 1,000 kWh (its 500 kWh average is 21.5¢), against 21.5¢ advertised. The label is consistent with itself; the listing price disagrees."
         }
       ],
       "deepValidation": {
@@ -178576,7 +178576,7 @@
         "reasons": [
           {
             "code": "price_mismatch",
-            "detail": "The label's charges rebuild to 20.3¢ at 1,000 kWh, against 21.5¢ advertised."
+            "detail": "The label's Bundle Rate plus daily fee rebuilds to 20.3¢ at 1,000 kWh (its 500 kWh average is 21.5¢), against 21.5¢ advertised. The label is consistent with itself; the listing price disagrees."
           }
         ],
         "averages": [
@@ -190873,7 +190873,7 @@
         {
           "code": "price_mismatch",
           "label": "Charges do not match the listing price",
-          "detail": "The label's charges rebuild to 17.8¢ at 1,000 kWh, against 18.9¢ advertised."
+          "detail": "The label's Bundle Rate plus daily fee rebuilds to 17.8¢ at 1,000 kWh (its 500 kWh average is 19¢), against 18.9¢ advertised. The label is consistent with itself; the listing price disagrees."
         }
       ],
       "deepValidation": {
@@ -190881,7 +190881,7 @@
         "reasons": [
           {
             "code": "price_mismatch",
-            "detail": "The label's charges rebuild to 17.8¢ at 1,000 kWh, against 18.9¢ advertised."
+            "detail": "The label's Bundle Rate plus daily fee rebuilds to 17.8¢ at 1,000 kWh (its 500 kWh average is 19¢), against 18.9¢ advertised. The label is consistent with itself; the listing price disagrees."
           }
         ],
         "averages": [
