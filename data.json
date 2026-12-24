@@ -2317,15 +2317,15 @@
         "rateTypeRule": "DISCLOSURE Type of Product Fixed Price Product CHART",
         "rateTypeSource": "label",
         "exitFee": {
-          "amountUsd": 49,
+          "amountUsd": null,
           "rule": "Yes - $",
           "source": "listing",
-          "kind": "flat",
-          "model": "flat",
+          "kind": "unknown",
+          "model": "unparsed",
           "perMonthUsd": null,
-          "maxUsd": 49,
+          "maxUsd": null,
           "termMonths": 6,
-          "display": "$49.00"
+          "display": "Exit fee applies (amount unknown)"
         },
         "renewablePct": 23.9,
         "renewableRule": "Renewable content of this product? 23.9%",
@@ -2464,12 +2464,12 @@
       "creditKnown": true,
       "noExitFee": false,
       "exitFee": {
-        "model": "flat",
-        "kind": "flat",
-        "amountUsd": 49,
+        "model": "unparsed",
+        "kind": "unknown",
+        "amountUsd": null,
         "perMonthUsd": null,
-        "maxUsd": 49,
-        "display": "$49.00",
+        "maxUsd": null,
+        "display": "Exit fee applies (amount unknown)",
         "source": "listing",
         "rule": "Yes - $"
       }
@@ -31886,7 +31886,7 @@
         {
           "code": "no_energy",
           "label": "No energy rate found",
-          "detail": "This month-to-month prepaid bundle plan prints a variable price with average prices of 17.6¢ at 500 kWh, 15.9¢ at 1,000 kWh and 15.1¢ at 2,000 kWh plus a daily fee, but no single energy rate; the price can change each billing cycle."
+          "detail": "This month-to-month prepaid plan prints average prices of 17.6¢ at 500 kWh, 15.9¢ at 1,000 kWh and 15.1¢ at 2,000 kWh plus a daily fee, but no single energy rate; the price can change without notice on later purchases."
         }
       ],
       "deepValidation": {
@@ -31894,7 +31894,7 @@
         "reasons": [
           {
             "code": "no_energy",
-            "detail": "This month-to-month prepaid bundle plan prints a variable price with average prices of 17.6¢ at 500 kWh, 15.9¢ at 1,000 kWh and 15.1¢ at 2,000 kWh plus a daily fee, but no single energy rate; the price can change each billing cycle."
+            "detail": "This month-to-month prepaid plan prints average prices of 17.6¢ at 500 kWh, 15.9¢ at 1,000 kWh and 15.1¢ at 2,000 kWh plus a daily fee, but no single energy rate; the price can change without notice on later purchases."
           }
         ],
         "averages": [
@@ -31946,7 +31946,7 @@
       "estimate": {
         "kind": "unpriced",
         "uncertain": true,
-        "note": "No estimate: This month-to-month prepaid bundle plan prints a variable price with average prices of 17.6¢ at 500 kWh, 15.9¢ at 1,000 kWh and 15.1¢ at 2,000 kWh plus a daily fee, but no single energy rate; the price can change each billing cycle."
+        "note": "No estimate: This month-to-month prepaid plan prints average prices of 17.6¢ at 500 kWh, 15.9¢ at 1,000 kWh and 15.1¢ at 2,000 kWh plus a daily fee, but no single energy rate; the price can change without notice on later purchases."
       },
       "estimateBills": {
         "500": null,
@@ -55814,7 +55814,7 @@
         {
           "code": "no_energy",
           "label": "No energy rate found",
-          "detail": "This month-to-month prepaid bundle plan prints a variable price with average prices of 21¢ at 500 kWh, 19¢ at 1,000 kWh and 18¢ at 2,000 kWh plus a daily fee, but no single energy rate; the price can change each billing cycle."
+          "detail": "This month-to-month prepaid plan prints average prices of 21¢ at 500 kWh, 19¢ at 1,000 kWh and 18¢ at 2,000 kWh plus a daily fee, but no single energy rate; the price can change without notice on later purchases."
         }
       ],
       "deepValidation": {
@@ -55822,7 +55822,7 @@
         "reasons": [
           {
             "code": "no_energy",
-            "detail": "This month-to-month prepaid bundle plan prints a variable price with average prices of 21¢ at 500 kWh, 19¢ at 1,000 kWh and 18¢ at 2,000 kWh plus a daily fee, but no single energy rate; the price can change each billing cycle."
+            "detail": "This month-to-month prepaid plan prints average prices of 21¢ at 500 kWh, 19¢ at 1,000 kWh and 18¢ at 2,000 kWh plus a daily fee, but no single energy rate; the price can change without notice on later purchases."
           }
         ],
         "averages": [
@@ -55874,7 +55874,7 @@
       "estimate": {
         "kind": "unpriced",
         "uncertain": true,
-        "note": "No estimate: This month-to-month prepaid bundle plan prints a variable price with average prices of 21¢ at 500 kWh, 19¢ at 1,000 kWh and 18¢ at 2,000 kWh plus a daily fee, but no single energy rate; the price can change each billing cycle."
+        "note": "No estimate: This month-to-month prepaid plan prints average prices of 21¢ at 500 kWh, 19¢ at 1,000 kWh and 18¢ at 2,000 kWh plus a daily fee, but no single energy rate; the price can change without notice on later purchases."
       },
       "estimateBills": {
         "500": null,
@@ -63471,15 +63471,15 @@
         "rateTypeRule": "DISCLOSURE Type of Product Fixed Price Product CHART",
         "rateTypeSource": "label",
         "exitFee": {
-          "amountUsd": 49,
+          "amountUsd": null,
           "rule": "Yes - $",
           "source": "listing",
-          "kind": "flat",
-          "model": "flat",
+          "kind": "unknown",
+          "model": "unparsed",
           "perMonthUsd": null,
-          "maxUsd": 49,
+          "maxUsd": null,
           "termMonths": 12,
-          "display": "$49.00"
+          "display": "Exit fee applies (amount unknown)"
         },
         "renewablePct": 23.9,
         "renewableRule": "Renewable content of this product? 23.9%",
@@ -63618,12 +63618,12 @@
       "creditKnown": true,
       "noExitFee": false,
       "exitFee": {
-        "model": "flat",
-        "kind": "flat",
-        "amountUsd": 49,
+        "model": "unparsed",
+        "kind": "unknown",
+        "amountUsd": null,
         "perMonthUsd": null,
-        "maxUsd": 49,
-        "display": "$49.00",
+        "maxUsd": null,
+        "display": "Exit fee applies (amount unknown)",
         "source": "listing",
         "rule": "Yes - $"
       }
@@ -87933,15 +87933,15 @@
         "rateTypeRule": "DISCLOSURE Type of Product Fixed Price Product CHART",
         "rateTypeSource": "label",
         "exitFee": {
-          "amountUsd": 49,
+          "amountUsd": null,
           "rule": "Yes - $",
           "source": "listing",
-          "kind": "flat",
-          "model": "flat",
+          "kind": "unknown",
+          "model": "unparsed",
           "perMonthUsd": null,
-          "maxUsd": 49,
+          "maxUsd": null,
           "termMonths": 6,
-          "display": "$49.00"
+          "display": "Exit fee applies (amount unknown)"
         },
         "renewablePct": 23.9,
         "renewableRule": "Renewable content of this product? 23.9%",
@@ -88080,12 +88080,12 @@
       "creditKnown": true,
       "noExitFee": false,
       "exitFee": {
-        "model": "flat",
-        "kind": "flat",
-        "amountUsd": 49,
+        "model": "unparsed",
+        "kind": "unknown",
+        "amountUsd": null,
         "perMonthUsd": null,
-        "maxUsd": 49,
-        "display": "$49.00",
+        "maxUsd": null,
+        "display": "Exit fee applies (amount unknown)",
         "source": "listing",
         "rule": "Yes - $"
       }
@@ -91406,15 +91406,15 @@
         "rateTypeRule": "DISCLOSURE Type of Product Fixed Price Product CHART",
         "rateTypeSource": "label",
         "exitFee": {
-          "amountUsd": 49,
+          "amountUsd": null,
           "rule": "Yes - $",
           "source": "listing",
-          "kind": "flat",
-          "model": "flat",
+          "kind": "unknown",
+          "model": "unparsed",
           "perMonthUsd": null,
-          "maxUsd": 49,
+          "maxUsd": null,
           "termMonths": 6,
-          "display": "$49.00"
+          "display": "Exit fee applies (amount unknown)"
         },
         "renewablePct": 23.9,
         "renewableRule": "Renewable content of this product? 23.9%",
@@ -91553,12 +91553,12 @@
       "creditKnown": true,
       "noExitFee": false,
       "exitFee": {
-        "model": "flat",
-        "kind": "flat",
-        "amountUsd": 49,
+        "model": "unparsed",
+        "kind": "unknown",
+        "amountUsd": null,
         "perMonthUsd": null,
-        "maxUsd": 49,
-        "display": "$49.00",
+        "maxUsd": null,
+        "display": "Exit fee applies (amount unknown)",
         "source": "listing",
         "rule": "Yes - $"
       }
@@ -91667,15 +91667,15 @@
         "rateTypeRule": "DISCLOSURE Type of Product Fixed Price Product CHART",
         "rateTypeSource": "label",
         "exitFee": {
-          "amountUsd": 49,
+          "amountUsd": null,
           "rule": "Yes - $",
           "source": "listing",
-          "kind": "flat",
-          "model": "flat",
+          "kind": "unknown",
+          "model": "unparsed",
           "perMonthUsd": null,
-          "maxUsd": 49,
+          "maxUsd": null,
           "termMonths": 12,
-          "display": "$49.00"
+          "display": "Exit fee applies (amount unknown)"
         },
         "renewablePct": 23.9,
         "renewableRule": "Renewable content of this product? 23.9%",
@@ -91814,12 +91814,12 @@
       "creditKnown": true,
       "noExitFee": false,
       "exitFee": {
-        "model": "flat",
-        "kind": "flat",
-        "amountUsd": 49,
+        "model": "unparsed",
+        "kind": "unknown",
+        "amountUsd": null,
         "perMonthUsd": null,
-        "maxUsd": 49,
-        "display": "$49.00",
+        "maxUsd": null,
+        "display": "Exit fee applies (amount unknown)",
         "source": "listing",
         "rule": "Yes - $"
       }
@@ -117487,7 +117487,7 @@
         {
           "code": "no_energy",
           "label": "No energy rate found",
-          "detail": "This month-to-month prepaid bundle plan prints a variable price with average prices of 17.9¢ at 500 kWh, 16.4¢ at 1,000 kWh and 15.7¢ at 2,000 kWh plus a daily fee, but no single energy rate; the price can change each billing cycle."
+          "detail": "This month-to-month prepaid plan prints average prices of 17.9¢ at 500 kWh, 16.4¢ at 1,000 kWh and 15.7¢ at 2,000 kWh plus a daily fee, but no single energy rate; the price can change without notice on later purchases."
         }
       ],
       "deepValidation": {
@@ -117495,7 +117495,7 @@
         "reasons": [
           {
             "code": "no_energy",
-            "detail": "This month-to-month prepaid bundle plan prints a variable price with average prices of 17.9¢ at 500 kWh, 16.4¢ at 1,000 kWh and 15.7¢ at 2,000 kWh plus a daily fee, but no single energy rate; the price can change each billing cycle."
+            "detail": "This month-to-month prepaid plan prints average prices of 17.9¢ at 500 kWh, 16.4¢ at 1,000 kWh and 15.7¢ at 2,000 kWh plus a daily fee, but no single energy rate; the price can change without notice on later purchases."
           }
         ],
         "averages": [
@@ -117547,7 +117547,7 @@
       "estimate": {
         "kind": "unpriced",
         "uncertain": true,
-        "note": "No estimate: This month-to-month prepaid bundle plan prints a variable price with average prices of 17.9¢ at 500 kWh, 16.4¢ at 1,000 kWh and 15.7¢ at 2,000 kWh plus a daily fee, but no single energy rate; the price can change each billing cycle."
+        "note": "No estimate: This month-to-month prepaid plan prints average prices of 17.9¢ at 500 kWh, 16.4¢ at 1,000 kWh and 15.7¢ at 2,000 kWh plus a daily fee, but no single energy rate; the price can change without notice on later purchases."
       },
       "estimateBills": {
         "500": null,
@@ -123332,7 +123332,7 @@
         {
           "code": "no_energy",
           "label": "No energy rate found",
-          "detail": "This month-to-month prepaid bundle plan prints a variable price with average prices of 17.9¢ at 500 kWh, 16.4¢ at 1,000 kWh and 15.7¢ at 2,000 kWh plus a daily fee, but no single energy rate; the price can change each billing cycle."
+          "detail": "This month-to-month prepaid plan prints average prices of 17.9¢ at 500 kWh, 16.4¢ at 1,000 kWh and 15.7¢ at 2,000 kWh plus a daily fee, but no single energy rate; the price can change without notice on later purchases."
         }
       ],
       "deepValidation": {
@@ -123340,7 +123340,7 @@
         "reasons": [
           {
             "code": "no_energy",
-            "detail": "This month-to-month prepaid bundle plan prints a variable price with average prices of 17.9¢ at 500 kWh, 16.4¢ at 1,000 kWh and 15.7¢ at 2,000 kWh plus a daily fee, but no single energy rate; the price can change each billing cycle."
+            "detail": "This month-to-month prepaid plan prints average prices of 17.9¢ at 500 kWh, 16.4¢ at 1,000 kWh and 15.7¢ at 2,000 kWh plus a daily fee, but no single energy rate; the price can change without notice on later purchases."
           }
         ],
         "averages": [
@@ -123392,7 +123392,7 @@
       "estimate": {
         "kind": "unpriced",
         "uncertain": true,
-        "note": "No estimate: This month-to-month prepaid bundle plan prints a variable price with average prices of 17.9¢ at 500 kWh, 16.4¢ at 1,000 kWh and 15.7¢ at 2,000 kWh plus a daily fee, but no single energy rate; the price can change each billing cycle."
+        "note": "No estimate: This month-to-month prepaid plan prints average prices of 17.9¢ at 500 kWh, 16.4¢ at 1,000 kWh and 15.7¢ at 2,000 kWh plus a daily fee, but no single energy rate; the price can change without notice on later purchases."
       },
       "estimateBills": {
         "500": null,
@@ -129382,15 +129382,15 @@
         "rateTypeRule": "DISCLOSURE Type of Product Fixed Price Product CHART",
         "rateTypeSource": "label",
         "exitFee": {
-          "amountUsd": 49,
+          "amountUsd": null,
           "rule": "Yes - $",
           "source": "listing",
-          "kind": "flat",
-          "model": "flat",
+          "kind": "unknown",
+          "model": "unparsed",
           "perMonthUsd": null,
-          "maxUsd": 49,
+          "maxUsd": null,
           "termMonths": 6,
-          "display": "$49.00"
+          "display": "Exit fee applies (amount unknown)"
         },
         "renewablePct": 23.9,
         "renewableRule": "Renewable content of this product? 23.9%",
@@ -129529,12 +129529,12 @@
       "creditKnown": true,
       "noExitFee": false,
       "exitFee": {
-        "model": "flat",
-        "kind": "flat",
-        "amountUsd": 49,
+        "model": "unparsed",
+        "kind": "unknown",
+        "amountUsd": null,
         "perMonthUsd": null,
-        "maxUsd": 49,
-        "display": "$49.00",
+        "maxUsd": null,
+        "display": "Exit fee applies (amount unknown)",
         "source": "listing",
         "rule": "Yes - $"
       }
@@ -143425,7 +143425,7 @@
         {
           "code": "no_energy",
           "label": "No energy rate found",
-          "detail": "This month-to-month prepaid bundle plan prints a variable price with average prices of 18.6¢ at 500 kWh, 17¢ at 1,000 kWh and 16.2¢ at 2,000 kWh plus a daily fee, but no single energy rate; the price can change each billing cycle."
+          "detail": "This month-to-month prepaid plan prints average prices of 18.6¢ at 500 kWh, 17¢ at 1,000 kWh and 16.2¢ at 2,000 kWh plus a daily fee, but no single energy rate; the price can change without notice on later purchases."
         }
       ],
       "deepValidation": {
@@ -143433,7 +143433,7 @@
         "reasons": [
           {
             "code": "no_energy",
-            "detail": "This month-to-month prepaid bundle plan prints a variable price with average prices of 18.6¢ at 500 kWh, 17¢ at 1,000 kWh and 16.2¢ at 2,000 kWh plus a daily fee, but no single energy rate; the price can change each billing cycle."
+            "detail": "This month-to-month prepaid plan prints average prices of 18.6¢ at 500 kWh, 17¢ at 1,000 kWh and 16.2¢ at 2,000 kWh plus a daily fee, but no single energy rate; the price can change without notice on later purchases."
           }
         ],
         "averages": [
@@ -143485,7 +143485,7 @@
       "estimate": {
         "kind": "unpriced",
         "uncertain": true,
-        "note": "No estimate: This month-to-month prepaid bundle plan prints a variable price with average prices of 18.6¢ at 500 kWh, 17¢ at 1,000 kWh and 16.2¢ at 2,000 kWh plus a daily fee, but no single energy rate; the price can change each billing cycle."
+        "note": "No estimate: This month-to-month prepaid plan prints average prices of 18.6¢ at 500 kWh, 17¢ at 1,000 kWh and 16.2¢ at 2,000 kWh plus a daily fee, but no single energy rate; the price can change without notice on later purchases."
       },
       "estimateBills": {
         "500": null,
@@ -160393,15 +160393,15 @@
         "rateTypeRule": "DISCLOSURE Type of Product Fixed Price Product CHART",
         "rateTypeSource": "label",
         "exitFee": {
-          "amountUsd": 49,
+          "amountUsd": null,
           "rule": "Yes - $",
           "source": "listing",
-          "kind": "flat",
-          "model": "flat",
+          "kind": "unknown",
+          "model": "unparsed",
           "perMonthUsd": null,
-          "maxUsd": 49,
+          "maxUsd": null,
           "termMonths": 6,
-          "display": "$49.00"
+          "display": "Exit fee applies (amount unknown)"
         },
         "renewablePct": 23.9,
         "renewableRule": "Renewable content of this product? 23.9%",
@@ -160540,12 +160540,12 @@
       "creditKnown": true,
       "noExitFee": false,
       "exitFee": {
-        "model": "flat",
-        "kind": "flat",
-        "amountUsd": 49,
+        "model": "unparsed",
+        "kind": "unknown",
+        "amountUsd": null,
         "perMonthUsd": null,
-        "maxUsd": 49,
-        "display": "$49.00",
+        "maxUsd": null,
+        "display": "Exit fee applies (amount unknown)",
         "source": "listing",
         "rule": "Yes - $"
       }
@@ -175776,15 +175776,15 @@
         "rateTypeRule": "DISCLOSURE Type of Product Fixed Price Product CHART",
         "rateTypeSource": "label",
         "exitFee": {
-          "amountUsd": 49,
+          "amountUsd": null,
           "rule": "Yes - $",
           "source": "listing",
-          "kind": "flat",
-          "model": "flat",
+          "kind": "unknown",
+          "model": "unparsed",
           "perMonthUsd": null,
-          "maxUsd": 49,
+          "maxUsd": null,
           "termMonths": 12,
-          "display": "$49.00"
+          "display": "Exit fee applies (amount unknown)"
         },
         "renewablePct": 23.9,
         "renewableRule": "Renewable content of this product? 23.9%",
@@ -175923,12 +175923,12 @@
       "creditKnown": true,
       "noExitFee": false,
       "exitFee": {
-        "model": "flat",
-        "kind": "flat",
-        "amountUsd": 49,
+        "model": "unparsed",
+        "kind": "unknown",
+        "amountUsd": null,
         "perMonthUsd": null,
-        "maxUsd": 49,
-        "display": "$49.00",
+        "maxUsd": null,
+        "display": "Exit fee applies (amount unknown)",
         "source": "listing",
         "rule": "Yes - $"
       }
@@ -213246,15 +213246,15 @@
         "rateTypeRule": "DISCLOSURE Type of Product Fixed Price Product CHART",
         "rateTypeSource": "label",
         "exitFee": {
-          "amountUsd": 49,
+          "amountUsd": null,
           "rule": "Yes - $",
           "source": "listing",
-          "kind": "flat",
-          "model": "flat",
+          "kind": "unknown",
+          "model": "unparsed",
           "perMonthUsd": null,
-          "maxUsd": 49,
+          "maxUsd": null,
           "termMonths": 12,
-          "display": "$49.00"
+          "display": "Exit fee applies (amount unknown)"
         },
         "renewablePct": 23.9,
         "renewableRule": "Renewable content of this product? 23.9%",
@@ -213393,12 +213393,12 @@
       "creditKnown": true,
       "noExitFee": false,
       "exitFee": {
-        "model": "flat",
-        "kind": "flat",
-        "amountUsd": 49,
+        "model": "unparsed",
+        "kind": "unknown",
+        "amountUsd": null,
         "perMonthUsd": null,
-        "maxUsd": 49,
-        "display": "$49.00",
+        "maxUsd": null,
+        "display": "Exit fee applies (amount unknown)",
         "source": "listing",
         "rule": "Yes - $"
       }
@@ -224880,15 +224880,15 @@
         "rateTypeRule": "DISCLOSURE Type of Product Fixed Price Product CHART",
         "rateTypeSource": "label",
         "exitFee": {
-          "amountUsd": 49,
+          "amountUsd": null,
           "rule": "Yes - $",
           "source": "listing",
-          "kind": "flat",
-          "model": "flat",
+          "kind": "unknown",
+          "model": "unparsed",
           "perMonthUsd": null,
-          "maxUsd": 49,
+          "maxUsd": null,
           "termMonths": 12,
-          "display": "$49.00"
+          "display": "Exit fee applies (amount unknown)"
         },
         "renewablePct": 23.9,
         "renewableRule": "Renewable content of this product? 23.9%",
@@ -225027,12 +225027,12 @@
       "creditKnown": true,
       "noExitFee": false,
       "exitFee": {
-        "model": "flat",
-        "kind": "flat",
-        "amountUsd": 49,
+        "model": "unparsed",
+        "kind": "unknown",
+        "amountUsd": null,
         "perMonthUsd": null,
-        "maxUsd": 49,
-        "display": "$49.00",
+        "maxUsd": null,
+        "display": "Exit fee applies (amount unknown)",
         "source": "listing",
         "rule": "Yes - $"
       }
