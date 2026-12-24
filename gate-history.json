@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "maxDays": 14,
-  "updatedAt": "2026-12-24T14:46:56.606Z",
+  "updatedAt": "2026-12-24T14:50:30.407Z",
   "alertCount": 0,
   "lastAlert": null,
   "days": [
@@ -90,9 +90,9 @@
     },
     {
       "date": "2026-12-24",
-      "snapshot": "2026-12-24T061505",
+      "snapshot": "2026-12-24T085025",
       "labelsAsOfLabel": "Dec 24, 2026 · 6:15 AM CT",
-      "recordedAt": "2026-12-24T14:46:56.606Z",
+      "recordedAt": "2026-12-24T14:50:30.407Z",
       "alert": false,
       "alertKind": null,
       "alertLine": "No verified plan clears the $25.00 early-exit gate at a start date Joe can sign, and no verified Mar 16 must-switch plan beats today's best rate.",
