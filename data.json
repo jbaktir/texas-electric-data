@@ -1,26 +1,26 @@
 {
   "meta": {
-    "snapshot": "2026-12-24T085025",
-    "snapshotLabel": "Dec 24, 2026 · 8:50 AM CT",
-    "priceAsOf": "2026-12-24T085025",
-    "priceAsOfLabel": "Dec 24, 2026 · 8:50 AM CT",
+    "snapshot": "2026-12-24T121505",
+    "snapshotLabel": "Dec 24, 2026 · 12:15 PM CT",
+    "priceAsOf": "2026-12-24T121505",
+    "priceAsOfLabel": "Dec 24, 2026 · 12:15 PM CT",
     "labelsAsOf": "2026-12-24T061505",
     "labelsAsOfLabel": "Dec 24, 2026 · 6:15 AM CT",
-    "total": 882,
-    "readable": 882,
-    "verified": 820,
-    "fixedVerified": 767,
+    "total": 879,
+    "readable": 873,
+    "verified": 809,
+    "fixedVerified": 756,
     "allIn": 10,
     "mismatch": 0,
     "timeOfUse": 41,
     "tiered": 6,
     "noEnergy": 5,
-    "stale": 0,
+    "stale": 2,
     "ambiguous": 0,
-    "unreadable": 0,
+    "unreadable": 6,
     "unverified": 0,
-    "inferredTdu": 109,
-    "readablePct": 100,
+    "inferredTdu": 106,
+    "readablePct": 99,
     "sources": {
       "pdf": 880,
       "html": 0,
@@ -41,10 +41,10 @@
       "delivery2027Effective": "2027-01-01",
       "agreement": 87.7,
       "plans": 158,
-      "verified": 149,
-      "fixedVerified": 139,
+      "verified": 146,
+      "fixedVerified": 136,
       "energyMin": 2.23,
-      "energyMedian": 6.2,
+      "energyMedian": 6.21,
       "energyMax": 15.5,
       "advertisedMedian": 13.2,
       "coop": false
@@ -61,12 +61,12 @@
       "delivery2027Effective": "2027-01-01",
       "agreement": 96.2,
       "plans": 160,
-      "verified": 148,
-      "fixedVerified": 138,
+      "verified": 147,
+      "fixedVerified": 137,
       "energyMin": 2.68,
-      "energyMedian": 6.24,
+      "energyMedian": 6.25,
       "energyMax": 14.3,
-      "advertisedMedian": 13.15,
+      "advertisedMedian": 13.2,
       "coop": false
     },
     {
@@ -80,9 +80,9 @@
       "delivery2027Pre2027Fallback": false,
       "delivery2027Effective": "2027-01-01",
       "agreement": 94.5,
-      "plans": 156,
-      "verified": 144,
-      "fixedVerified": 134,
+      "plans": 155,
+      "verified": 142,
+      "fixedVerified": 132,
       "energyMin": 2.89,
       "energyMedian": 6.14,
       "energyMax": 15.8,
@@ -100,11 +100,11 @@
       "delivery2027Pre2027Fallback": false,
       "delivery2027Effective": "2027-01-01",
       "agreement": 95.2,
-      "plans": 155,
-      "verified": 144,
-      "fixedVerified": 134,
+      "plans": 154,
+      "verified": 142,
+      "fixedVerified": 132,
       "energyMin": 3.11,
-      "energyMedian": 7.1,
+      "energyMedian": 7.11,
       "energyMax": 16.7,
       "advertisedMedian": 12.9,
       "coop": false
@@ -120,9 +120,9 @@
       "delivery2027Pre2027Fallback": false,
       "delivery2027Effective": "2027-01-01",
       "agreement": 79.8,
-      "plans": 156,
-      "verified": 144,
-      "fixedVerified": 134,
+      "plans": 155,
+      "verified": 142,
+      "fixedVerified": 132,
       "energyMin": 2.28,
       "energyMedian": 6.45,
       "energyMax": 15.7,
@@ -141,12 +141,12 @@
       "delivery2027Effective": "2027-01-01",
       "agreement": 100,
       "plans": 96,
-      "verified": 90,
-      "fixedVerified": 88,
+      "verified": 89,
+      "fixedVerified": 87,
       "energyMin": 4.3,
       "energyMedian": 7.3,
       "energyMax": 16.042,
-      "advertisedMedian": 13.45,
+      "advertisedMedian": 13.5,
       "coop": false
     },
     {
@@ -14170,6 +14170,243 @@
         "display": "$200.00",
         "source": "label",
         "rule": "Yes. A termination fee of $200. This fee will not apply if you move and provide a forwarding address or other evidence to verify you have moved."
+      }
+    },
+    {
+      "planKey": "6827d16b654f",
+      "rep": "BKV Energy",
+      "name": "eDaisy 4",
+      "tduSlug": "oncor",
+      "fixed": true,
+      "tou": false,
+      "term": 4,
+      "renewable": 29,
+      "minUsage": false,
+      "prepaid": false,
+      "newCustomer": true,
+      "advertised1000": 12.5,
+      "energy": null,
+      "allIn": null,
+      "delivery": 6.97,
+      "deliveryMonthly": 4.06,
+      "delivery2027": 6.504,
+      "deliveryMonthly2027": 4.06,
+      "delivery2027Pre2027Fallback": false,
+      "delivery2027Effective": "2027-01-01",
+      "deliveryStated": null,
+      "deliverySource": "schedule",
+      "base": null,
+      "oneTimeFees": 0,
+      "dailyFees": 0,
+      "monthlyCredit": 0,
+      "credits": [],
+      "creditsListed": [],
+      "creditApplied": false,
+      "validation": null,
+      "labelValidation": null,
+      "labelMatch": "missing",
+      "disputed": false,
+      "dispute": null,
+      "priceCorrection": null,
+      "listingAdvertised1000": 12.5,
+      "priceChecked": false,
+      "labelAdvertised1000": null,
+      "labelFailure": null,
+      "inferredTdu": false,
+      "labelDate": null,
+      "labelAgeDays": null,
+      "labelStale": false,
+      "factsUrl": "https://enroll.bkvenergy.com/Home/EFL?productCode=RN00284811&promo=&term=4",
+      "enrollUrl": "https://enroll.bkvenergy.com/?promo=PTCALL0001",
+      "feesCredits": "",
+      "bills": {
+        "500": null,
+        "600": null,
+        "700": null,
+        "800": null,
+        "900": null,
+        "1000": null,
+        "1100": null,
+        "1200": null,
+        "1300": null,
+        "1400": null,
+        "1500": null,
+        "1600": null,
+        "1700": null,
+        "1800": null,
+        "1900": null,
+        "2000": null
+      },
+      "standard": {
+        "schema_version": 1,
+        "energy": {
+          "centsPerKwh": null,
+          "allInCentsPerKwh": null,
+          "parts": []
+        },
+        "baseMonthlyUsd": null,
+        "delivery": {
+          "perKwhCents": null,
+          "monthlyUsd": null,
+          "stated": false,
+          "inferred": false
+        },
+        "credits": [],
+        "fees": {
+          "oneTimeUsd": [],
+          "dailyPerDayUsd": [],
+          "enrollmentUsd": [],
+          "firstBillTiming": null
+        },
+        "timeOfUse": false,
+        "timeOfUseRule": null,
+        "tiered": false,
+        "tierRule": null,
+        "termMonths": 4,
+        "termRule": null,
+        "termSource": "listing",
+        "rateType": "fixed",
+        "rateTypeRule": null,
+        "rateTypeSource": "listing",
+        "exitFee": {
+          "amountUsd": 20,
+          "rule": null,
+          "source": "listing",
+          "kind": "flat",
+          "model": "unparsed",
+          "perMonthUsd": null,
+          "maxUsd": 20,
+          "termMonths": 4,
+          "display": "$20.00"
+        },
+        "renewablePct": 29,
+        "renewableRule": null,
+        "renewableSource": "listing",
+        "prepaid": false,
+        "prepaidRule": null,
+        "deposit": {
+          "required": null,
+          "amountUsd": null,
+          "rule": null
+        },
+        "newCustomerOnly": true,
+        "newCustomerRule": null,
+        "minimumUsage": {
+          "flagged": false,
+          "thresholdKwh": null,
+          "thresholdInclusive": false,
+          "feeUsd": null,
+          "rule": null,
+          "display": "Not stated"
+        },
+        "autopay": {
+          "required": null,
+          "feeUsd": null,
+          "rule": null
+        },
+        "averages": {
+          "kwh500": null,
+          "kwh1000": null,
+          "kwh2000": null
+        },
+        "source": {
+          "label_id": "0ec2a4bf8a0c",
+          "efl_url": "https://enroll.bkvenergy.com/Home/EFL?productCode=RN00284811&promo=&term=4",
+          "pdf_date": null,
+          "label_source": null,
+          "pages": {
+            "charges": null,
+            "credits": null,
+            "fees": null,
+            "terms": null
+          }
+        }
+      },
+      "deepStatus": "unverified",
+      "deepVerified": false,
+      "deepReasons": [
+        {
+          "code": "label_unreadable",
+          "label": "Fact sheet could not be read",
+          "detail": "No fact sheet was read for this listing."
+        }
+      ],
+      "deepValidation": {
+        "status": "unverified",
+        "reasons": [
+          {
+            "code": "label_unreadable",
+            "detail": "No fact sheet was read for this listing."
+          }
+        ],
+        "averages": [],
+        "secondRead": {
+          "method": "unavailable",
+          "status": "unavailable",
+          "mismatchedFields": [],
+          "detail": "No fact sheet was read for this listing."
+        },
+        "date": {
+          "labelDate": null,
+          "ageDays": null,
+          "current": false
+        },
+        "advertised": {
+          "price": 12.5,
+          "implied": null,
+          "labelValidation": null
+        }
+      },
+      "estimate": {
+        "kind": "unpriced",
+        "uncertain": true,
+        "note": null
+      },
+      "estimateBills": {
+        "500": null,
+        "600": null,
+        "700": null,
+        "800": null,
+        "900": null,
+        "1000": null,
+        "1100": null,
+        "1200": null,
+        "1300": null,
+        "1400": null,
+        "1500": null,
+        "1600": null,
+        "1700": null,
+        "1800": null,
+        "1900": null,
+        "2000": null
+      },
+      "householdBills": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "householdYear": null,
+      "hasCredit": false,
+      "creditKnown": false,
+      "noExitFee": false,
+      "exitFee": {
+        "model": "unparsed",
+        "kind": "flat",
+        "amountUsd": 20,
+        "perMonthUsd": null,
+        "maxUsd": 20,
+        "display": "$20.00",
+        "source": "listing",
+        "rule": null
       }
     },
     {
@@ -32452,267 +32689,6 @@
       }
     },
     {
-      "planKey": "02920222ab58",
-      "rep": "BKV Energy",
-      "name": "Daisy 3",
-      "tduSlug": "tnmp",
-      "fixed": true,
-      "tou": false,
-      "term": 3,
-      "renewable": 29,
-      "minUsage": false,
-      "prepaid": false,
-      "newCustomer": true,
-      "advertised1000": 15.1,
-      "energy": 5.01111,
-      "allIn": null,
-      "delivery": 7.771,
-      "deliveryMonthly": 7.56,
-      "delivery2027": 7.771,
-      "deliveryMonthly2027": 7.56,
-      "delivery2027Pre2027Fallback": false,
-      "delivery2027Effective": "2027-01-01",
-      "deliveryStated": 9.34,
-      "deliverySource": "schedule",
-      "base": 0,
-      "oneTimeFees": 0,
-      "dailyFees": 0,
-      "monthlyCredit": 0,
-      "credits": [],
-      "creditsListed": [],
-      "creditApplied": false,
-      "validation": "match",
-      "labelValidation": "match",
-      "labelMatch": "current",
-      "disputed": false,
-      "dispute": null,
-      "priceCorrection": null,
-      "listingAdvertised1000": 15.1,
-      "priceChecked": true,
-      "labelAdvertised1000": 15.1,
-      "labelFailure": null,
-      "inferredTdu": false,
-      "labelDate": "2026-12-23",
-      "labelAgeDays": 1,
-      "labelStale": false,
-      "factsUrl": "https://enroll.bkvenergy.com/Home/EFL?productCode=RN00002436&promo=&term=3",
-      "enrollUrl": "https://enroll.bkvenergy.com/?promo=PTCALL0001",
-      "feesCredits": "",
-      "bills": {
-        "500": 71.47,
-        "600": 84.25,
-        "700": 97.03,
-        "800": 109.82,
-        "900": 122.6,
-        "1000": 135.38,
-        "1100": 148.16,
-        "1200": 160.95,
-        "1300": 173.73,
-        "1400": 186.51,
-        "1500": 199.29,
-        "1600": 212.07,
-        "1700": 224.86,
-        "1800": 237.64,
-        "1900": 250.42,
-        "2000": 263.2
-      },
-      "standard": {
-        "schema_version": 1,
-        "energy": {
-          "centsPerKwh": 5.01111,
-          "allInCentsPerKwh": null,
-          "parts": [
-            {
-              "label": "Energy Charge",
-              "amount": 5.01111,
-              "unit": "cents_per_kwh"
-            }
-          ]
-        },
-        "baseMonthlyUsd": 0,
-        "delivery": {
-          "perKwhCents": 9.34,
-          "monthlyUsd": 7.56,
-          "stated": true,
-          "inferred": false
-        },
-        "credits": [],
-        "fees": {
-          "oneTimeUsd": [],
-          "dailyPerDayUsd": [],
-          "enrollmentUsd": [],
-          "firstBillTiming": null
-        },
-        "timeOfUse": false,
-        "timeOfUseRule": null,
-        "timeOfUseAssumedSharePct": null,
-        "tiered": false,
-        "tierRule": null,
-        "termMonths": 3,
-        "termRule": "Contract Term 3 Month",
-        "termSource": "label",
-        "rateType": "fixed",
-        "rateTypeRule": "Daisy 3 - Fixed Rate Product 3 Month Plan Texas New Mexico Power Energy",
-        "rateTypeSource": "label",
-        "exitFee": {
-          "amountUsd": 20,
-          "rule": "Yes, a termination fee will be assessed if this Contract is canceled prior to the end of the Contract term in the amount of $20.00 (twenty dollars) for each whole month remaining in the Contract term.",
-          "source": "label",
-          "kind": "per_month",
-          "model": "per_month",
-          "perMonthUsd": 20,
-          "maxUsd": 60,
-          "termMonths": 3,
-          "display": "$20 for each month left (up to $60)"
-        },
-        "renewablePct": 29,
-        "renewableRule": "Renewable content 29%",
-        "renewableSource": "label",
-        "prepaid": false,
-        "prepaidRule": null,
-        "deposit": {
-          "required": null,
-          "amountUsd": null,
-          "rule": null
-        },
-        "newCustomerOnly": true,
-        "newCustomerRule": null,
-        "minimumUsage": {
-          "flagged": false,
-          "thresholdKwh": null,
-          "thresholdInclusive": false,
-          "feeUsd": null,
-          "rule": null,
-          "display": "Not stated"
-        },
-        "autopay": {
-          "required": null,
-          "feeUsd": null,
-          "rule": null
-        },
-        "averages": {
-          "kwh500": 15.9,
-          "kwh1000": 15.1,
-          "kwh2000": 14.7
-        },
-        "source": {
-          "label_id": "1f1a742ad5a7",
-          "efl_url": "https://enroll.bkvenergy.com/Home/EFL?productCode=RN00002436&promo=&term=3",
-          "pdf_date": "2026-12-23",
-          "label_source": "pdf",
-          "pages": {
-            "charges": 1,
-            "credits": null,
-            "fees": 1,
-            "terms": 1
-          }
-        }
-      },
-      "deepStatus": "verified",
-      "deepVerified": true,
-      "deepReasons": [],
-      "deepValidation": {
-        "status": "verified",
-        "reasons": [],
-        "averages": [
-          {
-            "usageKwh": 500,
-            "stated": 15.9,
-            "computedNoCredit": 15.863,
-            "computedWithCredit": 15.863,
-            "diff": 0.037,
-            "pass": true,
-            "usedCredit": false
-          },
-          {
-            "usageKwh": 1000,
-            "stated": 15.1,
-            "computedNoCredit": 15.107,
-            "computedWithCredit": 15.107,
-            "diff": 0.007,
-            "pass": true,
-            "usedCredit": false
-          },
-          {
-            "usageKwh": 2000,
-            "stated": 14.7,
-            "computedNoCredit": 14.729,
-            "computedWithCredit": 14.729,
-            "diff": 0.029,
-            "pass": true,
-            "usedCredit": false
-          }
-        ],
-        "secondRead": {
-          "method": "pdftotext-fixed",
-          "status": "agree",
-          "mismatchedFields": [],
-          "detail": null
-        },
-        "date": {
-          "labelDate": "2026-12-23",
-          "ageDays": 1,
-          "current": true
-        },
-        "advertised": {
-          "price": 15.1,
-          "implied": 15.10711,
-          "labelValidation": "match"
-        }
-      },
-      "estimate": {
-        "kind": "flat",
-        "uncertain": false,
-        "note": null
-      },
-      "estimateBills": {
-        "500": 71.47,
-        "600": 84.25,
-        "700": 97.03,
-        "800": 109.82,
-        "900": 122.6,
-        "1000": 135.38,
-        "1100": 148.16,
-        "1200": 160.95,
-        "1300": 173.73,
-        "1400": 186.51,
-        "1500": 199.29,
-        "1600": 212.07,
-        "1700": 224.86,
-        "1800": 237.64,
-        "1900": 250.42,
-        "2000": 263.2
-      },
-      "householdBills": [
-        47.82,
-        88.22,
-        76.07,
-        113.27,
-        91.15,
-        153.92,
-        241.86,
-        291.58,
-        357.92,
-        317.14,
-        133.46,
-        88.09
-      ],
-      "householdYear": 2000.5,
-      "hasCredit": false,
-      "creditKnown": true,
-      "noExitFee": false,
-      "exitFee": {
-        "model": "per_month",
-        "kind": "per_month",
-        "amountUsd": 20,
-        "perMonthUsd": 20,
-        "maxUsd": 60,
-        "display": "$20 for each month left (up to $60)",
-        "source": "label",
-        "rule": "Yes, a termination fee will be assessed if this Contract is canceled prior to the end of the Contract term in the amount of $20.00 (twenty dollars) for each whole month remaining in the Contract term."
-      }
-    },
-    {
       "planKey": "2a3a621cf4a0",
       "rep": "NEC Co-op Energy",
       "name": "Residential Electricity... Plain and simple.",
@@ -37201,267 +37177,6 @@
         "display": "$150.00",
         "source": "label",
         "rule": "Yes, Gexa will assess a $150.00 early termination fee for termination of service prior to the end of the contract term. This fee will not apply if you move and provide a forwarding address and other evidence verifying the move."
-      }
-    },
-    {
-      "planKey": "fdbd36dffe2e",
-      "rep": "Ranchero Power",
-      "name": "Ranchero Fixed Prime - 48",
-      "tduSlug": "tnmp",
-      "fixed": true,
-      "tou": false,
-      "term": 48,
-      "renewable": 6,
-      "minUsage": false,
-      "prepaid": false,
-      "newCustomer": false,
-      "advertised1000": 18.5,
-      "energy": 7.899299999999999,
-      "allIn": null,
-      "delivery": 7.771,
-      "deliveryMonthly": 7.56,
-      "delivery2027": 7.771,
-      "deliveryMonthly2027": 7.56,
-      "delivery2027Pre2027Fallback": false,
-      "delivery2027Effective": "2027-01-01",
-      "deliveryStated": null,
-      "deliverySource": "schedule",
-      "base": 4.95,
-      "oneTimeFees": 0,
-      "dailyFees": 0,
-      "monthlyCredit": 0,
-      "credits": [],
-      "creditsListed": [],
-      "creditApplied": false,
-      "validation": "match",
-      "labelValidation": "match",
-      "labelMatch": "current",
-      "disputed": false,
-      "dispute": null,
-      "priceCorrection": null,
-      "listingAdvertised1000": 18.5,
-      "priceChecked": true,
-      "labelAdvertised1000": 18.5,
-      "labelFailure": null,
-      "inferredTdu": true,
-      "labelDate": "2026-12-11",
-      "labelAgeDays": 13,
-      "labelStale": false,
-      "factsUrl": "https://bit.ly/4jEw4r6",
-      "enrollUrl": "http://Rancheropower.com",
-      "feesCredits": "",
-      "bills": {
-        "500": 90.86,
-        "600": 106.53,
-        "700": 122.2,
-        "800": 137.87,
-        "900": 153.54,
-        "1000": 169.21,
-        "1100": 184.88,
-        "1200": 200.55,
-        "1300": 216.22,
-        "1400": 231.89,
-        "1500": 247.56,
-        "1600": 263.23,
-        "1700": 278.91,
-        "1800": 294.58,
-        "1900": 310.25,
-        "2000": 325.92
-      },
-      "standard": {
-        "schema_version": 1,
-        "energy": {
-          "centsPerKwh": 7.899299999999999,
-          "allInCentsPerKwh": null,
-          "parts": [
-            {
-              "label": "$",
-              "amount": 7.899299999999999,
-              "unit": "cents_per_kwh"
-            }
-          ]
-        },
-        "baseMonthlyUsd": 4.95,
-        "delivery": {
-          "perKwhCents": 9.34,
-          "monthlyUsd": 7.56,
-          "stated": false,
-          "inferred": true
-        },
-        "credits": [],
-        "fees": {
-          "oneTimeUsd": [],
-          "dailyPerDayUsd": [],
-          "enrollmentUsd": [],
-          "firstBillTiming": null
-        },
-        "timeOfUse": false,
-        "timeOfUseRule": null,
-        "timeOfUseAssumedSharePct": null,
-        "tiered": false,
-        "tierRule": null,
-        "termMonths": 48,
-        "termRule": "Contract Term: 48 Months.",
-        "termSource": "label",
-        "rateType": "fixed",
-        "rateTypeRule": "Product Type: Fixed Rate - Unbundled Contract Term: 48 Months.",
-        "rateTypeSource": "label",
-        "exitFee": {
-          "amountUsd": 0,
-          "rule": "No. $0",
-          "source": "label",
-          "kind": "none",
-          "model": "none",
-          "perMonthUsd": null,
-          "maxUsd": 0,
-          "termMonths": 48,
-          "display": "$0 (no exit fee)"
-        },
-        "renewablePct": 6,
-        "renewableRule": "This product's renewal content (%) 6%",
-        "renewableSource": "label",
-        "prepaid": false,
-        "prepaidRule": null,
-        "deposit": {
-          "required": null,
-          "amountUsd": null,
-          "rule": null
-        },
-        "newCustomerOnly": false,
-        "newCustomerRule": null,
-        "minimumUsage": {
-          "flagged": false,
-          "thresholdKwh": null,
-          "thresholdInclusive": false,
-          "feeUsd": null,
-          "rule": null,
-          "display": "Not stated"
-        },
-        "autopay": {
-          "required": null,
-          "feeUsd": null,
-          "rule": null
-        },
-        "averages": {
-          "kwh500": 19.7,
-          "kwh1000": 18.5,
-          "kwh2000": 17.9
-        },
-        "source": {
-          "label_id": "247820914ebc",
-          "efl_url": "https://bit.ly/4jEw4r6",
-          "pdf_date": "2026-12-11",
-          "label_source": "pdf",
-          "pages": {
-            "charges": 1,
-            "credits": null,
-            "fees": 1,
-            "terms": 1
-          }
-        }
-      },
-      "deepStatus": "verified",
-      "deepVerified": true,
-      "deepReasons": [],
-      "deepValidation": {
-        "status": "verified",
-        "reasons": [],
-        "averages": [
-          {
-            "usageKwh": 500,
-            "stated": 19.7,
-            "computedNoCredit": 19.741,
-            "computedWithCredit": 19.741,
-            "diff": 0.041,
-            "pass": true,
-            "usedCredit": false
-          },
-          {
-            "usageKwh": 1000,
-            "stated": 18.5,
-            "computedNoCredit": 18.49,
-            "computedWithCredit": 18.49,
-            "diff": 0.01,
-            "pass": true,
-            "usedCredit": false
-          },
-          {
-            "usageKwh": 2000,
-            "stated": 17.9,
-            "computedNoCredit": 17.865,
-            "computedWithCredit": 17.865,
-            "diff": 0.035,
-            "pass": true,
-            "usedCredit": false
-          }
-        ],
-        "secondRead": {
-          "method": "pdftotext-fixed",
-          "status": "agree",
-          "mismatchedFields": [],
-          "detail": null
-        },
-        "date": {
-          "labelDate": "2026-12-11",
-          "ageDays": 13,
-          "current": true
-        },
-        "advertised": {
-          "price": 18.5,
-          "implied": 18.4903,
-          "labelValidation": "match"
-        }
-      },
-      "estimate": {
-        "kind": "flat",
-        "uncertain": false,
-        "note": null
-      },
-      "estimateBills": {
-        "500": 90.86,
-        "600": 106.53,
-        "700": 122.2,
-        "800": 137.87,
-        "900": 153.54,
-        "1000": 169.21,
-        "1100": 184.88,
-        "1200": 200.55,
-        "1300": 216.22,
-        "1400": 231.89,
-        "1500": 247.56,
-        "1600": 263.23,
-        "1700": 278.91,
-        "1800": 294.58,
-        "1900": 310.25,
-        "2000": 325.92
-      },
-      "householdBills": [
-        61.87,
-        111.39,
-        96.5,
-        142.1,
-        114.99,
-        191.93,
-        299.75,
-        360.7,
-        442.03,
-        392.04,
-        166.86,
-        111.23
-      ],
-      "householdYear": 2491.39,
-      "hasCredit": false,
-      "creditKnown": true,
-      "noExitFee": true,
-      "exitFee": {
-        "model": "none",
-        "kind": "none",
-        "amountUsd": 0,
-        "perMonthUsd": null,
-        "maxUsd": 0,
-        "display": "$0 (no exit fee)",
-        "source": "label",
-        "rule": "No. $0"
       }
     },
     {
@@ -48047,267 +47762,6 @@
       }
     },
     {
-      "planKey": "4e52b67f0ba9",
-      "rep": "BKV Energy",
-      "name": "Daisy 4",
-      "tduSlug": "centerpoint-houston",
-      "fixed": true,
-      "tou": false,
-      "term": 4,
-      "renewable": 29,
-      "minUsage": false,
-      "prepaid": false,
-      "newCustomer": true,
-      "advertised1000": 11.9,
-      "energy": 4.88614,
-      "allIn": null,
-      "delivery": 6.5611,
-      "deliveryMonthly": 4.9,
-      "delivery2027": 6.5611,
-      "deliveryMonthly2027": 4.9,
-      "delivery2027Pre2027Fallback": false,
-      "delivery2027Effective": "2027-01-01",
-      "deliveryStated": 6.5611,
-      "deliverySource": "schedule",
-      "base": 0,
-      "oneTimeFees": 0,
-      "dailyFees": 0,
-      "monthlyCredit": 0,
-      "credits": [],
-      "creditsListed": [],
-      "creditApplied": false,
-      "validation": "match",
-      "labelValidation": "match",
-      "labelMatch": "current",
-      "disputed": false,
-      "dispute": null,
-      "priceCorrection": null,
-      "listingAdvertised1000": 11.9,
-      "priceChecked": true,
-      "labelAdvertised1000": 11.9,
-      "labelFailure": null,
-      "inferredTdu": false,
-      "labelDate": "2026-12-23",
-      "labelAgeDays": 1,
-      "labelStale": false,
-      "factsUrl": "https://enroll.bkvenergy.com/Home/EFL?productCode=RN00085567&promo=&term=4",
-      "enrollUrl": "https://enroll.bkvenergy.com/?promo=PTCALL0001",
-      "feesCredits": "",
-      "bills": {
-        "500": 62.14,
-        "600": 73.58,
-        "700": 85.03,
-        "800": 96.48,
-        "900": 107.93,
-        "1000": 119.37,
-        "1100": 130.82,
-        "1200": 142.27,
-        "1300": 153.71,
-        "1400": 165.16,
-        "1500": 176.61,
-        "1600": 188.06,
-        "1700": 199.5,
-        "1800": 210.95,
-        "1900": 222.4,
-        "2000": 233.84
-      },
-      "standard": {
-        "schema_version": 1,
-        "energy": {
-          "centsPerKwh": 4.88614,
-          "allInCentsPerKwh": null,
-          "parts": [
-            {
-              "label": "Energy Charge",
-              "amount": 4.88614,
-              "unit": "cents_per_kwh"
-            }
-          ]
-        },
-        "baseMonthlyUsd": 0,
-        "delivery": {
-          "perKwhCents": 6.5611,
-          "monthlyUsd": 4.9,
-          "stated": true,
-          "inferred": false
-        },
-        "credits": [],
-        "fees": {
-          "oneTimeUsd": [],
-          "dailyPerDayUsd": [],
-          "enrollmentUsd": [],
-          "firstBillTiming": null
-        },
-        "timeOfUse": false,
-        "timeOfUseRule": null,
-        "timeOfUseAssumedSharePct": null,
-        "tiered": false,
-        "tierRule": null,
-        "termMonths": 4,
-        "termRule": "Contract Term 4 Month",
-        "termSource": "label",
-        "rateType": "fixed",
-        "rateTypeRule": "Daisy 4 - Fixed Rate Product 4 Month Plan Centerpoint Energy",
-        "rateTypeSource": "label",
-        "exitFee": {
-          "amountUsd": 20,
-          "rule": "Yes, a termination fee will be assessed if this Contract is canceled prior to the end of the Contract term in the amount of $20.00 (twenty dollars) for each whole month remaining in the Contract term.",
-          "source": "label",
-          "kind": "per_month",
-          "model": "per_month",
-          "perMonthUsd": 20,
-          "maxUsd": 80,
-          "termMonths": 4,
-          "display": "$20 for each month left (up to $80)"
-        },
-        "renewablePct": 29,
-        "renewableRule": "Renewable content 29%",
-        "renewableSource": "label",
-        "prepaid": false,
-        "prepaidRule": null,
-        "deposit": {
-          "required": null,
-          "amountUsd": null,
-          "rule": null
-        },
-        "newCustomerOnly": true,
-        "newCustomerRule": null,
-        "minimumUsage": {
-          "flagged": false,
-          "thresholdKwh": null,
-          "thresholdInclusive": false,
-          "feeUsd": null,
-          "rule": null,
-          "display": "Not stated"
-        },
-        "autopay": {
-          "required": null,
-          "feeUsd": null,
-          "rule": null
-        },
-        "averages": {
-          "kwh500": 12.4,
-          "kwh1000": 11.9,
-          "kwh2000": 11.7
-        },
-        "source": {
-          "label_id": "321ebb4b54ac",
-          "efl_url": "https://enroll.bkvenergy.com/Home/EFL?productCode=RN00085567&promo=&term=4",
-          "pdf_date": "2026-12-23",
-          "label_source": "pdf",
-          "pages": {
-            "charges": 1,
-            "credits": null,
-            "fees": 1,
-            "terms": 1
-          }
-        }
-      },
-      "deepStatus": "verified",
-      "deepVerified": true,
-      "deepReasons": [],
-      "deepValidation": {
-        "status": "verified",
-        "reasons": [],
-        "averages": [
-          {
-            "usageKwh": 500,
-            "stated": 12.4,
-            "computedNoCredit": 12.427,
-            "computedWithCredit": 12.427,
-            "diff": 0.027,
-            "pass": true,
-            "usedCredit": false
-          },
-          {
-            "usageKwh": 1000,
-            "stated": 11.9,
-            "computedNoCredit": 11.937,
-            "computedWithCredit": 11.937,
-            "diff": 0.037,
-            "pass": true,
-            "usedCredit": false
-          },
-          {
-            "usageKwh": 2000,
-            "stated": 11.7,
-            "computedNoCredit": 11.692,
-            "computedWithCredit": 11.692,
-            "diff": 0.008,
-            "pass": true,
-            "usedCredit": false
-          }
-        ],
-        "secondRead": {
-          "method": "pdftotext-fixed",
-          "status": "agree",
-          "mismatchedFields": [],
-          "detail": null
-        },
-        "date": {
-          "labelDate": "2026-12-23",
-          "ageDays": 1,
-          "current": true
-        },
-        "advertised": {
-          "price": 11.9,
-          "implied": 11.937240000000001,
-          "labelValidation": "match"
-        }
-      },
-      "estimate": {
-        "kind": "flat",
-        "uncertain": false,
-        "note": null
-      },
-      "estimateBills": {
-        "500": 62.14,
-        "600": 73.58,
-        "700": 85.03,
-        "800": 96.48,
-        "900": 107.93,
-        "1000": 119.37,
-        "1100": 130.82,
-        "1200": 142.27,
-        "1300": 153.71,
-        "1400": 165.16,
-        "1500": 176.61,
-        "1600": 188.06,
-        "1700": 199.5,
-        "1800": 210.95,
-        "1900": 222.4,
-        "2000": 233.84
-      },
-      "householdBills": [
-        40.96,
-        77.13,
-        66.26,
-        99.57,
-        79.76,
-        135.97,
-        214.73,
-        259.26,
-        318.67,
-        282.15,
-        117.66,
-        77.02
-      ],
-      "householdYear": 1769.14,
-      "hasCredit": false,
-      "creditKnown": true,
-      "noExitFee": false,
-      "exitFee": {
-        "model": "per_month",
-        "kind": "per_month",
-        "amountUsd": 20,
-        "perMonthUsd": 20,
-        "maxUsd": 80,
-        "display": "$20 for each month left (up to $80)",
-        "source": "label",
-        "rule": "Yes, a termination fee will be assessed if this Contract is canceled prior to the end of the Contract term in the amount of $20.00 (twenty dollars) for each whole month remaining in the Contract term."
-      }
-    },
-    {
       "planKey": "3a2b3f567f7a",
       "rep": "Octopus Energy",
       "name": "Octo Simple 12",
@@ -52019,267 +51473,6 @@
         "display": "$20 for each month left (up to $480)",
         "source": "label",
         "rule": "An early termination fee in the amount of $20 (twenty dollars) for each whole month remaining in the contract term will be assessed. Customers switching or moving to a service location to Energy Texas for the first time may cancel within the first thirty (30) days of switching to Energy Texas without incurring an early termination fee."
-      }
-    },
-    {
-      "planKey": "695c58a3066f",
-      "rep": "SOUTHERN FEDERAL POWER LLC",
-      "name": "SoFed Easy Out Fixed - 6",
-      "tduSlug": "aep-north",
-      "fixed": true,
-      "tou": false,
-      "term": 6,
-      "renewable": 6,
-      "minUsage": false,
-      "prepaid": false,
-      "newCustomer": false,
-      "advertised1000": 10.7,
-      "energy": 4.3059,
-      "allIn": null,
-      "delivery": 5.5751,
-      "deliveryMonthly": 3.24,
-      "delivery2027": 5.6,
-      "deliveryMonthly2027": 3.24,
-      "delivery2027Pre2027Fallback": false,
-      "delivery2027Effective": "2027-01-01",
-      "deliveryStated": null,
-      "deliverySource": "schedule",
-      "base": 4.95,
-      "oneTimeFees": 0,
-      "dailyFees": 0,
-      "monthlyCredit": 0,
-      "credits": [],
-      "creditsListed": [],
-      "creditApplied": false,
-      "validation": "match",
-      "labelValidation": "match",
-      "labelMatch": "current",
-      "disputed": false,
-      "dispute": null,
-      "priceCorrection": null,
-      "listingAdvertised1000": 10.7,
-      "priceChecked": true,
-      "labelAdvertised1000": 10.7,
-      "labelFailure": null,
-      "inferredTdu": true,
-      "labelDate": "2026-12-15",
-      "labelAgeDays": 9,
-      "labelStale": false,
-      "factsUrl": "https://bit.ly/4lfH2Wp",
-      "enrollUrl": "https://southernfederal.com",
-      "feesCredits": "",
-      "bills": {
-        "500": 57.6,
-        "600": 67.48,
-        "700": 77.36,
-        "800": 87.24,
-        "900": 97.12,
-        "1000": 107,
-        "1100": 116.88,
-        "1200": 126.76,
-        "1300": 136.64,
-        "1400": 146.52,
-        "1500": 156.41,
-        "1600": 166.29,
-        "1700": 176.17,
-        "1800": 186.05,
-        "1900": 195.93,
-        "2000": 205.81
-      },
-      "standard": {
-        "schema_version": 1,
-        "energy": {
-          "centsPerKwh": 4.3059,
-          "allInCentsPerKwh": null,
-          "parts": [
-            {
-              "label": "$",
-              "amount": 4.3059,
-              "unit": "cents_per_kwh"
-            }
-          ]
-        },
-        "baseMonthlyUsd": 4.95,
-        "delivery": {
-          "perKwhCents": 5.5751,
-          "monthlyUsd": 3.24,
-          "stated": false,
-          "inferred": true
-        },
-        "credits": [],
-        "fees": {
-          "oneTimeUsd": [],
-          "dailyPerDayUsd": [],
-          "enrollmentUsd": [],
-          "firstBillTiming": null
-        },
-        "timeOfUse": false,
-        "timeOfUseRule": null,
-        "timeOfUseAssumedSharePct": null,
-        "tiered": false,
-        "tierRule": null,
-        "termMonths": 6,
-        "termRule": "Contract Term: 6 Months.",
-        "termSource": "label",
-        "rateType": "fixed",
-        "rateTypeRule": "Type of Product: Fixed Rate - Unbundled Contract Term: 6 Months.",
-        "rateTypeSource": "label",
-        "exitFee": {
-          "amountUsd": 99,
-          "rule": "Yes. $99",
-          "source": "label",
-          "kind": "flat",
-          "model": "flat",
-          "perMonthUsd": null,
-          "maxUsd": 99,
-          "termMonths": 6,
-          "display": "$99.00"
-        },
-        "renewablePct": 6,
-        "renewableRule": "This product's renewable content: 6%",
-        "renewableSource": "label",
-        "prepaid": false,
-        "prepaidRule": null,
-        "deposit": {
-          "required": null,
-          "amountUsd": null,
-          "rule": null
-        },
-        "newCustomerOnly": false,
-        "newCustomerRule": null,
-        "minimumUsage": {
-          "flagged": false,
-          "thresholdKwh": null,
-          "thresholdInclusive": false,
-          "feeUsd": null,
-          "rule": null,
-          "display": "Not stated"
-        },
-        "autopay": {
-          "required": null,
-          "feeUsd": null,
-          "rule": null
-        },
-        "averages": {
-          "kwh500": 11.5,
-          "kwh1000": 10.7,
-          "kwh2000": 10.3
-        },
-        "source": {
-          "label_id": "3564b0451cfa",
-          "efl_url": "https://bit.ly/4lfH2Wp",
-          "pdf_date": "2026-12-15",
-          "label_source": "pdf",
-          "pages": {
-            "charges": 1,
-            "credits": null,
-            "fees": 1,
-            "terms": 1
-          }
-        }
-      },
-      "deepStatus": "verified",
-      "deepVerified": true,
-      "deepReasons": [],
-      "deepValidation": {
-        "status": "verified",
-        "reasons": [],
-        "averages": [
-          {
-            "usageKwh": 500,
-            "stated": 11.5,
-            "computedNoCredit": 11.519,
-            "computedWithCredit": 11.519,
-            "diff": 0.019,
-            "pass": true,
-            "usedCredit": false
-          },
-          {
-            "usageKwh": 1000,
-            "stated": 10.7,
-            "computedNoCredit": 10.7,
-            "computedWithCredit": 10.7,
-            "diff": 0,
-            "pass": true,
-            "usedCredit": false
-          },
-          {
-            "usageKwh": 2000,
-            "stated": 10.3,
-            "computedNoCredit": 10.291,
-            "computedWithCredit": 10.291,
-            "diff": 0.01,
-            "pass": true,
-            "usedCredit": false
-          }
-        ],
-        "secondRead": {
-          "method": "pdftotext-fixed",
-          "status": "agree",
-          "mismatchedFields": [],
-          "detail": null
-        },
-        "date": {
-          "labelDate": "2026-12-15",
-          "ageDays": 9,
-          "current": true
-        },
-        "advertised": {
-          "price": 10.7,
-          "implied": 10.700000000000001,
-          "labelValidation": "match"
-        }
-      },
-      "estimate": {
-        "kind": "flat",
-        "uncertain": false,
-        "note": null
-      },
-      "estimateBills": {
-        "500": 57.6,
-        "600": 67.48,
-        "700": 77.36,
-        "800": 87.24,
-        "900": 97.12,
-        "1000": 107,
-        "1100": 116.88,
-        "1200": 126.76,
-        "1300": 136.64,
-        "1400": 146.52,
-        "1500": 156.41,
-        "1600": 166.29,
-        "1700": 176.17,
-        "1800": 186.05,
-        "1900": 195.93,
-        "2000": 205.81
-      },
-      "householdBills": [
-        39.32,
-        70.54,
-        61.15,
-        89.91,
-        72.81,
-        121.33,
-        189.31,
-        227.75,
-        279.03,
-        247.51,
-        105.52,
-        70.44
-      ],
-      "householdYear": 1574.62,
-      "hasCredit": false,
-      "creditKnown": true,
-      "noExitFee": false,
-      "exitFee": {
-        "model": "flat",
-        "kind": "flat",
-        "amountUsd": 99,
-        "perMonthUsd": null,
-        "maxUsd": 99,
-        "display": "$99.00",
-        "source": "label",
-        "rule": "Yes. $99"
       }
     },
     {
@@ -67138,267 +66331,6 @@
       }
     },
     {
-      "planKey": "2f7bfb754e5e",
-      "rep": "BKV Energy",
-      "name": "Daisy 6",
-      "tduSlug": "aep-north",
-      "fixed": true,
-      "tou": false,
-      "term": 6,
-      "renewable": 29,
-      "minUsage": false,
-      "prepaid": false,
-      "newCustomer": true,
-      "advertised1000": 11.8,
-      "energy": 5.90024,
-      "allIn": null,
-      "delivery": 5.5751,
-      "deliveryMonthly": 3.24,
-      "delivery2027": 5.6,
-      "deliveryMonthly2027": 3.24,
-      "delivery2027Pre2027Fallback": false,
-      "delivery2027Effective": "2027-01-01",
-      "deliveryStated": 5.5751,
-      "deliverySource": "schedule",
-      "base": 0,
-      "oneTimeFees": 0,
-      "dailyFees": 0,
-      "monthlyCredit": 0,
-      "credits": [],
-      "creditsListed": [],
-      "creditApplied": false,
-      "validation": "match",
-      "labelValidation": "match",
-      "labelMatch": "current",
-      "disputed": false,
-      "dispute": null,
-      "priceCorrection": null,
-      "listingAdvertised1000": 11.8,
-      "priceChecked": true,
-      "labelAdvertised1000": 11.8,
-      "labelFailure": null,
-      "inferredTdu": false,
-      "labelDate": "2026-12-23",
-      "labelAgeDays": 1,
-      "labelStale": false,
-      "factsUrl": "https://enroll.bkvenergy.com/Home/EFL?productCode=RN00085560&promo=&term=6",
-      "enrollUrl": "https://enroll.bkvenergy.com/?promo=PTCALL0001",
-      "feesCredits": "",
-      "bills": {
-        "500": 60.62,
-        "600": 72.09,
-        "700": 83.57,
-        "800": 95.04,
-        "900": 106.52,
-        "1000": 117.99,
-        "1100": 129.47,
-        "1200": 140.94,
-        "1300": 152.42,
-        "1400": 163.89,
-        "1500": 175.37,
-        "1600": 186.85,
-        "1700": 198.32,
-        "1800": 209.8,
-        "1900": 221.27,
-        "2000": 232.75
-      },
-      "standard": {
-        "schema_version": 1,
-        "energy": {
-          "centsPerKwh": 5.90024,
-          "allInCentsPerKwh": null,
-          "parts": [
-            {
-              "label": "Energy Charge",
-              "amount": 5.90024,
-              "unit": "cents_per_kwh"
-            }
-          ]
-        },
-        "baseMonthlyUsd": 0,
-        "delivery": {
-          "perKwhCents": 5.5751,
-          "monthlyUsd": 3.24,
-          "stated": true,
-          "inferred": false
-        },
-        "credits": [],
-        "fees": {
-          "oneTimeUsd": [],
-          "dailyPerDayUsd": [],
-          "enrollmentUsd": [],
-          "firstBillTiming": null
-        },
-        "timeOfUse": false,
-        "timeOfUseRule": null,
-        "timeOfUseAssumedSharePct": null,
-        "tiered": false,
-        "tierRule": null,
-        "termMonths": 6,
-        "termRule": "Contract Term 6 Month",
-        "termSource": "label",
-        "rateType": "fixed",
-        "rateTypeRule": "Daisy 6 - Fixed Rate Product 6 Month Plan AEP Texas North Energy",
-        "rateTypeSource": "label",
-        "exitFee": {
-          "amountUsd": 20,
-          "rule": "Yes, a termination fee will be assessed if this Contract is canceled prior to the end of the Contract term in the amount of $20.00 (twenty dollars) for each whole month remaining in the Contract term.",
-          "source": "label",
-          "kind": "per_month",
-          "model": "per_month",
-          "perMonthUsd": 20,
-          "maxUsd": 120,
-          "termMonths": 6,
-          "display": "$20 for each month left (up to $120)"
-        },
-        "renewablePct": 29,
-        "renewableRule": "Renewable content 29%",
-        "renewableSource": "label",
-        "prepaid": false,
-        "prepaidRule": null,
-        "deposit": {
-          "required": null,
-          "amountUsd": null,
-          "rule": null
-        },
-        "newCustomerOnly": true,
-        "newCustomerRule": null,
-        "minimumUsage": {
-          "flagged": false,
-          "thresholdKwh": null,
-          "thresholdInclusive": false,
-          "feeUsd": null,
-          "rule": null,
-          "display": "Not stated"
-        },
-        "autopay": {
-          "required": null,
-          "feeUsd": null,
-          "rule": null
-        },
-        "averages": {
-          "kwh500": 12.1,
-          "kwh1000": 11.8,
-          "kwh2000": 11.6
-        },
-        "source": {
-          "label_id": "40e804700011",
-          "efl_url": "https://enroll.bkvenergy.com/Home/EFL?productCode=RN00085560&promo=&term=6",
-          "pdf_date": "2026-12-23",
-          "label_source": "pdf",
-          "pages": {
-            "charges": 1,
-            "credits": null,
-            "fees": 1,
-            "terms": 1
-          }
-        }
-      },
-      "deepStatus": "verified",
-      "deepVerified": true,
-      "deepReasons": [],
-      "deepValidation": {
-        "status": "verified",
-        "reasons": [],
-        "averages": [
-          {
-            "usageKwh": 500,
-            "stated": 12.1,
-            "computedNoCredit": 12.123,
-            "computedWithCredit": 12.123,
-            "diff": 0.023,
-            "pass": true,
-            "usedCredit": false
-          },
-          {
-            "usageKwh": 1000,
-            "stated": 11.8,
-            "computedNoCredit": 11.799,
-            "computedWithCredit": 11.799,
-            "diff": 0.001,
-            "pass": true,
-            "usedCredit": false
-          },
-          {
-            "usageKwh": 2000,
-            "stated": 11.6,
-            "computedNoCredit": 11.637,
-            "computedWithCredit": 11.637,
-            "diff": 0.037,
-            "pass": true,
-            "usedCredit": false
-          }
-        ],
-        "secondRead": {
-          "method": "pdftotext-fixed",
-          "status": "agree",
-          "mismatchedFields": [],
-          "detail": null
-        },
-        "date": {
-          "labelDate": "2026-12-23",
-          "ageDays": 1,
-          "current": true
-        },
-        "advertised": {
-          "price": 11.8,
-          "implied": 11.799339999999999,
-          "labelValidation": "match"
-        }
-      },
-      "estimate": {
-        "kind": "flat",
-        "uncertain": false,
-        "note": null
-      },
-      "estimateBills": {
-        "500": 60.62,
-        "600": 72.09,
-        "700": 83.57,
-        "800": 95.04,
-        "900": 106.52,
-        "1000": 117.99,
-        "1100": 129.47,
-        "1200": 140.94,
-        "1300": 152.42,
-        "1400": 163.89,
-        "1500": 175.37,
-        "1600": 186.85,
-        "1700": 198.32,
-        "1800": 209.8,
-        "1900": 221.27,
-        "2000": 232.75
-      },
-      "householdBills": [
-        39.39,
-        75.65,
-        64.75,
-        98.14,
-        78.29,
-        134.63,
-        213.58,
-        258.22,
-        317.78,
-        281.17,
-        116.27,
-        75.53
-      ],
-      "householdYear": 1753.4,
-      "hasCredit": false,
-      "creditKnown": true,
-      "noExitFee": false,
-      "exitFee": {
-        "model": "per_month",
-        "kind": "per_month",
-        "amountUsd": 20,
-        "perMonthUsd": 20,
-        "maxUsd": 120,
-        "display": "$20 for each month left (up to $120)",
-        "source": "label",
-        "rule": "Yes, a termination fee will be assessed if this Contract is canceled prior to the end of the Contract term in the amount of $20.00 (twenty dollars) for each whole month remaining in the Contract term."
-      }
-    },
-    {
       "planKey": "9bf3eeb69c20",
       "rep": "Companion Energy",
       "name": "Companion + Perks 12",
@@ -78073,267 +77005,6 @@
       }
     },
     {
-      "planKey": "4e94a13dae22",
-      "rep": "BKV Energy",
-      "name": "Daisy 3",
-      "tduSlug": "lubbock-pl",
-      "fixed": true,
-      "tou": false,
-      "term": 3,
-      "renewable": 29,
-      "minUsage": false,
-      "prepaid": false,
-      "newCustomer": true,
-      "advertised1000": 12.3,
-      "energy": 6.08577,
-      "allIn": null,
-      "delivery": 6.008,
-      "deliveryMonthly": 2.5,
-      "delivery2027": 6.008,
-      "deliveryMonthly2027": 2.5,
-      "delivery2027Pre2027Fallback": true,
-      "delivery2027Effective": "2027-01-01",
-      "deliveryStated": 6.008,
-      "deliverySource": "schedule",
-      "base": 0,
-      "oneTimeFees": 0,
-      "dailyFees": 0,
-      "monthlyCredit": 0,
-      "credits": [],
-      "creditsListed": [],
-      "creditApplied": false,
-      "validation": "match",
-      "labelValidation": "match",
-      "labelMatch": "current",
-      "disputed": false,
-      "dispute": null,
-      "priceCorrection": null,
-      "listingAdvertised1000": 12.3,
-      "priceChecked": true,
-      "labelAdvertised1000": 12.3,
-      "labelFailure": null,
-      "inferredTdu": false,
-      "labelDate": "2026-12-23",
-      "labelAgeDays": 1,
-      "labelStale": false,
-      "factsUrl": "https://enroll.bkvenergy.com/Home/EFL?productCode=RN00002431&term=3",
-      "enrollUrl": "https://enroll.bkvenergy.com/?promo=PTCALL0001",
-      "feesCredits": "",
-      "bills": {
-        "500": 62.97,
-        "600": 75.06,
-        "700": 87.16,
-        "800": 99.25,
-        "900": 111.34,
-        "1000": 123.44,
-        "1100": 135.53,
-        "1200": 147.63,
-        "1300": 159.72,
-        "1400": 171.81,
-        "1500": 183.91,
-        "1600": 196,
-        "1700": 208.09,
-        "1800": 220.19,
-        "1900": 232.28,
-        "2000": 244.38
-      },
-      "standard": {
-        "schema_version": 1,
-        "energy": {
-          "centsPerKwh": 6.08577,
-          "allInCentsPerKwh": null,
-          "parts": [
-            {
-              "label": "Energy Charge",
-              "amount": 6.08577,
-              "unit": "cents_per_kwh"
-            }
-          ]
-        },
-        "baseMonthlyUsd": 0,
-        "delivery": {
-          "perKwhCents": 6.008,
-          "monthlyUsd": 2.5,
-          "stated": true,
-          "inferred": false
-        },
-        "credits": [],
-        "fees": {
-          "oneTimeUsd": [],
-          "dailyPerDayUsd": [],
-          "enrollmentUsd": [],
-          "firstBillTiming": null
-        },
-        "timeOfUse": false,
-        "timeOfUseRule": null,
-        "timeOfUseAssumedSharePct": null,
-        "tiered": false,
-        "tierRule": null,
-        "termMonths": 3,
-        "termRule": "Contract Term 3 Month",
-        "termSource": "label",
-        "rateType": "fixed",
-        "rateTypeRule": "Daisy 3 - Fixed Rate Product 3 Month Plan Lubbock Power and Light Energy",
-        "rateTypeSource": "label",
-        "exitFee": {
-          "amountUsd": 20,
-          "rule": "Yes, a termination fee will be assessed if this Contract is canceled prior to the end of the Contract term in the amount of $20.00 (twenty dollars) for each whole month remaining in the Contract term.",
-          "source": "label",
-          "kind": "per_month",
-          "model": "per_month",
-          "perMonthUsd": 20,
-          "maxUsd": 60,
-          "termMonths": 3,
-          "display": "$20 for each month left (up to $60)"
-        },
-        "renewablePct": 29,
-        "renewableRule": "Renewable content 29%",
-        "renewableSource": "label",
-        "prepaid": false,
-        "prepaidRule": null,
-        "deposit": {
-          "required": null,
-          "amountUsd": null,
-          "rule": null
-        },
-        "newCustomerOnly": true,
-        "newCustomerRule": null,
-        "minimumUsage": {
-          "flagged": false,
-          "thresholdKwh": null,
-          "thresholdInclusive": false,
-          "feeUsd": null,
-          "rule": null,
-          "display": "Not stated"
-        },
-        "autopay": {
-          "required": null,
-          "feeUsd": null,
-          "rule": null
-        },
-        "averages": {
-          "kwh500": 12.6,
-          "kwh1000": 12.3,
-          "kwh2000": 12.2
-        },
-        "source": {
-          "label_id": "4e11ac0f560a",
-          "efl_url": "https://enroll.bkvenergy.com/Home/EFL?productCode=RN00002431&term=3",
-          "pdf_date": "2026-12-23",
-          "label_source": "pdf",
-          "pages": {
-            "charges": 1,
-            "credits": null,
-            "fees": 1,
-            "terms": 1
-          }
-        }
-      },
-      "deepStatus": "verified",
-      "deepVerified": true,
-      "deepReasons": [],
-      "deepValidation": {
-        "status": "verified",
-        "reasons": [],
-        "averages": [
-          {
-            "usageKwh": 500,
-            "stated": 12.6,
-            "computedNoCredit": 12.594,
-            "computedWithCredit": 12.594,
-            "diff": 0.006,
-            "pass": true,
-            "usedCredit": false
-          },
-          {
-            "usageKwh": 1000,
-            "stated": 12.3,
-            "computedNoCredit": 12.344,
-            "computedWithCredit": 12.344,
-            "diff": 0.044,
-            "pass": true,
-            "usedCredit": false
-          },
-          {
-            "usageKwh": 2000,
-            "stated": 12.2,
-            "computedNoCredit": 12.219,
-            "computedWithCredit": 12.219,
-            "diff": 0.019,
-            "pass": true,
-            "usedCredit": false
-          }
-        ],
-        "secondRead": {
-          "method": "pdftotext-fixed",
-          "status": "agree",
-          "mismatchedFields": [],
-          "detail": null
-        },
-        "date": {
-          "labelDate": "2026-12-23",
-          "ageDays": 1,
-          "current": true
-        },
-        "advertised": {
-          "price": 12.3,
-          "implied": 12.34377,
-          "labelValidation": "match"
-        }
-      },
-      "estimate": {
-        "kind": "flat",
-        "uncertain": false,
-        "note": null
-      },
-      "estimateBills": {
-        "500": 62.97,
-        "600": 75.06,
-        "700": 87.16,
-        "800": 99.25,
-        "900": 111.34,
-        "1000": 123.44,
-        "1100": 135.53,
-        "1200": 147.63,
-        "1300": 159.72,
-        "1400": 171.81,
-        "1500": 183.91,
-        "1600": 196,
-        "1700": 208.09,
-        "1800": 220.19,
-        "1900": 232.28,
-        "2000": 244.38
-      },
-      "householdBills": [
-        40.6,
-        78.81,
-        67.32,
-        102.52,
-        81.59,
-        140.97,
-        224.18,
-        271.22,
-        333.99,
-        295.41,
-        121.62,
-        78.69
-      ],
-      "householdYear": 1836.92,
-      "hasCredit": false,
-      "creditKnown": true,
-      "noExitFee": false,
-      "exitFee": {
-        "model": "per_month",
-        "kind": "per_month",
-        "amountUsd": 20,
-        "perMonthUsd": 20,
-        "maxUsd": 60,
-        "display": "$20 for each month left (up to $60)",
-        "source": "label",
-        "rule": "Yes, a termination fee will be assessed if this Contract is canceled prior to the end of the Contract term in the amount of $20.00 (twenty dollars) for each whole month remaining in the Contract term."
-      }
-    },
-    {
       "planKey": "45978e763081",
       "rep": "PAYLESS POWER",
       "name": "PTC 3 Month - Postpaid",
@@ -82885,6 +81556,243 @@
         "display": "$150.00",
         "source": "label",
         "rule": "Yes, Gexa will assess a $150.00 early termination fee for termination of service prior to the end of the contract term. This fee will not apply if you move and provide a forwarding address and other evidence verifying the move."
+      }
+    },
+    {
+      "planKey": "05557c41212a",
+      "rep": "BKV Energy",
+      "name": "eDaisy 6",
+      "tduSlug": "lubbock-pl",
+      "fixed": true,
+      "tou": false,
+      "term": 6,
+      "renewable": 29,
+      "minUsage": false,
+      "prepaid": false,
+      "newCustomer": true,
+      "advertised1000": 12.3,
+      "energy": null,
+      "allIn": null,
+      "delivery": 6.008,
+      "deliveryMonthly": 2.5,
+      "delivery2027": 6.008,
+      "deliveryMonthly2027": 2.5,
+      "delivery2027Pre2027Fallback": true,
+      "delivery2027Effective": "2027-01-01",
+      "deliveryStated": null,
+      "deliverySource": "schedule",
+      "base": null,
+      "oneTimeFees": 0,
+      "dailyFees": 0,
+      "monthlyCredit": 0,
+      "credits": [],
+      "creditsListed": [],
+      "creditApplied": false,
+      "validation": null,
+      "labelValidation": null,
+      "labelMatch": "missing",
+      "disputed": false,
+      "dispute": null,
+      "priceCorrection": null,
+      "listingAdvertised1000": 12.3,
+      "priceChecked": false,
+      "labelAdvertised1000": null,
+      "labelFailure": null,
+      "inferredTdu": false,
+      "labelDate": null,
+      "labelAgeDays": null,
+      "labelStale": false,
+      "factsUrl": "https://enroll.bkvenergy.com/Home/EFL?productCode=RN00284779&promo=&term=6",
+      "enrollUrl": "https://enroll.bkvenergy.com/?promo=PTCALL0001",
+      "feesCredits": "",
+      "bills": {
+        "500": null,
+        "600": null,
+        "700": null,
+        "800": null,
+        "900": null,
+        "1000": null,
+        "1100": null,
+        "1200": null,
+        "1300": null,
+        "1400": null,
+        "1500": null,
+        "1600": null,
+        "1700": null,
+        "1800": null,
+        "1900": null,
+        "2000": null
+      },
+      "standard": {
+        "schema_version": 1,
+        "energy": {
+          "centsPerKwh": null,
+          "allInCentsPerKwh": null,
+          "parts": []
+        },
+        "baseMonthlyUsd": null,
+        "delivery": {
+          "perKwhCents": null,
+          "monthlyUsd": null,
+          "stated": false,
+          "inferred": false
+        },
+        "credits": [],
+        "fees": {
+          "oneTimeUsd": [],
+          "dailyPerDayUsd": [],
+          "enrollmentUsd": [],
+          "firstBillTiming": null
+        },
+        "timeOfUse": false,
+        "timeOfUseRule": null,
+        "tiered": false,
+        "tierRule": null,
+        "termMonths": 6,
+        "termRule": null,
+        "termSource": "listing",
+        "rateType": "fixed",
+        "rateTypeRule": null,
+        "rateTypeSource": "listing",
+        "exitFee": {
+          "amountUsd": 20,
+          "rule": null,
+          "source": "listing",
+          "kind": "flat",
+          "model": "unparsed",
+          "perMonthUsd": null,
+          "maxUsd": 20,
+          "termMonths": 6,
+          "display": "$20.00"
+        },
+        "renewablePct": 29,
+        "renewableRule": null,
+        "renewableSource": "listing",
+        "prepaid": false,
+        "prepaidRule": null,
+        "deposit": {
+          "required": null,
+          "amountUsd": null,
+          "rule": null
+        },
+        "newCustomerOnly": true,
+        "newCustomerRule": null,
+        "minimumUsage": {
+          "flagged": false,
+          "thresholdKwh": null,
+          "thresholdInclusive": false,
+          "feeUsd": null,
+          "rule": null,
+          "display": "Not stated"
+        },
+        "autopay": {
+          "required": null,
+          "feeUsd": null,
+          "rule": null
+        },
+        "averages": {
+          "kwh500": null,
+          "kwh1000": null,
+          "kwh2000": null
+        },
+        "source": {
+          "label_id": "530a6e644591",
+          "efl_url": "https://enroll.bkvenergy.com/Home/EFL?productCode=RN00284779&promo=&term=6",
+          "pdf_date": null,
+          "label_source": null,
+          "pages": {
+            "charges": null,
+            "credits": null,
+            "fees": null,
+            "terms": null
+          }
+        }
+      },
+      "deepStatus": "unverified",
+      "deepVerified": false,
+      "deepReasons": [
+        {
+          "code": "label_unreadable",
+          "label": "Fact sheet could not be read",
+          "detail": "No fact sheet was read for this listing."
+        }
+      ],
+      "deepValidation": {
+        "status": "unverified",
+        "reasons": [
+          {
+            "code": "label_unreadable",
+            "detail": "No fact sheet was read for this listing."
+          }
+        ],
+        "averages": [],
+        "secondRead": {
+          "method": "unavailable",
+          "status": "unavailable",
+          "mismatchedFields": [],
+          "detail": "No fact sheet was read for this listing."
+        },
+        "date": {
+          "labelDate": null,
+          "ageDays": null,
+          "current": false
+        },
+        "advertised": {
+          "price": 12.3,
+          "implied": null,
+          "labelValidation": null
+        }
+      },
+      "estimate": {
+        "kind": "unpriced",
+        "uncertain": true,
+        "note": null
+      },
+      "estimateBills": {
+        "500": null,
+        "600": null,
+        "700": null,
+        "800": null,
+        "900": null,
+        "1000": null,
+        "1100": null,
+        "1200": null,
+        "1300": null,
+        "1400": null,
+        "1500": null,
+        "1600": null,
+        "1700": null,
+        "1800": null,
+        "1900": null,
+        "2000": null
+      },
+      "householdBills": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "householdYear": null,
+      "hasCredit": false,
+      "creditKnown": false,
+      "noExitFee": false,
+      "exitFee": {
+        "model": "unparsed",
+        "kind": "flat",
+        "amountUsd": 20,
+        "perMonthUsd": null,
+        "maxUsd": 20,
+        "display": "$20.00",
+        "source": "listing",
+        "rule": null
       }
     },
     {
@@ -98297,267 +97205,6 @@
       }
     },
     {
-      "planKey": "42d17d96480a",
-      "rep": "Ranchero Power",
-      "name": "Ranchero Fixed Prime - 48",
-      "tduSlug": "aep-central",
-      "fixed": true,
-      "tou": false,
-      "term": 48,
-      "renewable": 6,
-      "minUsage": false,
-      "prepaid": false,
-      "newCustomer": false,
-      "advertised1000": 14.7,
-      "energy": 8.1604,
-      "allIn": null,
-      "delivery": 5.6898,
-      "deliveryMonthly": 3.24,
-      "delivery2027": 5.7,
-      "deliveryMonthly2027": 3.24,
-      "delivery2027Pre2027Fallback": false,
-      "delivery2027Effective": "2027-01-01",
-      "deliveryStated": null,
-      "deliverySource": "schedule",
-      "base": 4.95,
-      "oneTimeFees": 0,
-      "dailyFees": 0,
-      "monthlyCredit": 0,
-      "credits": [],
-      "creditsListed": [],
-      "creditApplied": false,
-      "validation": "match",
-      "labelValidation": "match",
-      "labelMatch": "current",
-      "disputed": false,
-      "dispute": null,
-      "priceCorrection": null,
-      "listingAdvertised1000": 14.7,
-      "priceChecked": true,
-      "labelAdvertised1000": 14.7,
-      "labelFailure": null,
-      "inferredTdu": true,
-      "labelDate": "2026-11-17",
-      "labelAgeDays": 37,
-      "labelStale": true,
-      "factsUrl": "https://bit.ly/4zvFpYf",
-      "enrollUrl": "http://Rancheropower.com",
-      "feesCredits": "",
-      "bills": {
-        "500": 77.44,
-        "600": 91.29,
-        "700": 105.14,
-        "800": 118.99,
-        "900": 132.84,
-        "1000": 146.69,
-        "1100": 160.54,
-        "1200": 174.39,
-        "1300": 188.24,
-        "1400": 202.09,
-        "1500": 215.94,
-        "1600": 229.79,
-        "1700": 243.64,
-        "1800": 257.49,
-        "1900": 271.34,
-        "2000": 285.19
-      },
-      "standard": {
-        "schema_version": 1,
-        "energy": {
-          "centsPerKwh": 8.1604,
-          "allInCentsPerKwh": null,
-          "parts": [
-            {
-              "label": "$",
-              "amount": 8.1604,
-              "unit": "cents_per_kwh"
-            }
-          ]
-        },
-        "baseMonthlyUsd": 4.95,
-        "delivery": {
-          "perKwhCents": 5.6898,
-          "monthlyUsd": 3.24,
-          "stated": false,
-          "inferred": true
-        },
-        "credits": [],
-        "fees": {
-          "oneTimeUsd": [],
-          "dailyPerDayUsd": [],
-          "enrollmentUsd": [],
-          "firstBillTiming": null
-        },
-        "timeOfUse": false,
-        "timeOfUseRule": null,
-        "timeOfUseAssumedSharePct": null,
-        "tiered": false,
-        "tierRule": null,
-        "termMonths": 48,
-        "termRule": "Contract Term: 48 Months.",
-        "termSource": "label",
-        "rateType": "fixed",
-        "rateTypeRule": "Product Type: Fixed Rate - Unbundled Contract Term: 48 Months.",
-        "rateTypeSource": "label",
-        "exitFee": {
-          "amountUsd": 0,
-          "rule": "No. $0",
-          "source": "label",
-          "kind": "none",
-          "model": "none",
-          "perMonthUsd": null,
-          "maxUsd": 0,
-          "termMonths": 48,
-          "display": "$0 (no exit fee)"
-        },
-        "renewablePct": 6,
-        "renewableRule": "This product's renewal content (%) 6%",
-        "renewableSource": "label",
-        "prepaid": false,
-        "prepaidRule": null,
-        "deposit": {
-          "required": null,
-          "amountUsd": null,
-          "rule": null
-        },
-        "newCustomerOnly": false,
-        "newCustomerRule": null,
-        "minimumUsage": {
-          "flagged": false,
-          "thresholdKwh": null,
-          "thresholdInclusive": false,
-          "feeUsd": null,
-          "rule": null,
-          "display": "Not stated"
-        },
-        "autopay": {
-          "required": null,
-          "feeUsd": null,
-          "rule": null
-        },
-        "averages": {
-          "kwh500": 15.5,
-          "kwh1000": 14.7,
-          "kwh2000": 14.3
-        },
-        "source": {
-          "label_id": "6400bf9ad975",
-          "efl_url": "https://bit.ly/4zvFpYf",
-          "pdf_date": "2026-11-17",
-          "label_source": "pdf",
-          "pages": {
-            "charges": 1,
-            "credits": null,
-            "fees": 1,
-            "terms": 1
-          }
-        }
-      },
-      "deepStatus": "verified",
-      "deepVerified": true,
-      "deepReasons": [],
-      "deepValidation": {
-        "status": "verified",
-        "reasons": [],
-        "averages": [
-          {
-            "usageKwh": 500,
-            "stated": 15.5,
-            "computedNoCredit": 15.488,
-            "computedWithCredit": 15.488,
-            "diff": 0.012,
-            "pass": true,
-            "usedCredit": false
-          },
-          {
-            "usageKwh": 1000,
-            "stated": 14.7,
-            "computedNoCredit": 14.669,
-            "computedWithCredit": 14.669,
-            "diff": 0.031,
-            "pass": true,
-            "usedCredit": false
-          },
-          {
-            "usageKwh": 2000,
-            "stated": 14.3,
-            "computedNoCredit": 14.26,
-            "computedWithCredit": 14.26,
-            "diff": 0.04,
-            "pass": true,
-            "usedCredit": false
-          }
-        ],
-        "secondRead": {
-          "method": "pdftotext-fixed",
-          "status": "agree",
-          "mismatchedFields": [],
-          "detail": null
-        },
-        "date": {
-          "labelDate": "2026-11-17",
-          "ageDays": 37,
-          "current": false
-        },
-        "advertised": {
-          "price": 14.7,
-          "implied": 14.6692,
-          "labelValidation": "match"
-        }
-      },
-      "estimate": {
-        "kind": "flat",
-        "uncertain": false,
-        "note": null
-      },
-      "estimateBills": {
-        "500": 77.44,
-        "600": 91.29,
-        "700": 105.14,
-        "800": 118.99,
-        "900": 132.84,
-        "1000": 146.69,
-        "1100": 160.54,
-        "1200": 174.39,
-        "1300": 188.24,
-        "1400": 202.09,
-        "1500": 215.94,
-        "1600": 229.79,
-        "1700": 243.64,
-        "1800": 257.49,
-        "1900": 271.34,
-        "2000": 285.19
-      },
-      "householdBills": [
-        51.82,
-        95.58,
-        82.43,
-        122.73,
-        98.77,
-        166.77,
-        262.06,
-        315.94,
-        387.82,
-        343.64,
-        144.61,
-        95.45
-      ],
-      "householdYear": 2167.62,
-      "hasCredit": false,
-      "creditKnown": true,
-      "noExitFee": true,
-      "exitFee": {
-        "model": "none",
-        "kind": "none",
-        "amountUsd": 0,
-        "perMonthUsd": null,
-        "maxUsd": 0,
-        "display": "$0 (no exit fee)",
-        "source": "label",
-        "rule": "No. $0"
-      }
-    },
-    {
       "planKey": "2ac6e913dba6",
       "rep": "SPARK ENERGY LLC",
       "name": "Choose 15",
@@ -112681,6 +111328,243 @@
       }
     },
     {
+      "planKey": "40d785b9a8e0",
+      "rep": "BKV Energy",
+      "name": "eDaisy 4",
+      "tduSlug": "aep-central",
+      "fixed": true,
+      "tou": false,
+      "term": 4,
+      "renewable": 29,
+      "minUsage": false,
+      "prepaid": false,
+      "newCustomer": true,
+      "advertised1000": 11,
+      "energy": null,
+      "allIn": null,
+      "delivery": 5.6898,
+      "deliveryMonthly": 3.24,
+      "delivery2027": 5.7,
+      "deliveryMonthly2027": 3.24,
+      "delivery2027Pre2027Fallback": false,
+      "delivery2027Effective": "2027-01-01",
+      "deliveryStated": null,
+      "deliverySource": "schedule",
+      "base": null,
+      "oneTimeFees": 0,
+      "dailyFees": 0,
+      "monthlyCredit": 0,
+      "credits": [],
+      "creditsListed": [],
+      "creditApplied": false,
+      "validation": null,
+      "labelValidation": null,
+      "labelMatch": "missing",
+      "disputed": false,
+      "dispute": null,
+      "priceCorrection": null,
+      "listingAdvertised1000": 11,
+      "priceChecked": false,
+      "labelAdvertised1000": null,
+      "labelFailure": null,
+      "inferredTdu": false,
+      "labelDate": null,
+      "labelAgeDays": null,
+      "labelStale": false,
+      "factsUrl": "https://enroll.bkvenergy.com/Home/EFL?productCode=RN00284812&promo=&term=4",
+      "enrollUrl": "https://enroll.bkvenergy.com/?promo=PTCALL0001",
+      "feesCredits": "",
+      "bills": {
+        "500": null,
+        "600": null,
+        "700": null,
+        "800": null,
+        "900": null,
+        "1000": null,
+        "1100": null,
+        "1200": null,
+        "1300": null,
+        "1400": null,
+        "1500": null,
+        "1600": null,
+        "1700": null,
+        "1800": null,
+        "1900": null,
+        "2000": null
+      },
+      "standard": {
+        "schema_version": 1,
+        "energy": {
+          "centsPerKwh": null,
+          "allInCentsPerKwh": null,
+          "parts": []
+        },
+        "baseMonthlyUsd": null,
+        "delivery": {
+          "perKwhCents": null,
+          "monthlyUsd": null,
+          "stated": false,
+          "inferred": false
+        },
+        "credits": [],
+        "fees": {
+          "oneTimeUsd": [],
+          "dailyPerDayUsd": [],
+          "enrollmentUsd": [],
+          "firstBillTiming": null
+        },
+        "timeOfUse": false,
+        "timeOfUseRule": null,
+        "tiered": false,
+        "tierRule": null,
+        "termMonths": 4,
+        "termRule": null,
+        "termSource": "listing",
+        "rateType": "fixed",
+        "rateTypeRule": null,
+        "rateTypeSource": "listing",
+        "exitFee": {
+          "amountUsd": 20,
+          "rule": null,
+          "source": "listing",
+          "kind": "flat",
+          "model": "unparsed",
+          "perMonthUsd": null,
+          "maxUsd": 20,
+          "termMonths": 4,
+          "display": "$20.00"
+        },
+        "renewablePct": 29,
+        "renewableRule": null,
+        "renewableSource": "listing",
+        "prepaid": false,
+        "prepaidRule": null,
+        "deposit": {
+          "required": null,
+          "amountUsd": null,
+          "rule": null
+        },
+        "newCustomerOnly": true,
+        "newCustomerRule": null,
+        "minimumUsage": {
+          "flagged": false,
+          "thresholdKwh": null,
+          "thresholdInclusive": false,
+          "feeUsd": null,
+          "rule": null,
+          "display": "Not stated"
+        },
+        "autopay": {
+          "required": null,
+          "feeUsd": null,
+          "rule": null
+        },
+        "averages": {
+          "kwh500": null,
+          "kwh1000": null,
+          "kwh2000": null
+        },
+        "source": {
+          "label_id": "722b676d65fd",
+          "efl_url": "https://enroll.bkvenergy.com/Home/EFL?productCode=RN00284812&promo=&term=4",
+          "pdf_date": null,
+          "label_source": null,
+          "pages": {
+            "charges": null,
+            "credits": null,
+            "fees": null,
+            "terms": null
+          }
+        }
+      },
+      "deepStatus": "unverified",
+      "deepVerified": false,
+      "deepReasons": [
+        {
+          "code": "label_unreadable",
+          "label": "Fact sheet could not be read",
+          "detail": "No fact sheet was read for this listing."
+        }
+      ],
+      "deepValidation": {
+        "status": "unverified",
+        "reasons": [
+          {
+            "code": "label_unreadable",
+            "detail": "No fact sheet was read for this listing."
+          }
+        ],
+        "averages": [],
+        "secondRead": {
+          "method": "unavailable",
+          "status": "unavailable",
+          "mismatchedFields": [],
+          "detail": "No fact sheet was read for this listing."
+        },
+        "date": {
+          "labelDate": null,
+          "ageDays": null,
+          "current": false
+        },
+        "advertised": {
+          "price": 11,
+          "implied": null,
+          "labelValidation": null
+        }
+      },
+      "estimate": {
+        "kind": "unpriced",
+        "uncertain": true,
+        "note": null
+      },
+      "estimateBills": {
+        "500": null,
+        "600": null,
+        "700": null,
+        "800": null,
+        "900": null,
+        "1000": null,
+        "1100": null,
+        "1200": null,
+        "1300": null,
+        "1400": null,
+        "1500": null,
+        "1600": null,
+        "1700": null,
+        "1800": null,
+        "1900": null,
+        "2000": null
+      },
+      "householdBills": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "householdYear": null,
+      "hasCredit": false,
+      "creditKnown": false,
+      "noExitFee": false,
+      "exitFee": {
+        "model": "unparsed",
+        "kind": "flat",
+        "amountUsd": 20,
+        "perMonthUsd": null,
+        "maxUsd": 20,
+        "display": "$20.00",
+        "source": "listing",
+        "rule": null
+      }
+    },
+    {
       "planKey": "b9e28a5019cc",
       "rep": "Express Energy",
       "name": "Flash Value 18",
@@ -122754,6 +121638,243 @@
       }
     },
     {
+      "planKey": "4e6d9b852e13",
+      "rep": "BKV Energy",
+      "name": "eDaisy 4",
+      "tduSlug": "tnmp",
+      "fixed": true,
+      "tou": false,
+      "term": 4,
+      "renewable": 29,
+      "minUsage": false,
+      "prepaid": false,
+      "newCustomer": true,
+      "advertised1000": 15.1,
+      "energy": null,
+      "allIn": null,
+      "delivery": 7.771,
+      "deliveryMonthly": 7.56,
+      "delivery2027": 7.771,
+      "deliveryMonthly2027": 7.56,
+      "delivery2027Pre2027Fallback": false,
+      "delivery2027Effective": "2027-01-01",
+      "deliveryStated": null,
+      "deliverySource": "schedule",
+      "base": null,
+      "oneTimeFees": 0,
+      "dailyFees": 0,
+      "monthlyCredit": 0,
+      "credits": [],
+      "creditsListed": [],
+      "creditApplied": false,
+      "validation": null,
+      "labelValidation": null,
+      "labelMatch": "missing",
+      "disputed": false,
+      "dispute": null,
+      "priceCorrection": null,
+      "listingAdvertised1000": 15.1,
+      "priceChecked": false,
+      "labelAdvertised1000": null,
+      "labelFailure": null,
+      "inferredTdu": false,
+      "labelDate": null,
+      "labelAgeDays": null,
+      "labelStale": false,
+      "factsUrl": "https://enroll.bkvenergy.com/Home/EFL?productCode=RN00284814&promo=&term=4",
+      "enrollUrl": "https://enroll.bkvenergy.com/?promo=PTCALL0001",
+      "feesCredits": "",
+      "bills": {
+        "500": null,
+        "600": null,
+        "700": null,
+        "800": null,
+        "900": null,
+        "1000": null,
+        "1100": null,
+        "1200": null,
+        "1300": null,
+        "1400": null,
+        "1500": null,
+        "1600": null,
+        "1700": null,
+        "1800": null,
+        "1900": null,
+        "2000": null
+      },
+      "standard": {
+        "schema_version": 1,
+        "energy": {
+          "centsPerKwh": null,
+          "allInCentsPerKwh": null,
+          "parts": []
+        },
+        "baseMonthlyUsd": null,
+        "delivery": {
+          "perKwhCents": null,
+          "monthlyUsd": null,
+          "stated": false,
+          "inferred": false
+        },
+        "credits": [],
+        "fees": {
+          "oneTimeUsd": [],
+          "dailyPerDayUsd": [],
+          "enrollmentUsd": [],
+          "firstBillTiming": null
+        },
+        "timeOfUse": false,
+        "timeOfUseRule": null,
+        "tiered": false,
+        "tierRule": null,
+        "termMonths": 4,
+        "termRule": null,
+        "termSource": "listing",
+        "rateType": "fixed",
+        "rateTypeRule": null,
+        "rateTypeSource": "listing",
+        "exitFee": {
+          "amountUsd": 20,
+          "rule": null,
+          "source": "listing",
+          "kind": "flat",
+          "model": "unparsed",
+          "perMonthUsd": null,
+          "maxUsd": 20,
+          "termMonths": 4,
+          "display": "$20.00"
+        },
+        "renewablePct": 29,
+        "renewableRule": null,
+        "renewableSource": "listing",
+        "prepaid": false,
+        "prepaidRule": null,
+        "deposit": {
+          "required": null,
+          "amountUsd": null,
+          "rule": null
+        },
+        "newCustomerOnly": true,
+        "newCustomerRule": null,
+        "minimumUsage": {
+          "flagged": false,
+          "thresholdKwh": null,
+          "thresholdInclusive": false,
+          "feeUsd": null,
+          "rule": null,
+          "display": "Not stated"
+        },
+        "autopay": {
+          "required": null,
+          "feeUsd": null,
+          "rule": null
+        },
+        "averages": {
+          "kwh500": null,
+          "kwh1000": null,
+          "kwh2000": null
+        },
+        "source": {
+          "label_id": "7e63c7b679dd",
+          "efl_url": "https://enroll.bkvenergy.com/Home/EFL?productCode=RN00284814&promo=&term=4",
+          "pdf_date": null,
+          "label_source": null,
+          "pages": {
+            "charges": null,
+            "credits": null,
+            "fees": null,
+            "terms": null
+          }
+        }
+      },
+      "deepStatus": "unverified",
+      "deepVerified": false,
+      "deepReasons": [
+        {
+          "code": "label_unreadable",
+          "label": "Fact sheet could not be read",
+          "detail": "No fact sheet was read for this listing."
+        }
+      ],
+      "deepValidation": {
+        "status": "unverified",
+        "reasons": [
+          {
+            "code": "label_unreadable",
+            "detail": "No fact sheet was read for this listing."
+          }
+        ],
+        "averages": [],
+        "secondRead": {
+          "method": "unavailable",
+          "status": "unavailable",
+          "mismatchedFields": [],
+          "detail": "No fact sheet was read for this listing."
+        },
+        "date": {
+          "labelDate": null,
+          "ageDays": null,
+          "current": false
+        },
+        "advertised": {
+          "price": 15.1,
+          "implied": null,
+          "labelValidation": null
+        }
+      },
+      "estimate": {
+        "kind": "unpriced",
+        "uncertain": true,
+        "note": null
+      },
+      "estimateBills": {
+        "500": null,
+        "600": null,
+        "700": null,
+        "800": null,
+        "900": null,
+        "1000": null,
+        "1100": null,
+        "1200": null,
+        "1300": null,
+        "1400": null,
+        "1500": null,
+        "1600": null,
+        "1700": null,
+        "1800": null,
+        "1900": null,
+        "2000": null
+      },
+      "householdBills": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "householdYear": null,
+      "hasCredit": false,
+      "creditKnown": false,
+      "noExitFee": false,
+      "exitFee": {
+        "model": "unparsed",
+        "kind": "flat",
+        "amountUsd": 20,
+        "perMonthUsd": null,
+        "maxUsd": 20,
+        "display": "$20.00",
+        "source": "listing",
+        "rule": null
+      }
+    },
+    {
       "planKey": "e84b52e53d47",
       "rep": "REVOLUTION ENERGY LLC",
       "name": "Stars and Stripes Green Flex",
@@ -129098,280 +128219,6 @@
       }
     },
     {
-      "planKey": "78f272456758",
-      "rep": "RHYTHM",
-      "name": "Digital Choice 12",
-      "tduSlug": "oncor",
-      "fixed": true,
-      "tou": false,
-      "term": 12,
-      "renewable": 100,
-      "minUsage": false,
-      "prepaid": false,
-      "newCustomer": true,
-      "advertised1000": 12,
-      "energy": 5.276,
-      "allIn": null,
-      "delivery": 6.97,
-      "deliveryMonthly": 4.06,
-      "delivery2027": 6.504,
-      "deliveryMonthly2027": 4.06,
-      "delivery2027Pre2027Fallback": false,
-      "delivery2027Effective": "2027-01-01",
-      "deliveryStated": 6.8673,
-      "deliverySource": "schedule",
-      "base": 0,
-      "oneTimeFees": 0,
-      "dailyFees": 0,
-      "monthlyCredit": 5,
-      "credits": [],
-      "creditsListed": [],
-      "creditApplied": true,
-      "validation": "match_with_credit",
-      "labelValidation": "match_with_credit",
-      "labelMatch": "current",
-      "disputed": false,
-      "dispute": null,
-      "priceCorrection": null,
-      "listingAdvertised1000": 12,
-      "priceChecked": true,
-      "labelAdvertised1000": 12,
-      "labelFailure": null,
-      "inferredTdu": false,
-      "labelDate": "2026-12-22",
-      "labelAgeDays": 2,
-      "labelStale": false,
-      "factsUrl": "https://api.gotrhythm.com/api/pricing/offers/latest-offers-efl/16245/?locale=en",
-      "enrollUrl": "https://www.gotrhythm.com/?rcid=power-to-choose&utm_source=powertochoose&utm_content=oncor&utm_campaign=powertochoose&utm_medium=state-shopping&utm_term=DC12",
-      "feesCredits": "",
-      "bills": {
-        "500": 60.29,
-        "600": 72.54,
-        "700": 84.78,
-        "800": 97.03,
-        "900": 109.27,
-        "1000": 121.52,
-        "1100": 133.77,
-        "1200": 146.01,
-        "1300": 158.26,
-        "1400": 170.5,
-        "1500": 182.75,
-        "1600": 195,
-        "1700": 207.24,
-        "1800": 219.49,
-        "1900": 231.73,
-        "2000": 243.98
-      },
-      "standard": {
-        "schema_version": 1,
-        "energy": {
-          "centsPerKwh": 5.276,
-          "allInCentsPerKwh": null,
-          "parts": [
-            {
-              "label": "Energy Charge",
-              "amount": 5.276,
-              "unit": "cents_per_kwh"
-            }
-          ]
-        },
-        "baseMonthlyUsd": 0,
-        "delivery": {
-          "perKwhCents": 6.8673,
-          "monthlyUsd": 4.06,
-          "stated": true,
-          "inferred": false
-        },
-        "credits": [
-          {
-            "kind": "monthly",
-            "amountUsd": 5,
-            "thresholdKwh": null,
-            "thresholdStrict": false,
-            "frequency": "per_cycle",
-            "rule": "Auto Pay & Paperless Credit: $5.00 per month Oncor Delivery Charge: 6.8673¢ per kWh and $4.06 per month The Auto Pay and Paperless Communication Credit will not be applied to any billing cycle in which any of the following occur: (1) you opt out of (or otherwise cause to stop) Auto Pay or Paperless Communications,(2) you fail to maintain a valid email address on file, or (3) your most recent invoice becomes overdue due to Auto Pay failure resulting from either a lack of funds or incorrect payment information. You will remain eligible to receive the Auto Pay and Paperless Communication Credit even if you ask Rhythm to send you a physical copy of your bill via regular mail, which you may do at any time by contacting Rhythm's customer support team.",
-            "whenPaid": "Each billing cycle",
-            "cancels": null,
-            "page": 1,
-            "display": "$5 monthly discount each billing cycle"
-          }
-        ],
-        "fees": {
-          "oneTimeUsd": [],
-          "dailyPerDayUsd": [],
-          "enrollmentUsd": [],
-          "firstBillTiming": null
-        },
-        "timeOfUse": false,
-        "timeOfUseRule": null,
-        "timeOfUseAssumedSharePct": null,
-        "tiered": false,
-        "tierRule": null,
-        "termMonths": 12,
-        "termRule": "Contract Term 12 months",
-        "termSource": "label",
-        "rateType": "fixed",
-        "rateTypeRule": "Type of Product Fixed",
-        "rateTypeSource": "label",
-        "exitFee": {
-          "amountUsd": 20,
-          "rule": "An early termination fee in the amount of $20 (twenty dollars) for each whole month remaining in the contract term will be assessed. Customers switching or moving to a service location to Rhythm for the first time may cancel within the first thirty (30) days of switching to Rhythm without incurring an early termination fee.",
-          "source": "label",
-          "kind": "per_month",
-          "model": "per_month",
-          "perMonthUsd": 20,
-          "maxUsd": 240,
-          "termMonths": 12,
-          "display": "$20 for each month left (up to $240)"
-        },
-        "renewablePct": 100,
-        "renewableRule": "Renewable content 100% renewable",
-        "renewableSource": "label",
-        "prepaid": false,
-        "prepaidRule": null,
-        "deposit": {
-          "required": null,
-          "amountUsd": null,
-          "rule": null
-        },
-        "newCustomerOnly": true,
-        "newCustomerRule": null,
-        "minimumUsage": {
-          "flagged": false,
-          "thresholdKwh": null,
-          "thresholdInclusive": false,
-          "feeUsd": null,
-          "rule": null,
-          "display": "Not stated"
-        },
-        "autopay": {
-          "required": null,
-          "feeUsd": null,
-          "rule": null
-        },
-        "averages": {
-          "kwh500": 12,
-          "kwh1000": 12,
-          "kwh2000": 12.1
-        },
-        "source": {
-          "label_id": "86bd2757d44f",
-          "efl_url": "https://api.gotrhythm.com/api/pricing/offers/latest-offers-efl/16245/?locale=en",
-          "pdf_date": "2026-12-22",
-          "label_source": "pdf",
-          "pages": {
-            "charges": 1,
-            "credits": 1,
-            "fees": 1,
-            "terms": 1
-          }
-        }
-      },
-      "deepStatus": "verified",
-      "deepVerified": true,
-      "deepReasons": [],
-      "deepValidation": {
-        "status": "verified",
-        "reasons": [],
-        "averages": [
-          {
-            "usageKwh": 500,
-            "stated": 12,
-            "computedNoCredit": 12.955,
-            "computedWithCredit": 11.955,
-            "diff": 0.045,
-            "pass": true,
-            "usedCredit": true
-          },
-          {
-            "usageKwh": 1000,
-            "stated": 12,
-            "computedNoCredit": 12.549,
-            "computedWithCredit": 12.049,
-            "diff": 0.049,
-            "pass": true,
-            "usedCredit": true
-          },
-          {
-            "usageKwh": 2000,
-            "stated": 12.1,
-            "computedNoCredit": 12.346,
-            "computedWithCredit": 12.096,
-            "diff": 0.004,
-            "pass": true,
-            "usedCredit": true
-          }
-        ],
-        "secondRead": {
-          "method": "pdftotext-fixed",
-          "status": "agree",
-          "mismatchedFields": [],
-          "detail": null
-        },
-        "date": {
-          "labelDate": "2026-12-22",
-          "ageDays": 2,
-          "current": true
-        },
-        "advertised": {
-          "price": 12,
-          "implied": 12.5493,
-          "labelValidation": "match_with_credit"
-        }
-      },
-      "estimate": {
-        "kind": "flat",
-        "uncertain": false,
-        "note": null
-      },
-      "estimateBills": {
-        "500": 60.29,
-        "600": 72.54,
-        "700": 84.78,
-        "800": 97.03,
-        "900": 109.27,
-        "1000": 121.52,
-        "1100": 133.77,
-        "1200": 146.01,
-        "1300": 158.26,
-        "1400": 170.5,
-        "1500": 182.75,
-        "1600": 195,
-        "1700": 207.24,
-        "1800": 219.49,
-        "1900": 231.73,
-        "2000": 243.98
-      },
-      "householdBills": [
-        37.63,
-        76.33,
-        64.7,
-        100.33,
-        79.15,
-        139.28,
-        223.53,
-        271.17,
-        334.72,
-        295.66,
-        119.68,
-        76.21
-      ],
-      "householdYear": 1818.39,
-      "hasCredit": true,
-      "creditKnown": true,
-      "noExitFee": false,
-      "exitFee": {
-        "model": "per_month",
-        "kind": "per_month",
-        "amountUsd": 20,
-        "perMonthUsd": 20,
-        "maxUsd": 240,
-        "display": "$20 for each month left (up to $240)",
-        "source": "label",
-        "rule": "An early termination fee in the amount of $20 (twenty dollars) for each whole month remaining in the contract term will be assessed. Customers switching or moving to a service location to Rhythm for the first time may cancel within the first thirty (30) days of switching to Rhythm without incurring an early termination fee."
-      }
-    },
-    {
       "planKey": "383a6c4ed6c4",
       "rep": "DIRECT ENERGY",
       "name": "Autopay Texas 13",
@@ -133331,280 +132178,6 @@
         "perMonthUsd": 20,
         "maxUsd": 720,
         "display": "$20 for each month left (up to $720)",
-        "source": "label",
-        "rule": "An early termination fee in the amount of $20 (twenty dollars) for each whole month remaining in the contract term will be assessed. Customers switching or moving to a service location to Energy Texas for the first time may cancel within the first thirty (30) days of switching to Energy Texas without incurring an early termination fee."
-      }
-    },
-    {
-      "planKey": "f8ffe85e0d17",
-      "rep": "Energy Texas",
-      "name": "No Bull 12",
-      "tduSlug": "oncor",
-      "fixed": true,
-      "tou": false,
-      "term": 12,
-      "renewable": 100,
-      "minUsage": false,
-      "prepaid": false,
-      "newCustomer": true,
-      "advertised1000": 12,
-      "energy": 5.276,
-      "allIn": null,
-      "delivery": 6.97,
-      "deliveryMonthly": 4.06,
-      "delivery2027": 6.504,
-      "deliveryMonthly2027": 4.06,
-      "delivery2027Pre2027Fallback": false,
-      "delivery2027Effective": "2027-01-01",
-      "deliveryStated": 6.8673,
-      "deliverySource": "schedule",
-      "base": 0,
-      "oneTimeFees": 0,
-      "dailyFees": 0,
-      "monthlyCredit": 5,
-      "credits": [],
-      "creditsListed": [],
-      "creditApplied": true,
-      "validation": "match_with_credit",
-      "labelValidation": "match_with_credit",
-      "labelMatch": "current",
-      "disputed": false,
-      "dispute": null,
-      "priceCorrection": null,
-      "listingAdvertised1000": 12,
-      "priceChecked": true,
-      "labelAdvertised1000": 12,
-      "labelFailure": null,
-      "inferredTdu": false,
-      "labelDate": "2026-12-22",
-      "labelAgeDays": 2,
-      "labelStale": false,
-      "factsUrl": "https://api.energytexas.com/api/pricing/offers/latest-offers-efl/12711/?locale=en",
-      "enrollUrl": "https://www.energytexas.com/?rcid=power-to-choose&utm_source=powertochoose&utm_content=ONCOR&utm_campaign=powertochoose&utm_medium=state-shopping&utm_term=NB12",
-      "feesCredits": "",
-      "bills": {
-        "500": 60.29,
-        "600": 72.54,
-        "700": 84.78,
-        "800": 97.03,
-        "900": 109.27,
-        "1000": 121.52,
-        "1100": 133.77,
-        "1200": 146.01,
-        "1300": 158.26,
-        "1400": 170.5,
-        "1500": 182.75,
-        "1600": 195,
-        "1700": 207.24,
-        "1800": 219.49,
-        "1900": 231.73,
-        "2000": 243.98
-      },
-      "standard": {
-        "schema_version": 1,
-        "energy": {
-          "centsPerKwh": 5.276,
-          "allInCentsPerKwh": null,
-          "parts": [
-            {
-              "label": "Energy Charge",
-              "amount": 5.276,
-              "unit": "cents_per_kwh"
-            }
-          ]
-        },
-        "baseMonthlyUsd": 0,
-        "delivery": {
-          "perKwhCents": 6.8673,
-          "monthlyUsd": 4.06,
-          "stated": true,
-          "inferred": false
-        },
-        "credits": [
-          {
-            "kind": "monthly",
-            "amountUsd": 5,
-            "thresholdKwh": null,
-            "thresholdStrict": false,
-            "frequency": "per_cycle",
-            "rule": "Auto Pay & Paperless Credit: $5.00 per month Oncor Delivery Charge: 6.8673¢ per kWh and $4.06 per month The Auto Pay and Paperless Communication Credit will not be applied to any billing cycle in which any of the following occur: (1) you opt out of (or otherwise cause to stop) Auto Pay or Paperless Communications,(2) you fail to maintain a valid email address on file, or (3) your most recent invoice becomes overdue due to Auto Pay failure resulting from either a lack of funds or incorrect payment information. You will remain eligible to receive the Auto Pay and Paperless Communication Credit even if you ask Energy Texas to send you a physical copy of your bill via regular mail, which you may do at any time by contacting Energy Texas's customer support team.",
-            "whenPaid": "Each billing cycle",
-            "cancels": null,
-            "page": 1,
-            "display": "$5 monthly discount each billing cycle"
-          }
-        ],
-        "fees": {
-          "oneTimeUsd": [],
-          "dailyPerDayUsd": [],
-          "enrollmentUsd": [],
-          "firstBillTiming": null
-        },
-        "timeOfUse": false,
-        "timeOfUseRule": null,
-        "timeOfUseAssumedSharePct": null,
-        "tiered": false,
-        "tierRule": null,
-        "termMonths": 12,
-        "termRule": "Contract Term 12 months",
-        "termSource": "label",
-        "rateType": "fixed",
-        "rateTypeRule": "Type of Product Fixed",
-        "rateTypeSource": "label",
-        "exitFee": {
-          "amountUsd": 20,
-          "rule": "An early termination fee in the amount of $20 (twenty dollars) for each whole month remaining in the contract term will be assessed. Customers switching or moving to a service location to Energy Texas for the first time may cancel within the first thirty (30) days of switching to Energy Texas without incurring an early termination fee.",
-          "source": "label",
-          "kind": "per_month",
-          "model": "per_month",
-          "perMonthUsd": 20,
-          "maxUsd": 240,
-          "termMonths": 12,
-          "display": "$20 for each month left (up to $240)"
-        },
-        "renewablePct": 100,
-        "renewableRule": "Renewable content 100% renewable",
-        "renewableSource": "label",
-        "prepaid": false,
-        "prepaidRule": null,
-        "deposit": {
-          "required": null,
-          "amountUsd": null,
-          "rule": null
-        },
-        "newCustomerOnly": true,
-        "newCustomerRule": null,
-        "minimumUsage": {
-          "flagged": false,
-          "thresholdKwh": null,
-          "thresholdInclusive": false,
-          "feeUsd": null,
-          "rule": null,
-          "display": "Not stated"
-        },
-        "autopay": {
-          "required": null,
-          "feeUsd": null,
-          "rule": null
-        },
-        "averages": {
-          "kwh500": 12,
-          "kwh1000": 12,
-          "kwh2000": 12.1
-        },
-        "source": {
-          "label_id": "8aef5dcab51a",
-          "efl_url": "https://api.energytexas.com/api/pricing/offers/latest-offers-efl/12711/?locale=en",
-          "pdf_date": "2026-12-22",
-          "label_source": "pdf",
-          "pages": {
-            "charges": 1,
-            "credits": 1,
-            "fees": 1,
-            "terms": 1
-          }
-        }
-      },
-      "deepStatus": "verified",
-      "deepVerified": true,
-      "deepReasons": [],
-      "deepValidation": {
-        "status": "verified",
-        "reasons": [],
-        "averages": [
-          {
-            "usageKwh": 500,
-            "stated": 12,
-            "computedNoCredit": 12.955,
-            "computedWithCredit": 11.955,
-            "diff": 0.045,
-            "pass": true,
-            "usedCredit": true
-          },
-          {
-            "usageKwh": 1000,
-            "stated": 12,
-            "computedNoCredit": 12.549,
-            "computedWithCredit": 12.049,
-            "diff": 0.049,
-            "pass": true,
-            "usedCredit": true
-          },
-          {
-            "usageKwh": 2000,
-            "stated": 12.1,
-            "computedNoCredit": 12.346,
-            "computedWithCredit": 12.096,
-            "diff": 0.004,
-            "pass": true,
-            "usedCredit": true
-          }
-        ],
-        "secondRead": {
-          "method": "pdftotext-fixed",
-          "status": "agree",
-          "mismatchedFields": [],
-          "detail": null
-        },
-        "date": {
-          "labelDate": "2026-12-22",
-          "ageDays": 2,
-          "current": true
-        },
-        "advertised": {
-          "price": 12,
-          "implied": 12.5493,
-          "labelValidation": "match_with_credit"
-        }
-      },
-      "estimate": {
-        "kind": "flat",
-        "uncertain": false,
-        "note": null
-      },
-      "estimateBills": {
-        "500": 60.29,
-        "600": 72.54,
-        "700": 84.78,
-        "800": 97.03,
-        "900": 109.27,
-        "1000": 121.52,
-        "1100": 133.77,
-        "1200": 146.01,
-        "1300": 158.26,
-        "1400": 170.5,
-        "1500": 182.75,
-        "1600": 195,
-        "1700": 207.24,
-        "1800": 219.49,
-        "1900": 231.73,
-        "2000": 243.98
-      },
-      "householdBills": [
-        37.63,
-        76.33,
-        64.7,
-        100.33,
-        79.15,
-        139.28,
-        223.53,
-        271.17,
-        334.72,
-        295.66,
-        119.68,
-        76.21
-      ],
-      "householdYear": 1818.39,
-      "hasCredit": true,
-      "creditKnown": true,
-      "noExitFee": false,
-      "exitFee": {
-        "model": "per_month",
-        "kind": "per_month",
-        "amountUsd": 20,
-        "perMonthUsd": 20,
-        "maxUsd": 240,
-        "display": "$20 for each month left (up to $240)",
         "source": "label",
         "rule": "An early termination fee in the amount of $20 (twenty dollars) for each whole month remaining in the contract term will be assessed. Customers switching or moving to a service location to Energy Texas for the first time may cancel within the first thirty (30) days of switching to Energy Texas without incurring an early termination fee."
       }
@@ -144523,267 +143096,6 @@
         "display": "$0 (no exit fee)",
         "source": "label",
         "rule": "No"
-      }
-    },
-    {
-      "planKey": "dae12e969d54",
-      "rep": "BKV Energy",
-      "name": "Daisy 4",
-      "tduSlug": "oncor",
-      "fixed": true,
-      "tou": false,
-      "term": 4,
-      "renewable": 29,
-      "minUsage": false,
-      "prepaid": false,
-      "newCustomer": true,
-      "advertised1000": 12.5,
-      "energy": 5.17253,
-      "allIn": null,
-      "delivery": 6.97,
-      "deliveryMonthly": 4.06,
-      "delivery2027": 6.504,
-      "deliveryMonthly2027": 4.06,
-      "delivery2027Pre2027Fallback": false,
-      "delivery2027Effective": "2027-01-01",
-      "deliveryStated": 6.97,
-      "deliverySource": "schedule",
-      "base": 0,
-      "oneTimeFees": 0,
-      "dailyFees": 0,
-      "monthlyCredit": 0,
-      "credits": [],
-      "creditsListed": [],
-      "creditApplied": false,
-      "validation": "match",
-      "labelValidation": "match",
-      "labelMatch": "current",
-      "disputed": false,
-      "dispute": null,
-      "priceCorrection": null,
-      "listingAdvertised1000": 12.5,
-      "priceChecked": true,
-      "labelAdvertised1000": 12.5,
-      "labelFailure": null,
-      "inferredTdu": false,
-      "labelDate": "2026-12-23",
-      "labelAgeDays": 1,
-      "labelStale": false,
-      "factsUrl": "https://enroll.bkvenergy.com/Home/EFL?productCode=RN00085568&promo=&term=4",
-      "enrollUrl": "https://enroll.bkvenergy.com/?promo=PTCALL0001",
-      "feesCredits": "",
-      "bills": {
-        "500": 64.77,
-        "600": 76.92,
-        "700": 89.06,
-        "800": 101.2,
-        "900": 113.34,
-        "1000": 125.49,
-        "1100": 137.63,
-        "1200": 149.77,
-        "1300": 161.91,
-        "1400": 174.06,
-        "1500": 186.2,
-        "1600": 198.34,
-        "1700": 210.48,
-        "1800": 222.63,
-        "1900": 234.77,
-        "2000": 246.91
-      },
-      "standard": {
-        "schema_version": 1,
-        "energy": {
-          "centsPerKwh": 5.17253,
-          "allInCentsPerKwh": null,
-          "parts": [
-            {
-              "label": "Energy Charge",
-              "amount": 5.17253,
-              "unit": "cents_per_kwh"
-            }
-          ]
-        },
-        "baseMonthlyUsd": 0,
-        "delivery": {
-          "perKwhCents": 6.97,
-          "monthlyUsd": 4.06,
-          "stated": true,
-          "inferred": false
-        },
-        "credits": [],
-        "fees": {
-          "oneTimeUsd": [],
-          "dailyPerDayUsd": [],
-          "enrollmentUsd": [],
-          "firstBillTiming": null
-        },
-        "timeOfUse": false,
-        "timeOfUseRule": null,
-        "timeOfUseAssumedSharePct": null,
-        "tiered": false,
-        "tierRule": null,
-        "termMonths": 4,
-        "termRule": "Contract Term 4 Month",
-        "termSource": "label",
-        "rateType": "fixed",
-        "rateTypeRule": "Daisy 4 - Fixed Rate Product 4 Month Plan Oncor Energy",
-        "rateTypeSource": "label",
-        "exitFee": {
-          "amountUsd": 20,
-          "rule": "Yes, a termination fee will be assessed if this Contract is canceled prior to the end of the Contract term in the amount of $20.00 (twenty dollars) for each whole month remaining in the Contract term.",
-          "source": "label",
-          "kind": "per_month",
-          "model": "per_month",
-          "perMonthUsd": 20,
-          "maxUsd": 80,
-          "termMonths": 4,
-          "display": "$20 for each month left (up to $80)"
-        },
-        "renewablePct": 29,
-        "renewableRule": "Renewable content 29%",
-        "renewableSource": "label",
-        "prepaid": false,
-        "prepaidRule": null,
-        "deposit": {
-          "required": null,
-          "amountUsd": null,
-          "rule": null
-        },
-        "newCustomerOnly": true,
-        "newCustomerRule": null,
-        "minimumUsage": {
-          "flagged": false,
-          "thresholdKwh": null,
-          "thresholdInclusive": false,
-          "feeUsd": null,
-          "rule": null,
-          "display": "Not stated"
-        },
-        "autopay": {
-          "required": null,
-          "feeUsd": null,
-          "rule": null
-        },
-        "averages": {
-          "kwh500": 13,
-          "kwh1000": 12.5,
-          "kwh2000": 12.3
-        },
-        "source": {
-          "label_id": "989eb5df0384",
-          "efl_url": "https://enroll.bkvenergy.com/Home/EFL?productCode=RN00085568&promo=&term=4",
-          "pdf_date": "2026-12-23",
-          "label_source": "pdf",
-          "pages": {
-            "charges": 1,
-            "credits": null,
-            "fees": 1,
-            "terms": 1
-          }
-        }
-      },
-      "deepStatus": "verified",
-      "deepVerified": true,
-      "deepReasons": [],
-      "deepValidation": {
-        "status": "verified",
-        "reasons": [],
-        "averages": [
-          {
-            "usageKwh": 500,
-            "stated": 13,
-            "computedNoCredit": 12.955,
-            "computedWithCredit": 12.955,
-            "diff": 0.045,
-            "pass": true,
-            "usedCredit": false
-          },
-          {
-            "usageKwh": 1000,
-            "stated": 12.5,
-            "computedNoCredit": 12.549,
-            "computedWithCredit": 12.549,
-            "diff": 0.049,
-            "pass": true,
-            "usedCredit": false
-          },
-          {
-            "usageKwh": 2000,
-            "stated": 12.3,
-            "computedNoCredit": 12.346,
-            "computedWithCredit": 12.346,
-            "diff": 0.046,
-            "pass": true,
-            "usedCredit": false
-          }
-        ],
-        "secondRead": {
-          "method": "pdftotext-fixed",
-          "status": "agree",
-          "mismatchedFields": [],
-          "detail": null
-        },
-        "date": {
-          "labelDate": "2026-12-23",
-          "ageDays": 1,
-          "current": true
-        },
-        "advertised": {
-          "price": 12.5,
-          "implied": 12.548530000000001,
-          "labelValidation": "match"
-        }
-      },
-      "estimate": {
-        "kind": "flat",
-        "uncertain": false,
-        "note": null
-      },
-      "estimateBills": {
-        "500": 64.77,
-        "600": 76.92,
-        "700": 89.06,
-        "800": 101.2,
-        "900": 113.34,
-        "1000": 125.49,
-        "1100": 137.63,
-        "1200": 149.77,
-        "1300": 161.91,
-        "1400": 174.06,
-        "1500": 186.2,
-        "1600": 198.34,
-        "1700": 210.48,
-        "1800": 222.63,
-        "1900": 234.77,
-        "2000": 246.91
-      },
-      "householdBills": [
-        42.31,
-        80.68,
-        69.14,
-        104.48,
-        83.47,
-        143.09,
-        226.63,
-        273.87,
-        336.89,
-        298.15,
-        123.66,
-        80.56
-      ],
-      "householdYear": 1862.93,
-      "hasCredit": false,
-      "creditKnown": true,
-      "noExitFee": false,
-      "exitFee": {
-        "model": "per_month",
-        "kind": "per_month",
-        "amountUsd": 20,
-        "perMonthUsd": 20,
-        "maxUsd": 80,
-        "display": "$20 for each month left (up to $80)",
-        "source": "label",
-        "rule": "Yes, a termination fee will be assessed if this Contract is canceled prior to the end of the Contract term in the amount of $20.00 (twenty dollars) for each whole month remaining in the Contract term."
       }
     },
     {
@@ -167060,6 +165372,243 @@
       }
     },
     {
+      "planKey": "66b6233ef1ba",
+      "rep": "BKV Energy",
+      "name": "eDaisy 6",
+      "tduSlug": "aep-north",
+      "fixed": true,
+      "tou": false,
+      "term": 6,
+      "renewable": 29,
+      "minUsage": false,
+      "prepaid": false,
+      "newCustomer": true,
+      "advertised1000": 11.8,
+      "energy": null,
+      "allIn": null,
+      "delivery": 5.5751,
+      "deliveryMonthly": 3.24,
+      "delivery2027": 5.6,
+      "deliveryMonthly2027": 3.24,
+      "delivery2027Pre2027Fallback": false,
+      "delivery2027Effective": "2027-01-01",
+      "deliveryStated": null,
+      "deliverySource": "schedule",
+      "base": null,
+      "oneTimeFees": 0,
+      "dailyFees": 0,
+      "monthlyCredit": 0,
+      "credits": [],
+      "creditsListed": [],
+      "creditApplied": false,
+      "validation": null,
+      "labelValidation": null,
+      "labelMatch": "missing",
+      "disputed": false,
+      "dispute": null,
+      "priceCorrection": null,
+      "listingAdvertised1000": 11.8,
+      "priceChecked": false,
+      "labelAdvertised1000": null,
+      "labelFailure": null,
+      "inferredTdu": false,
+      "labelDate": null,
+      "labelAgeDays": null,
+      "labelStale": false,
+      "factsUrl": "https://enroll.bkvenergy.com/Home/EFL?productCode=RN00284777&promo=&term=6",
+      "enrollUrl": "https://enroll.bkvenergy.com/?promo=PTCALL0001",
+      "feesCredits": "",
+      "bills": {
+        "500": null,
+        "600": null,
+        "700": null,
+        "800": null,
+        "900": null,
+        "1000": null,
+        "1100": null,
+        "1200": null,
+        "1300": null,
+        "1400": null,
+        "1500": null,
+        "1600": null,
+        "1700": null,
+        "1800": null,
+        "1900": null,
+        "2000": null
+      },
+      "standard": {
+        "schema_version": 1,
+        "energy": {
+          "centsPerKwh": null,
+          "allInCentsPerKwh": null,
+          "parts": []
+        },
+        "baseMonthlyUsd": null,
+        "delivery": {
+          "perKwhCents": null,
+          "monthlyUsd": null,
+          "stated": false,
+          "inferred": false
+        },
+        "credits": [],
+        "fees": {
+          "oneTimeUsd": [],
+          "dailyPerDayUsd": [],
+          "enrollmentUsd": [],
+          "firstBillTiming": null
+        },
+        "timeOfUse": false,
+        "timeOfUseRule": null,
+        "tiered": false,
+        "tierRule": null,
+        "termMonths": 6,
+        "termRule": null,
+        "termSource": "listing",
+        "rateType": "fixed",
+        "rateTypeRule": null,
+        "rateTypeSource": "listing",
+        "exitFee": {
+          "amountUsd": 20,
+          "rule": null,
+          "source": "listing",
+          "kind": "flat",
+          "model": "unparsed",
+          "perMonthUsd": null,
+          "maxUsd": 20,
+          "termMonths": 6,
+          "display": "$20.00"
+        },
+        "renewablePct": 29,
+        "renewableRule": null,
+        "renewableSource": "listing",
+        "prepaid": false,
+        "prepaidRule": null,
+        "deposit": {
+          "required": null,
+          "amountUsd": null,
+          "rule": null
+        },
+        "newCustomerOnly": true,
+        "newCustomerRule": null,
+        "minimumUsage": {
+          "flagged": false,
+          "thresholdKwh": null,
+          "thresholdInclusive": false,
+          "feeUsd": null,
+          "rule": null,
+          "display": "Not stated"
+        },
+        "autopay": {
+          "required": null,
+          "feeUsd": null,
+          "rule": null
+        },
+        "averages": {
+          "kwh500": null,
+          "kwh1000": null,
+          "kwh2000": null
+        },
+        "source": {
+          "label_id": "afaca83bec12",
+          "efl_url": "https://enroll.bkvenergy.com/Home/EFL?productCode=RN00284777&promo=&term=6",
+          "pdf_date": null,
+          "label_source": null,
+          "pages": {
+            "charges": null,
+            "credits": null,
+            "fees": null,
+            "terms": null
+          }
+        }
+      },
+      "deepStatus": "unverified",
+      "deepVerified": false,
+      "deepReasons": [
+        {
+          "code": "label_unreadable",
+          "label": "Fact sheet could not be read",
+          "detail": "No fact sheet was read for this listing."
+        }
+      ],
+      "deepValidation": {
+        "status": "unverified",
+        "reasons": [
+          {
+            "code": "label_unreadable",
+            "detail": "No fact sheet was read for this listing."
+          }
+        ],
+        "averages": [],
+        "secondRead": {
+          "method": "unavailable",
+          "status": "unavailable",
+          "mismatchedFields": [],
+          "detail": "No fact sheet was read for this listing."
+        },
+        "date": {
+          "labelDate": null,
+          "ageDays": null,
+          "current": false
+        },
+        "advertised": {
+          "price": 11.8,
+          "implied": null,
+          "labelValidation": null
+        }
+      },
+      "estimate": {
+        "kind": "unpriced",
+        "uncertain": true,
+        "note": null
+      },
+      "estimateBills": {
+        "500": null,
+        "600": null,
+        "700": null,
+        "800": null,
+        "900": null,
+        "1000": null,
+        "1100": null,
+        "1200": null,
+        "1300": null,
+        "1400": null,
+        "1500": null,
+        "1600": null,
+        "1700": null,
+        "1800": null,
+        "1900": null,
+        "2000": null
+      },
+      "householdBills": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "householdYear": null,
+      "hasCredit": false,
+      "creditKnown": false,
+      "noExitFee": false,
+      "exitFee": {
+        "model": "unparsed",
+        "kind": "flat",
+        "amountUsd": 20,
+        "perMonthUsd": null,
+        "maxUsd": 20,
+        "display": "$20.00",
+        "source": "listing",
+        "rule": null
+      }
+    },
+    {
       "planKey": "bce35c42d95a",
       "rep": "CONSTELLATION NEWENERGY INC",
       "name": "Simple Switch 6",
@@ -172901,6 +171450,243 @@
       }
     },
     {
+      "planKey": "0c2f4a969f3c",
+      "rep": "BKV Energy",
+      "name": "eDaisy 4",
+      "tduSlug": "centerpoint-houston",
+      "fixed": true,
+      "tou": false,
+      "term": 4,
+      "renewable": 29,
+      "minUsage": false,
+      "prepaid": false,
+      "newCustomer": true,
+      "advertised1000": 11.9,
+      "energy": null,
+      "allIn": null,
+      "delivery": 6.5611,
+      "deliveryMonthly": 4.9,
+      "delivery2027": 6.5611,
+      "deliveryMonthly2027": 4.9,
+      "delivery2027Pre2027Fallback": false,
+      "delivery2027Effective": "2027-01-01",
+      "deliveryStated": null,
+      "deliverySource": "schedule",
+      "base": null,
+      "oneTimeFees": 0,
+      "dailyFees": 0,
+      "monthlyCredit": 0,
+      "credits": [],
+      "creditsListed": [],
+      "creditApplied": false,
+      "validation": null,
+      "labelValidation": null,
+      "labelMatch": "missing",
+      "disputed": false,
+      "dispute": null,
+      "priceCorrection": null,
+      "listingAdvertised1000": 11.9,
+      "priceChecked": false,
+      "labelAdvertised1000": null,
+      "labelFailure": null,
+      "inferredTdu": false,
+      "labelDate": null,
+      "labelAgeDays": null,
+      "labelStale": false,
+      "factsUrl": "https://enroll.bkvenergy.com/Home/EFL?productCode=RN00284810&promo=&term=4",
+      "enrollUrl": "https://enroll.bkvenergy.com/?promo=PTCALL0001",
+      "feesCredits": "",
+      "bills": {
+        "500": null,
+        "600": null,
+        "700": null,
+        "800": null,
+        "900": null,
+        "1000": null,
+        "1100": null,
+        "1200": null,
+        "1300": null,
+        "1400": null,
+        "1500": null,
+        "1600": null,
+        "1700": null,
+        "1800": null,
+        "1900": null,
+        "2000": null
+      },
+      "standard": {
+        "schema_version": 1,
+        "energy": {
+          "centsPerKwh": null,
+          "allInCentsPerKwh": null,
+          "parts": []
+        },
+        "baseMonthlyUsd": null,
+        "delivery": {
+          "perKwhCents": null,
+          "monthlyUsd": null,
+          "stated": false,
+          "inferred": false
+        },
+        "credits": [],
+        "fees": {
+          "oneTimeUsd": [],
+          "dailyPerDayUsd": [],
+          "enrollmentUsd": [],
+          "firstBillTiming": null
+        },
+        "timeOfUse": false,
+        "timeOfUseRule": null,
+        "tiered": false,
+        "tierRule": null,
+        "termMonths": 4,
+        "termRule": null,
+        "termSource": "listing",
+        "rateType": "fixed",
+        "rateTypeRule": null,
+        "rateTypeSource": "listing",
+        "exitFee": {
+          "amountUsd": 20,
+          "rule": null,
+          "source": "listing",
+          "kind": "flat",
+          "model": "unparsed",
+          "perMonthUsd": null,
+          "maxUsd": 20,
+          "termMonths": 4,
+          "display": "$20.00"
+        },
+        "renewablePct": 29,
+        "renewableRule": null,
+        "renewableSource": "listing",
+        "prepaid": false,
+        "prepaidRule": null,
+        "deposit": {
+          "required": null,
+          "amountUsd": null,
+          "rule": null
+        },
+        "newCustomerOnly": true,
+        "newCustomerRule": null,
+        "minimumUsage": {
+          "flagged": false,
+          "thresholdKwh": null,
+          "thresholdInclusive": false,
+          "feeUsd": null,
+          "rule": null,
+          "display": "Not stated"
+        },
+        "autopay": {
+          "required": null,
+          "feeUsd": null,
+          "rule": null
+        },
+        "averages": {
+          "kwh500": null,
+          "kwh1000": null,
+          "kwh2000": null
+        },
+        "source": {
+          "label_id": "b57e146b740f",
+          "efl_url": "https://enroll.bkvenergy.com/Home/EFL?productCode=RN00284810&promo=&term=4",
+          "pdf_date": null,
+          "label_source": null,
+          "pages": {
+            "charges": null,
+            "credits": null,
+            "fees": null,
+            "terms": null
+          }
+        }
+      },
+      "deepStatus": "unverified",
+      "deepVerified": false,
+      "deepReasons": [
+        {
+          "code": "label_unreadable",
+          "label": "Fact sheet could not be read",
+          "detail": "No fact sheet was read for this listing."
+        }
+      ],
+      "deepValidation": {
+        "status": "unverified",
+        "reasons": [
+          {
+            "code": "label_unreadable",
+            "detail": "No fact sheet was read for this listing."
+          }
+        ],
+        "averages": [],
+        "secondRead": {
+          "method": "unavailable",
+          "status": "unavailable",
+          "mismatchedFields": [],
+          "detail": "No fact sheet was read for this listing."
+        },
+        "date": {
+          "labelDate": null,
+          "ageDays": null,
+          "current": false
+        },
+        "advertised": {
+          "price": 11.9,
+          "implied": null,
+          "labelValidation": null
+        }
+      },
+      "estimate": {
+        "kind": "unpriced",
+        "uncertain": true,
+        "note": null
+      },
+      "estimateBills": {
+        "500": null,
+        "600": null,
+        "700": null,
+        "800": null,
+        "900": null,
+        "1000": null,
+        "1100": null,
+        "1200": null,
+        "1300": null,
+        "1400": null,
+        "1500": null,
+        "1600": null,
+        "1700": null,
+        "1800": null,
+        "1900": null,
+        "2000": null
+      },
+      "householdBills": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "householdYear": null,
+      "hasCredit": false,
+      "creditKnown": false,
+      "noExitFee": false,
+      "exitFee": {
+        "model": "unparsed",
+        "kind": "flat",
+        "amountUsd": 20,
+        "perMonthUsd": null,
+        "maxUsd": 20,
+        "display": "$20.00",
+        "source": "listing",
+        "rule": null
+      }
+    },
+    {
       "planKey": "73552afb01e9",
       "rep": "Energy Texas",
       "name": "No Bull 3",
@@ -175525,267 +174311,6 @@
         "display": "$0 (no exit fee)",
         "source": "label",
         "rule": "No"
-      }
-    },
-    {
-      "planKey": "f57fc4e98312",
-      "rep": "BKV Energy",
-      "name": "Daisy 3",
-      "tduSlug": "aep-central",
-      "fixed": true,
-      "tou": false,
-      "term": 3,
-      "renewable": 29,
-      "minUsage": false,
-      "prepaid": false,
-      "newCustomer": true,
-      "advertised1000": 10.9,
-      "energy": 4.9085,
-      "allIn": null,
-      "delivery": 5.6898,
-      "deliveryMonthly": 3.24,
-      "delivery2027": 5.7,
-      "deliveryMonthly2027": 3.24,
-      "delivery2027Pre2027Fallback": false,
-      "delivery2027Effective": "2027-01-01",
-      "deliveryStated": 5.6898,
-      "deliverySource": "schedule",
-      "base": 0,
-      "oneTimeFees": 0,
-      "dailyFees": 0,
-      "monthlyCredit": 0,
-      "credits": [],
-      "creditsListed": [],
-      "creditApplied": false,
-      "validation": "match",
-      "labelValidation": "match",
-      "labelMatch": "current",
-      "disputed": false,
-      "dispute": null,
-      "priceCorrection": null,
-      "listingAdvertised1000": 10.9,
-      "priceChecked": true,
-      "labelAdvertised1000": 10.9,
-      "labelFailure": null,
-      "inferredTdu": false,
-      "labelDate": "2026-12-23",
-      "labelAgeDays": 1,
-      "labelStale": false,
-      "factsUrl": "https://enroll.bkvenergy.com/Home/EFL?productCode=RN00002432&term=3",
-      "enrollUrl": "https://enroll.bkvenergy.com/?promo=PTCALL0001",
-      "feesCredits": "",
-      "bills": {
-        "500": 56.23,
-        "600": 66.83,
-        "700": 77.43,
-        "800": 88.03,
-        "900": 98.62,
-        "1000": 109.22,
-        "1100": 119.82,
-        "1200": 130.42,
-        "1300": 141.02,
-        "1400": 151.62,
-        "1500": 162.21,
-        "1600": 172.81,
-        "1700": 183.41,
-        "1800": 194.01,
-        "1900": 204.61,
-        "2000": 215.21
-      },
-      "standard": {
-        "schema_version": 1,
-        "energy": {
-          "centsPerKwh": 4.9085,
-          "allInCentsPerKwh": null,
-          "parts": [
-            {
-              "label": "Energy Charge",
-              "amount": 4.9085,
-              "unit": "cents_per_kwh"
-            }
-          ]
-        },
-        "baseMonthlyUsd": 0,
-        "delivery": {
-          "perKwhCents": 5.6898,
-          "monthlyUsd": 3.24,
-          "stated": true,
-          "inferred": false
-        },
-        "credits": [],
-        "fees": {
-          "oneTimeUsd": [],
-          "dailyPerDayUsd": [],
-          "enrollmentUsd": [],
-          "firstBillTiming": null
-        },
-        "timeOfUse": false,
-        "timeOfUseRule": null,
-        "timeOfUseAssumedSharePct": null,
-        "tiered": false,
-        "tierRule": null,
-        "termMonths": 3,
-        "termRule": "Contract Term 3 Month",
-        "termSource": "label",
-        "rateType": "fixed",
-        "rateTypeRule": "Daisy 3 - Fixed Rate Product 3 Month Plan AEP Texas Central Energy",
-        "rateTypeSource": "label",
-        "exitFee": {
-          "amountUsd": 20,
-          "rule": "Yes, a termination fee will be assessed if this Contract is canceled prior to the end of the Contract term in the amount of $20.00 (twenty dollars) for each whole month remaining in the Contract term.",
-          "source": "label",
-          "kind": "per_month",
-          "model": "per_month",
-          "perMonthUsd": 20,
-          "maxUsd": 60,
-          "termMonths": 3,
-          "display": "$20 for each month left (up to $60)"
-        },
-        "renewablePct": 29,
-        "renewableRule": "Renewable content 29%",
-        "renewableSource": "label",
-        "prepaid": false,
-        "prepaidRule": null,
-        "deposit": {
-          "required": null,
-          "amountUsd": null,
-          "rule": null
-        },
-        "newCustomerOnly": true,
-        "newCustomerRule": null,
-        "minimumUsage": {
-          "flagged": false,
-          "thresholdKwh": null,
-          "thresholdInclusive": false,
-          "feeUsd": null,
-          "rule": null,
-          "display": "Not stated"
-        },
-        "autopay": {
-          "required": null,
-          "feeUsd": null,
-          "rule": null
-        },
-        "averages": {
-          "kwh500": 11.2,
-          "kwh1000": 10.9,
-          "kwh2000": 10.8
-        },
-        "source": {
-          "label_id": "bb8faaa6d115",
-          "efl_url": "https://enroll.bkvenergy.com/Home/EFL?productCode=RN00002432&term=3",
-          "pdf_date": "2026-12-23",
-          "label_source": "pdf",
-          "pages": {
-            "charges": 1,
-            "credits": null,
-            "fees": 1,
-            "terms": 1
-          }
-        }
-      },
-      "deepStatus": "verified",
-      "deepVerified": true,
-      "deepReasons": [],
-      "deepValidation": {
-        "status": "verified",
-        "reasons": [],
-        "averages": [
-          {
-            "usageKwh": 500,
-            "stated": 11.2,
-            "computedNoCredit": 11.246,
-            "computedWithCredit": 11.246,
-            "diff": 0.046,
-            "pass": true,
-            "usedCredit": false
-          },
-          {
-            "usageKwh": 1000,
-            "stated": 10.9,
-            "computedNoCredit": 10.922,
-            "computedWithCredit": 10.922,
-            "diff": 0.022,
-            "pass": true,
-            "usedCredit": false
-          },
-          {
-            "usageKwh": 2000,
-            "stated": 10.8,
-            "computedNoCredit": 10.76,
-            "computedWithCredit": 10.76,
-            "diff": 0.04,
-            "pass": true,
-            "usedCredit": false
-          }
-        ],
-        "secondRead": {
-          "method": "pdftotext-fixed",
-          "status": "agree",
-          "mismatchedFields": [],
-          "detail": null
-        },
-        "date": {
-          "labelDate": "2026-12-23",
-          "ageDays": 1,
-          "current": true
-        },
-        "advertised": {
-          "price": 10.9,
-          "implied": 10.9223,
-          "labelValidation": "match"
-        }
-      },
-      "estimate": {
-        "kind": "flat",
-        "uncertain": false,
-        "note": null
-      },
-      "estimateBills": {
-        "500": 56.23,
-        "600": 66.83,
-        "700": 77.43,
-        "800": 88.03,
-        "900": 98.62,
-        "1000": 109.22,
-        "1100": 119.82,
-        "1200": 130.42,
-        "1300": 141.02,
-        "1400": 151.62,
-        "1500": 162.21,
-        "1600": 172.81,
-        "1700": 183.41,
-        "1800": 194.01,
-        "1900": 204.61,
-        "2000": 215.21
-      },
-      "householdBills": [
-        36.62,
-        70.12,
-        60.05,
-        90.89,
-        72.55,
-        124.59,
-        197.51,
-        238.73,
-        293.74,
-        259.93,
-        107.63,
-        70.01
-      ],
-      "householdYear": 1622.37,
-      "hasCredit": false,
-      "creditKnown": true,
-      "noExitFee": false,
-      "exitFee": {
-        "model": "per_month",
-        "kind": "per_month",
-        "amountUsd": 20,
-        "perMonthUsd": 20,
-        "maxUsd": 60,
-        "display": "$20 for each month left (up to $60)",
-        "source": "label",
-        "rule": "Yes, a termination fee will be assessed if this Contract is canceled prior to the end of the Contract term in the amount of $20.00 (twenty dollars) for each whole month remaining in the Contract term."
       }
     },
     {
@@ -215171,6 +213696,263 @@
       }
     },
     {
+      "planKey": "78f272456758",
+      "rep": "RHYTHM",
+      "name": "Digital Choice 12",
+      "tduSlug": "oncor",
+      "fixed": true,
+      "tou": false,
+      "term": 12,
+      "renewable": 100,
+      "minUsage": false,
+      "prepaid": false,
+      "newCustomer": true,
+      "advertised1000": 11.9,
+      "energy": null,
+      "allIn": null,
+      "delivery": 6.97,
+      "deliveryMonthly": 4.06,
+      "delivery2027": 6.504,
+      "deliveryMonthly2027": 4.06,
+      "delivery2027Pre2027Fallback": false,
+      "delivery2027Effective": "2027-01-01",
+      "deliveryStated": null,
+      "deliverySource": "schedule",
+      "base": null,
+      "oneTimeFees": 0,
+      "dailyFees": 0,
+      "monthlyCredit": 0,
+      "credits": [],
+      "creditsListed": [],
+      "creditApplied": false,
+      "validation": "stale",
+      "labelValidation": "match_with_credit",
+      "labelMatch": "stale",
+      "disputed": false,
+      "dispute": null,
+      "priceCorrection": null,
+      "listingAdvertised1000": 11.9,
+      "priceChecked": false,
+      "labelAdvertised1000": 12,
+      "labelFailure": null,
+      "inferredTdu": false,
+      "labelDate": null,
+      "labelAgeDays": null,
+      "labelStale": false,
+      "factsUrl": "https://api.gotrhythm.com/api/pricing/offers/latest-offers-efl/16245/?locale=en",
+      "enrollUrl": "https://www.gotrhythm.com/?rcid=power-to-choose&utm_source=powertochoose&utm_content=oncor&utm_campaign=powertochoose&utm_medium=state-shopping&utm_term=DC12",
+      "feesCredits": "",
+      "bills": {
+        "500": null,
+        "600": null,
+        "700": null,
+        "800": null,
+        "900": null,
+        "1000": null,
+        "1100": null,
+        "1200": null,
+        "1300": null,
+        "1400": null,
+        "1500": null,
+        "1600": null,
+        "1700": null,
+        "1800": null,
+        "1900": null,
+        "2000": null
+      },
+      "standard": {
+        "schema_version": 1,
+        "energy": {
+          "centsPerKwh": 5.276,
+          "allInCentsPerKwh": null,
+          "parts": [
+            {
+              "label": "Energy Charge",
+              "amount": 5.276,
+              "unit": "cents_per_kwh"
+            }
+          ]
+        },
+        "baseMonthlyUsd": 0,
+        "delivery": {
+          "perKwhCents": 6.8673,
+          "monthlyUsd": 4.06,
+          "stated": true,
+          "inferred": false
+        },
+        "credits": [
+          {
+            "kind": "monthly",
+            "amountUsd": 5,
+            "thresholdKwh": null,
+            "thresholdStrict": false,
+            "frequency": "per_cycle",
+            "rule": "Auto Pay & Paperless Credit: $5.00 per month Oncor Delivery Charge: 6.8673¢ per kWh and $4.06 per month The Auto Pay and Paperless Communication Credit will not be applied to any billing cycle in which any of the following occur: (1) you opt out of (or otherwise cause to stop) Auto Pay or Paperless Communications,(2) you fail to maintain a valid email address on file, or (3) your most recent invoice becomes overdue due to Auto Pay failure resulting from either a lack of funds or incorrect payment information. You will remain eligible to receive the Auto Pay and Paperless Communication Credit even if you ask Rhythm to send you a physical copy of your bill via regular mail, which you may do at any time by contacting Rhythm's customer support team.",
+            "whenPaid": "Each billing cycle",
+            "cancels": null,
+            "page": 1,
+            "display": "$5 monthly discount each billing cycle"
+          }
+        ],
+        "fees": {
+          "oneTimeUsd": [],
+          "dailyPerDayUsd": [],
+          "enrollmentUsd": [],
+          "firstBillTiming": null
+        },
+        "timeOfUse": false,
+        "timeOfUseRule": null,
+        "timeOfUseAssumedSharePct": null,
+        "tiered": false,
+        "tierRule": null,
+        "termMonths": 12,
+        "termRule": "Contract Term 12 months",
+        "termSource": "label",
+        "rateType": "fixed",
+        "rateTypeRule": "Type of Product Fixed",
+        "rateTypeSource": "label",
+        "exitFee": {
+          "amountUsd": 20,
+          "rule": "An early termination fee in the amount of $20 (twenty dollars) for each whole month remaining in the contract term will be assessed. Customers switching or moving to a service location to Rhythm for the first time may cancel within the first thirty (30) days of switching to Rhythm without incurring an early termination fee.",
+          "source": "label",
+          "kind": "per_month",
+          "model": "per_month",
+          "perMonthUsd": 20,
+          "maxUsd": 240,
+          "termMonths": 12,
+          "display": "$20 for each month left (up to $240)"
+        },
+        "renewablePct": 100,
+        "renewableRule": "Renewable content 100% renewable",
+        "renewableSource": "label",
+        "prepaid": false,
+        "prepaidRule": null,
+        "deposit": {
+          "required": null,
+          "amountUsd": null,
+          "rule": null
+        },
+        "newCustomerOnly": true,
+        "newCustomerRule": null,
+        "minimumUsage": {
+          "flagged": false,
+          "thresholdKwh": null,
+          "thresholdInclusive": false,
+          "feeUsd": null,
+          "rule": null,
+          "display": "Not stated"
+        },
+        "autopay": {
+          "required": null,
+          "feeUsd": null,
+          "rule": null
+        },
+        "averages": {
+          "kwh500": 12,
+          "kwh1000": 12,
+          "kwh2000": 12.1
+        },
+        "source": {
+          "label_id": "86bd2757d44f",
+          "efl_url": "https://api.gotrhythm.com/api/pricing/offers/latest-offers-efl/16245/?locale=en",
+          "pdf_date": "2026-12-22",
+          "label_source": "pdf",
+          "pages": {
+            "charges": 1,
+            "credits": 1,
+            "fees": 1,
+            "terms": 1
+          }
+        }
+      },
+      "deepStatus": "unverified",
+      "deepVerified": false,
+      "deepReasons": [
+        {
+          "code": "label_stale",
+          "label": "Fact sheet no longer matches the listing",
+          "detail": "The fact sheet no longer matches the current listing price."
+        }
+      ],
+      "deepValidation": {
+        "status": "unverified",
+        "reasons": [
+          {
+            "code": "label_stale",
+            "detail": "The fact sheet no longer matches the current listing price."
+          }
+        ],
+        "averages": [],
+        "secondRead": {
+          "method": "unavailable",
+          "status": "unavailable",
+          "mismatchedFields": [],
+          "detail": "The fact sheet no longer matches the current listing price."
+        },
+        "date": {
+          "labelDate": "2026-12-22",
+          "ageDays": null,
+          "current": false
+        },
+        "advertised": {
+          "price": 12,
+          "implied": null,
+          "labelValidation": null
+        }
+      },
+      "estimate": {
+        "kind": "unpriced",
+        "uncertain": true,
+        "note": null
+      },
+      "estimateBills": {
+        "500": null,
+        "600": null,
+        "700": null,
+        "800": null,
+        "900": null,
+        "1000": null,
+        "1100": null,
+        "1200": null,
+        "1300": null,
+        "1400": null,
+        "1500": null,
+        "1600": null,
+        "1700": null,
+        "1800": null,
+        "1900": null,
+        "2000": null
+      },
+      "householdBills": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "householdYear": null,
+      "hasCredit": true,
+      "creditKnown": false,
+      "noExitFee": false,
+      "exitFee": {
+        "model": "per_month",
+        "kind": "per_month",
+        "amountUsd": 20,
+        "perMonthUsd": 20,
+        "maxUsd": 240,
+        "display": "$20 for each month left (up to $240)",
+        "source": "label",
+        "rule": "An early termination fee in the amount of $20 (twenty dollars) for each whole month remaining in the contract term will be assessed. Customers switching or moving to a service location to Rhythm for the first time may cancel within the first thirty (30) days of switching to Rhythm without incurring an early termination fee."
+      }
+    },
+    {
       "planKey": "eb3fc75e65db",
       "rep": "CONSTELLATION NEWENERGY INC",
       "name": "Simple Switch 6",
@@ -216225,6 +215007,263 @@
         "display": "$100.00",
         "source": "label",
         "rule": "$100.00. Fee does not apply if Customer moves to another location and provides a forwarding address and, if required, reasonable evidence that the customer no longer occupies the location specified in the contract."
+      }
+    },
+    {
+      "planKey": "f8ffe85e0d17",
+      "rep": "Energy Texas",
+      "name": "No Bull 12",
+      "tduSlug": "oncor",
+      "fixed": true,
+      "tou": false,
+      "term": 12,
+      "renewable": 100,
+      "minUsage": false,
+      "prepaid": false,
+      "newCustomer": true,
+      "advertised1000": 11.9,
+      "energy": null,
+      "allIn": null,
+      "delivery": 6.97,
+      "deliveryMonthly": 4.06,
+      "delivery2027": 6.504,
+      "deliveryMonthly2027": 4.06,
+      "delivery2027Pre2027Fallback": false,
+      "delivery2027Effective": "2027-01-01",
+      "deliveryStated": null,
+      "deliverySource": "schedule",
+      "base": null,
+      "oneTimeFees": 0,
+      "dailyFees": 0,
+      "monthlyCredit": 0,
+      "credits": [],
+      "creditsListed": [],
+      "creditApplied": false,
+      "validation": "stale",
+      "labelValidation": "match_with_credit",
+      "labelMatch": "stale",
+      "disputed": false,
+      "dispute": null,
+      "priceCorrection": null,
+      "listingAdvertised1000": 11.9,
+      "priceChecked": false,
+      "labelAdvertised1000": 12,
+      "labelFailure": null,
+      "inferredTdu": false,
+      "labelDate": null,
+      "labelAgeDays": null,
+      "labelStale": false,
+      "factsUrl": "https://api.energytexas.com/api/pricing/offers/latest-offers-efl/12711/?locale=en",
+      "enrollUrl": "https://www.energytexas.com/?rcid=power-to-choose&utm_source=powertochoose&utm_content=ONCOR&utm_campaign=powertochoose&utm_medium=state-shopping&utm_term=NB12",
+      "feesCredits": "",
+      "bills": {
+        "500": null,
+        "600": null,
+        "700": null,
+        "800": null,
+        "900": null,
+        "1000": null,
+        "1100": null,
+        "1200": null,
+        "1300": null,
+        "1400": null,
+        "1500": null,
+        "1600": null,
+        "1700": null,
+        "1800": null,
+        "1900": null,
+        "2000": null
+      },
+      "standard": {
+        "schema_version": 1,
+        "energy": {
+          "centsPerKwh": 5.276,
+          "allInCentsPerKwh": null,
+          "parts": [
+            {
+              "label": "Energy Charge",
+              "amount": 5.276,
+              "unit": "cents_per_kwh"
+            }
+          ]
+        },
+        "baseMonthlyUsd": 0,
+        "delivery": {
+          "perKwhCents": 6.8673,
+          "monthlyUsd": 4.06,
+          "stated": true,
+          "inferred": false
+        },
+        "credits": [
+          {
+            "kind": "monthly",
+            "amountUsd": 5,
+            "thresholdKwh": null,
+            "thresholdStrict": false,
+            "frequency": "per_cycle",
+            "rule": "Auto Pay & Paperless Credit: $5.00 per month Oncor Delivery Charge: 6.8673¢ per kWh and $4.06 per month The Auto Pay and Paperless Communication Credit will not be applied to any billing cycle in which any of the following occur: (1) you opt out of (or otherwise cause to stop) Auto Pay or Paperless Communications,(2) you fail to maintain a valid email address on file, or (3) your most recent invoice becomes overdue due to Auto Pay failure resulting from either a lack of funds or incorrect payment information. You will remain eligible to receive the Auto Pay and Paperless Communication Credit even if you ask Energy Texas to send you a physical copy of your bill via regular mail, which you may do at any time by contacting Energy Texas's customer support team.",
+            "whenPaid": "Each billing cycle",
+            "cancels": null,
+            "page": 1,
+            "display": "$5 monthly discount each billing cycle"
+          }
+        ],
+        "fees": {
+          "oneTimeUsd": [],
+          "dailyPerDayUsd": [],
+          "enrollmentUsd": [],
+          "firstBillTiming": null
+        },
+        "timeOfUse": false,
+        "timeOfUseRule": null,
+        "timeOfUseAssumedSharePct": null,
+        "tiered": false,
+        "tierRule": null,
+        "termMonths": 12,
+        "termRule": "Contract Term 12 months",
+        "termSource": "label",
+        "rateType": "fixed",
+        "rateTypeRule": "Type of Product Fixed",
+        "rateTypeSource": "label",
+        "exitFee": {
+          "amountUsd": 20,
+          "rule": "An early termination fee in the amount of $20 (twenty dollars) for each whole month remaining in the contract term will be assessed. Customers switching or moving to a service location to Energy Texas for the first time may cancel within the first thirty (30) days of switching to Energy Texas without incurring an early termination fee.",
+          "source": "label",
+          "kind": "per_month",
+          "model": "per_month",
+          "perMonthUsd": 20,
+          "maxUsd": 240,
+          "termMonths": 12,
+          "display": "$20 for each month left (up to $240)"
+        },
+        "renewablePct": 100,
+        "renewableRule": "Renewable content 100% renewable",
+        "renewableSource": "label",
+        "prepaid": false,
+        "prepaidRule": null,
+        "deposit": {
+          "required": null,
+          "amountUsd": null,
+          "rule": null
+        },
+        "newCustomerOnly": true,
+        "newCustomerRule": null,
+        "minimumUsage": {
+          "flagged": false,
+          "thresholdKwh": null,
+          "thresholdInclusive": false,
+          "feeUsd": null,
+          "rule": null,
+          "display": "Not stated"
+        },
+        "autopay": {
+          "required": null,
+          "feeUsd": null,
+          "rule": null
+        },
+        "averages": {
+          "kwh500": 12,
+          "kwh1000": 12,
+          "kwh2000": 12.1
+        },
+        "source": {
+          "label_id": "8aef5dcab51a",
+          "efl_url": "https://api.energytexas.com/api/pricing/offers/latest-offers-efl/12711/?locale=en",
+          "pdf_date": "2026-12-22",
+          "label_source": "pdf",
+          "pages": {
+            "charges": 1,
+            "credits": 1,
+            "fees": 1,
+            "terms": 1
+          }
+        }
+      },
+      "deepStatus": "unverified",
+      "deepVerified": false,
+      "deepReasons": [
+        {
+          "code": "label_stale",
+          "label": "Fact sheet no longer matches the listing",
+          "detail": "The fact sheet no longer matches the current listing price."
+        }
+      ],
+      "deepValidation": {
+        "status": "unverified",
+        "reasons": [
+          {
+            "code": "label_stale",
+            "detail": "The fact sheet no longer matches the current listing price."
+          }
+        ],
+        "averages": [],
+        "secondRead": {
+          "method": "unavailable",
+          "status": "unavailable",
+          "mismatchedFields": [],
+          "detail": "The fact sheet no longer matches the current listing price."
+        },
+        "date": {
+          "labelDate": "2026-12-22",
+          "ageDays": null,
+          "current": false
+        },
+        "advertised": {
+          "price": 12,
+          "implied": null,
+          "labelValidation": null
+        }
+      },
+      "estimate": {
+        "kind": "unpriced",
+        "uncertain": true,
+        "note": null
+      },
+      "estimateBills": {
+        "500": null,
+        "600": null,
+        "700": null,
+        "800": null,
+        "900": null,
+        "1000": null,
+        "1100": null,
+        "1200": null,
+        "1300": null,
+        "1400": null,
+        "1500": null,
+        "1600": null,
+        "1700": null,
+        "1800": null,
+        "1900": null,
+        "2000": null
+      },
+      "householdBills": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "householdYear": null,
+      "hasCredit": true,
+      "creditKnown": false,
+      "noExitFee": false,
+      "exitFee": {
+        "model": "per_month",
+        "kind": "per_month",
+        "amountUsd": 20,
+        "perMonthUsd": 20,
+        "maxUsd": 240,
+        "display": "$20 for each month left (up to $240)",
+        "source": "label",
+        "rule": "An early termination fee in the amount of $20 (twenty dollars) for each whole month remaining in the contract term will be assessed. Customers switching or moving to a service location to Energy Texas for the first time may cancel within the first thirty (30) days of switching to Energy Texas without incurring an early termination fee."
       }
     },
     {
@@ -239519,10 +238558,10 @@
   "kwhPerSqftMonth": 0.63,
   "usageSource": "EIA Texas average month shape (August about 1.8× April); Texas Electricity Examiner home-size table (Dec 2026); 0.63 kWh per sq ft per month. Estimate only.",
   "validationReport": {
-    "total": 882,
-    "verified": 820,
+    "total": 879,
+    "verified": 809,
     "allIn": 10,
-    "failed": 52,
+    "failed": 60,
     "reasons": [
       {
         "code": "time_of_use",
@@ -239538,6 +238577,16 @@
         "code": "no_energy",
         "label": "No energy rate found",
         "count": 5
+      },
+      {
+        "code": "label_unreadable",
+        "label": "Fact sheet could not be read",
+        "count": 6
+      },
+      {
+        "code": "label_stale",
+        "label": "Fact sheet no longer matches the listing",
+        "count": 2
       }
     ],
     "secondRead": {
@@ -239559,11 +238608,11 @@
     }
   },
   "reconciliation": {
-    "feedOffers": 1815,
-    "sitePlans": 882,
-    "matchedOffers": 882,
-    "missingOffers": 933,
-    "explainedOffers": 933,
+    "feedOffers": 1747,
+    "sitePlans": 879,
+    "matchedOffers": 879,
+    "missingOffers": 868,
+    "explainedOffers": 868,
     "duplicateCollapsed": 0,
     "realGaps": 0,
     "rules": [
@@ -239585,7 +238634,7 @@
         "id": "not_english",
         "label": "Not English",
         "description": "A Spanish-language row for the same plan. The English row is the plan shown on the site.",
-        "count": 933,
+        "count": 868,
         "examples": [
           {
             "rep": "TRUE POWER",
@@ -239663,14 +238712,14 @@
     "counts": {
       "duplicate_other_tdu": 0,
       "not_residential": 0,
-      "not_english": 933,
+      "not_english": 868,
       "prepaid": 0,
       "tou_or_tiered": 0,
       "no_efl_label": 0,
       "dead_host": 0,
       "real_gap": 0
     },
-    "accountedFor": 1815,
+    "accountedFor": 1747,
     "unaccounted": 0
   }
 }
