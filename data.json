@@ -1582,7 +1582,7 @@
         "autopay": {
           "required": true,
           "feeUsd": null,
-          "rule": "See TOS for a full listing of fees, deposit policy, and other terms."
+          "rule": "This is a plan that requires enrollment in electronic document delivery and auto-payment."
         },
         "averages": {
           "kwh500": 12.5,
@@ -2333,10 +2333,10 @@
         "rateTypeSource": "label",
         "exitFee": {
           "amountUsd": 49,
-          "rule": null,
+          "rule": "Yes - $",
           "source": "listing",
           "kind": "flat",
-          "model": "unparsed",
+          "model": "flat",
           "perMonthUsd": null,
           "maxUsd": 49,
           "termMonths": 6,
@@ -2479,14 +2479,14 @@
       "creditKnown": true,
       "noExitFee": false,
       "exitFee": {
-        "model": "unparsed",
+        "model": "flat",
         "kind": "flat",
         "amountUsd": 49,
         "perMonthUsd": null,
         "maxUsd": 49,
         "display": "$49.00",
         "source": "listing",
-        "rule": null
+        "rule": "Yes - $"
       }
     },
     {
@@ -2606,8 +2606,8 @@
         "renewablePct": 37.2,
         "renewableRule": "Continued Renewable Content This product is 37.2% renewable.",
         "renewableSource": "label",
-        "prepaid": false,
-        "prepaidRule": null,
+        "prepaid": true,
+        "prepaidRule": "Disclosure Does the REP purchase excess distributed renewable NO",
         "deposit": {
           "required": null,
           "amountUsd": null,
@@ -3911,8 +3911,8 @@
         "renewablePct": 6,
         "renewableRule": "This product's renewable content: 6%",
         "renewableSource": "label",
-        "prepaid": true,
-        "prepaidRule": "or pay in",
+        "prepaid": false,
+        "prepaidRule": null,
         "deposit": {
           "required": null,
           "amountUsd": null,
@@ -4744,7 +4744,7 @@
         "autopay": {
           "required": true,
           "feeUsd": 5,
-          "rule": "This product requires that, for the entire term, you: (i) authorize Chariot Energy to make transactions against your stored payment method(s) on an automatic and recurring basis for amounts you owe to Chariot Energy (\"Auto-Pay\"); and (ii) you to consent to the receipt of bills, documents, and other communications, INCLUDING (WITHOUT LIMITATION) DISCONNECTION NOTICES, from Chariot Energy electronically (\"E-Bill\"). You will be charged a $5.00 Processing Fee for each billing period during which you are not enrolled in Auto-Pay and/or your bill payment is not an Auto-Pay payment."
+          "rule": "This product requires that, for the entire term, you: (i) authorize Chariot Energy to make transactions against your stored payment method(s) on an automatic and recurring basis for amounts you owe to Chariot Energy (\"Auto-Pay\"); and (ii) you to consent to the receipt of bills, documents, and other communications, INCLUDING (WITHOUT LIMITATION) DISCONNECTION NOTICES, from Chariot Energy electronically (\"E-Bill\")."
         },
         "averages": {
           "kwh500": 12.9,
@@ -4999,8 +4999,8 @@
         "renewablePct": 6,
         "renewableRule": "This product's renewable content: 6%",
         "renewableSource": "label",
-        "prepaid": true,
-        "prepaidRule": "or pay in",
+        "prepaid": false,
+        "prepaidRule": null,
         "deposit": {
           "required": null,
           "amountUsd": null,
@@ -5260,8 +5260,8 @@
         "renewablePct": 6,
         "renewableRule": "This product's renewable content: 6%",
         "renewableSource": "label",
-        "prepaid": true,
-        "prepaidRule": "or pay in",
+        "prepaid": false,
+        "prepaidRule": null,
         "deposit": {
           "required": null,
           "amountUsd": null,
@@ -6330,8 +6330,8 @@
         "renewablePct": 37.2,
         "renewableRule": "Continued Renewable Content This product is 37.2% renewable.",
         "renewableSource": "label",
-        "prepaid": false,
-        "prepaidRule": null,
+        "prepaid": true,
+        "prepaidRule": "Disclosure Does the REP purchase excess distributed renewable NO",
         "deposit": {
           "required": null,
           "amountUsd": null,
@@ -10309,8 +10309,8 @@
         "renewablePct": 6,
         "renewableRule": "This product's renewable content: 6%",
         "renewableSource": "label",
-        "prepaid": true,
-        "prepaidRule": "or pay in",
+        "prepaid": false,
+        "prepaidRule": null,
         "deposit": {
           "required": null,
           "amountUsd": null,
@@ -11130,7 +11130,7 @@
         "autopay": {
           "required": true,
           "feeUsd": 5,
-          "rule": "This product requires that, for the entire term, you: (i) authorize Chariot Energy to make transactions against your stored payment method(s) on an automatic and recurring basis for amounts you owe to Chariot Energy (\"Auto-Pay\"); and (ii) you to consent to the receipt of bills, documents, and other communications, INCLUDING (WITHOUT LIMITATION) DISCONNECTION NOTICES, from Chariot Energy electronically (\"E-Bill\"). You will be charged a $5.00 Processing Fee for each billing period during which you are not enrolled in Auto-Pay and/or your bill payment is not an Auto-Pay payment."
+          "rule": "This product requires that, for the entire term, you: (i) authorize Chariot Energy to make transactions against your stored payment method(s) on an automatic and recurring basis for amounts you owe to Chariot Energy (\"Auto-Pay\"); and (ii) you to consent to the receipt of bills, documents, and other communications, INCLUDING (WITHOUT LIMITATION) DISCONNECTION NOTICES, from Chariot Energy electronically (\"E-Bill\")."
         },
         "averages": {
           "kwh500": 13.8,
@@ -12444,8 +12444,8 @@
         "renewablePct": 37.2,
         "renewableRule": "Continued Renewable Content This product is 37.2% renewable.",
         "renewableSource": "label",
-        "prepaid": false,
-        "prepaidRule": null,
+        "prepaid": true,
+        "prepaidRule": "Disclosure Does the REP purchase excess distributed renewable NO",
         "deposit": {
           "required": null,
           "amountUsd": null,
@@ -14075,7 +14075,7 @@
         "autopay": {
           "required": true,
           "feeUsd": null,
-          "rule": "Some locations may be subject to a AEP Texas North Underground Facilities and Cost Recovery Charge authorized by your city that is not included in this price disclosure."
+          "rule": "Autopay required."
         },
         "averages": {
           "kwh500": 13.3,
@@ -15124,7 +15124,7 @@
         "autopay": {
           "required": true,
           "feeUsd": 5,
-          "rule": "This product requires that, for the entire term, you: (i) authorize Chariot Energy to make transactions against your stored payment method(s) on an automatic and recurring basis for amounts you owe to Chariot Energy (\"Auto-Pay\"); and (ii) you to consent to the receipt of bills, documents, and other communications, INCLUDING (WITHOUT LIMITATION) DISCONNECTION NOTICES, from Chariot Energy electronically (\"E-Bill\"). You will be charged a $5.00 Processing Fee for each billing period during which you are not enrolled in Auto-Pay and/or your bill payment is not an Auto-Pay payment."
+          "rule": "This product requires that, for the entire term, you: (i) authorize Chariot Energy to make transactions against your stored payment method(s) on an automatic and recurring basis for amounts you owe to Chariot Energy (\"Auto-Pay\"); and (ii) you to consent to the receipt of bills, documents, and other communications, INCLUDING (WITHOUT LIMITATION) DISCONNECTION NOTICES, from Chariot Energy electronically (\"E-Bill\")."
         },
         "averages": {
           "kwh500": 13.1,
@@ -16162,8 +16162,8 @@
         "renewablePct": 37.2,
         "renewableRule": "Continued Renewable Content This product is 37.2% renewable.",
         "renewableSource": "label",
-        "prepaid": false,
-        "prepaidRule": null,
+        "prepaid": true,
+        "prepaidRule": "Disclosure Does the REP purchase excess distributed renewable NO",
         "deposit": {
           "required": null,
           "amountUsd": null,
@@ -16974,8 +16974,8 @@
         "renewablePct": 6,
         "renewableRule": "This product's renewable content: 6%",
         "renewableSource": "label",
-        "prepaid": true,
-        "prepaidRule": "or pay in",
+        "prepaid": false,
+        "prepaidRule": null,
         "deposit": {
           "required": null,
           "amountUsd": null,
@@ -21276,7 +21276,7 @@
         "autopay": {
           "required": true,
           "feeUsd": null,
-          "rule": "Some locations may be subject to a Lubbock Power and Light Underground Facilities and Cost Recovery Charge authorized by your city that is not included in this price disclosure."
+          "rule": "Autopay required."
         },
         "averages": {
           "kwh500": 14.3,
@@ -21542,7 +21542,7 @@
         "autopay": {
           "required": true,
           "feeUsd": 5,
-          "rule": "This product requires that, for the entire term, you: (i) authorize Chariot Energy to make transactions against your stored payment method(s) on an automatic and recurring basis for amounts you owe to Chariot Energy (\"Auto-Pay\"); and (ii) you to consent to the receipt of bills, documents, and other communications, INCLUDING (WITHOUT LIMITATION) DISCONNECTION NOTICES, from Chariot Energy electronically (\"E-Bill\"). You will be charged a $5.00 Processing Fee for each billing period during which you are not enrolled in Auto-Pay and/or your bill payment is not an Auto-Pay payment."
+          "rule": "This product requires that, for the entire term, you: (i) authorize Chariot Energy to make transactions against your stored payment method(s) on an automatic and recurring basis for amounts you owe to Chariot Energy (\"Auto-Pay\"); and (ii) you to consent to the receipt of bills, documents, and other communications, INCLUDING (WITHOUT LIMITATION) DISCONNECTION NOTICES, from Chariot Energy electronically (\"E-Bill\")."
         },
         "averages": {
           "kwh500": 13.6,
@@ -22580,8 +22580,8 @@
         "renewablePct": 37.2,
         "renewableRule": "Continued Renewable Content This product is 37.2% renewable.",
         "renewableSource": "label",
-        "prepaid": false,
-        "prepaidRule": null,
+        "prepaid": true,
+        "prepaidRule": "Disclosure Does the REP purchase excess distributed renewable NO",
         "deposit": {
           "required": null,
           "amountUsd": null,
@@ -27145,7 +27145,7 @@
         "autopay": {
           "required": true,
           "feeUsd": 5,
-          "rule": "This product requires that, for the entire term, you: (i) authorize Chariot Energy to make transactions against your stored payment method(s) on an automatic and recurring basis for amounts you owe to Chariot Energy (\"Auto-Pay\"); and (ii) you to consent to the receipt of bills, documents, and other communications, INCLUDING (WITHOUT LIMITATION) DISCONNECTION NOTICES, from Chariot Energy electronically (\"E-Bill\"). You will be charged a $5.00 Processing Fee for each billing period during which you are not enrolled in Auto-Pay and/or your bill payment is not an Auto-Pay payment."
+          "rule": "This product requires that, for the entire term, you: (i) authorize Chariot Energy to make transactions against your stored payment method(s) on an automatic and recurring basis for amounts you owe to Chariot Energy (\"Auto-Pay\"); and (ii) you to consent to the receipt of bills, documents, and other communications, INCLUDING (WITHOUT LIMITATION) DISCONNECTION NOTICES, from Chariot Energy electronically (\"E-Bill\")."
         },
         "averages": {
           "kwh500": 13.3,
@@ -28995,8 +28995,8 @@
         "renewablePct": 6,
         "renewableRule": "This product's renewable content: 6%",
         "renewableSource": "label",
-        "prepaid": true,
-        "prepaidRule": "or pay in",
+        "prepaid": false,
+        "prepaidRule": null,
         "deposit": {
           "required": null,
           "amountUsd": null,
@@ -29276,7 +29276,7 @@
         "autopay": {
           "required": true,
           "feeUsd": null,
-          "rule": "Some locations may be subject to a AEP Texas Central Underground Facilities and Cost Recovery Charge authorized by your city that is not included in this price disclosure."
+          "rule": "Autopay required."
         },
         "averages": {
           "kwh500": 12.5,
@@ -30300,8 +30300,8 @@
         "renewablePct": 37.2,
         "renewableRule": "Continued Renewable Content This product is 37.2% renewable.",
         "renewableSource": "label",
-        "prepaid": false,
-        "prepaidRule": null,
+        "prepaid": true,
+        "prepaidRule": "Disclosure Does the REP purchase excess distributed renewable NO",
         "deposit": {
           "required": null,
           "amountUsd": null,
@@ -32740,9 +32740,9 @@
           "termMonths": null,
           "display": "$0 (no exit fee)"
         },
-        "renewablePct": 26,
-        "renewableRule": null,
-        "renewableSource": "listing",
+        "renewablePct": 20,
+        "renewableRule": "Renewable Content for this product: 20.0%",
+        "renewableSource": "label",
         "prepaid": true,
         "prepaidRule": "This is a pre-pay/pay as you go product.",
         "deposit": {
@@ -33578,8 +33578,8 @@
         "renewablePct": 37.2,
         "renewableRule": "Continued Renewable Content This product is 37.2% renewable.",
         "renewableSource": "label",
-        "prepaid": false,
-        "prepaidRule": null,
+        "prepaid": true,
+        "prepaidRule": "Disclosure Does the REP purchase excess distributed renewable NO",
         "deposit": {
           "required": null,
           "amountUsd": null,
@@ -34118,8 +34118,8 @@
         "renewablePct": 37.2,
         "renewableRule": "Continued Renewable Content This product is 37.2% renewable.",
         "renewableSource": "label",
-        "prepaid": false,
-        "prepaidRule": null,
+        "prepaid": true,
+        "prepaidRule": "Disclosure Does the REP purchase excess distributed renewable NO",
         "deposit": {
           "required": null,
           "amountUsd": null,
@@ -37908,8 +37908,8 @@
         "renewablePct": 6,
         "renewableRule": "This product's renewable content: 6%",
         "renewableSource": "label",
-        "prepaid": true,
-        "prepaidRule": "or pay in",
+        "prepaid": false,
+        "prepaidRule": null,
         "deposit": {
           "required": null,
           "amountUsd": null,
@@ -39518,8 +39518,8 @@
         "renewablePct": 37.2,
         "renewableRule": "Continued Renewable Content This product is 37.2% renewable.",
         "renewableSource": "label",
-        "prepaid": false,
-        "prepaidRule": null,
+        "prepaid": true,
+        "prepaidRule": "Disclosure Does the REP purchase excess distributed renewable NO",
         "deposit": {
           "required": null,
           "amountUsd": null,
@@ -42427,8 +42427,8 @@
         "renewablePct": 6,
         "renewableRule": "This product's renewable content: 6%",
         "renewableSource": "label",
-        "prepaid": true,
-        "prepaidRule": "or pay in",
+        "prepaid": false,
+        "prepaidRule": null,
         "deposit": {
           "required": null,
           "amountUsd": null,
@@ -44051,7 +44051,7 @@
         "autopay": {
           "required": true,
           "feeUsd": null,
-          "rule": "Assessment)."
+          "rule": "Autopay required."
         },
         "averages": {
           "kwh500": 13.7,
@@ -45623,8 +45623,8 @@
         "renewablePct": 6,
         "renewableRule": "This product's renewable content: 6%",
         "renewableSource": "label",
-        "prepaid": true,
-        "prepaidRule": "or pay in",
+        "prepaid": false,
+        "prepaidRule": null,
         "deposit": {
           "required": null,
           "amountUsd": null,
@@ -50393,8 +50393,8 @@
         "renewablePct": 37.2,
         "renewableRule": "Continued Renewable Content This product is 37.2% renewable.",
         "renewableSource": "label",
-        "prepaid": false,
-        "prepaidRule": null,
+        "prepaid": true,
+        "prepaidRule": "Disclosure Does the REP purchase excess distributed renewable NO",
         "deposit": {
           "required": null,
           "amountUsd": null,
@@ -50915,8 +50915,8 @@
         "renewablePct": 6,
         "renewableRule": "This product's renewable content: 6%",
         "renewableSource": "label",
-        "prepaid": true,
-        "prepaidRule": "or pay in",
+        "prepaid": false,
+        "prepaidRule": null,
         "deposit": {
           "required": null,
           "amountUsd": null,
@@ -54357,8 +54357,8 @@
         "renewablePct": 37.2,
         "renewableRule": "Continued Renewable Content This product is 37.2% renewable.",
         "renewableSource": "label",
-        "prepaid": false,
-        "prepaidRule": null,
+        "prepaid": true,
+        "prepaidRule": "Disclosure Does the REP purchase excess distributed renewable NO",
         "deposit": {
           "required": null,
           "amountUsd": null,
@@ -54618,8 +54618,8 @@
         "renewablePct": 37.2,
         "renewableRule": "Continued Renewable Content This product is 37.2% renewable.",
         "renewableSource": "label",
-        "prepaid": false,
-        "prepaidRule": null,
+        "prepaid": true,
+        "prepaidRule": "Disclosure Does the REP purchase excess distributed renewable NO",
         "deposit": {
           "required": null,
           "amountUsd": null,
@@ -54879,8 +54879,8 @@
         "renewablePct": 37.2,
         "renewableRule": "Continued Renewable Content This product is 37.2% renewable.",
         "renewableSource": "label",
-        "prepaid": false,
-        "prepaidRule": null,
+        "prepaid": true,
+        "prepaidRule": "Disclosure Does the REP purchase excess distributed renewable NO",
         "deposit": {
           "required": null,
           "amountUsd": null,
@@ -56726,9 +56726,9 @@
           "termMonths": null,
           "display": "$0 (no exit fee)"
         },
-        "renewablePct": 26,
-        "renewableRule": null,
-        "renewableSource": "listing",
+        "renewablePct": 20,
+        "renewableRule": "Renewable Content for this product: 20.0%",
+        "renewableSource": "label",
         "prepaid": true,
         "prepaidRule": "This is a pre-pay/pay as you go product.",
         "deposit": {
@@ -57021,7 +57021,7 @@
         "autopay": {
           "required": true,
           "feeUsd": null,
-          "rule": "Assessment)."
+          "rule": "Autopay required."
         },
         "averages": {
           "kwh500": 13.4,
@@ -57797,8 +57797,8 @@
         "renewablePct": 6,
         "renewableRule": "This product's renewable content: 6%",
         "renewableSource": "label",
-        "prepaid": true,
-        "prepaidRule": "or pay in",
+        "prepaid": false,
+        "prepaidRule": null,
         "deposit": {
           "required": null,
           "amountUsd": null,
@@ -58600,7 +58600,7 @@
         "autopay": {
           "required": true,
           "feeUsd": null,
-          "rule": "Some locations may be subject to a Lubbock Power and Light Underground Facilities and Cost Recovery Charge authorized by your city that is not included in this price disclosure."
+          "rule": "Autopay required."
         },
         "averages": {
           "kwh500": 13.8,
@@ -60713,7 +60713,7 @@
         "autopay": {
           "required": true,
           "feeUsd": null,
-          "rule": "Some locations may be subject to a Texas New Mexico Power Underground Facilities and Cost Recovery Charge authorized by your city that is not included in this price disclosure."
+          "rule": "Autopay required."
         },
         "averages": {
           "kwh500": 15.5,
@@ -61480,8 +61480,8 @@
         "renewablePct": 37.2,
         "renewableRule": "Continued Renewable Content This product is 37.2% renewable.",
         "renewableSource": "label",
-        "prepaid": false,
-        "prepaidRule": null,
+        "prepaid": true,
+        "prepaidRule": "Disclosure Does the REP purchase excess distributed renewable NO",
         "deposit": {
           "required": null,
           "amountUsd": null,
@@ -64187,10 +64187,10 @@
         "rateTypeSource": "label",
         "exitFee": {
           "amountUsd": 49,
-          "rule": null,
+          "rule": "Yes - $",
           "source": "listing",
           "kind": "flat",
-          "model": "unparsed",
+          "model": "flat",
           "perMonthUsd": null,
           "maxUsd": 49,
           "termMonths": 12,
@@ -64333,14 +64333,14 @@
       "creditKnown": true,
       "noExitFee": false,
       "exitFee": {
-        "model": "unparsed",
+        "model": "flat",
         "kind": "flat",
         "amountUsd": 49,
         "perMonthUsd": null,
         "maxUsd": 49,
         "display": "$49.00",
         "source": "listing",
-        "rule": null
+        "rule": "Yes - $"
       }
     },
     {
@@ -66315,8 +66315,8 @@
         "renewablePct": 37.2,
         "renewableRule": "Continued Renewable Content This product is 37.2% renewable.",
         "renewableSource": "label",
-        "prepaid": false,
-        "prepaidRule": null,
+        "prepaid": true,
+        "prepaidRule": "Disclosure Does the REP purchase excess distributed renewable NO",
         "deposit": {
           "required": null,
           "amountUsd": null,
@@ -71654,7 +71654,7 @@
         "autopay": {
           "required": true,
           "feeUsd": null,
-          "rule": "See TOS for a full listing of fees, deposit policy, and other terms."
+          "rule": "This is a plan that requires enrollment in electronic document delivery and auto-payment."
         },
         "averages": {
           "kwh500": 13,
@@ -71895,8 +71895,8 @@
         "renewablePct": 37.2,
         "renewableRule": "Continued Renewable Content This product is 37.2% renewable.",
         "renewableSource": "label",
-        "prepaid": false,
-        "prepaidRule": null,
+        "prepaid": true,
+        "prepaidRule": "Disclosure Does the REP purchase excess distributed renewable NO",
         "deposit": {
           "required": null,
           "amountUsd": null,
@@ -72156,8 +72156,8 @@
         "renewablePct": 6,
         "renewableRule": "This product's renewable content: 6%",
         "renewableSource": "label",
-        "prepaid": true,
-        "prepaidRule": "or pay in",
+        "prepaid": false,
+        "prepaidRule": null,
         "deposit": {
           "required": null,
           "amountUsd": null,
@@ -72442,7 +72442,7 @@
         "autopay": {
           "required": true,
           "feeUsd": 5,
-          "rule": "This product requires that, for the entire term, you: (i) authorize Chariot Energy to make transactions against your stored payment method(s) on an automatic and recurring basis for amounts you owe to Chariot Energy (\"Auto-Pay\"); and (ii) you to consent to the receipt of bills, documents, and other communications, INCLUDING (WITHOUT LIMITATION) DISCONNECTION NOTICES, from Chariot Energy electronically (\"E-Bill\"). You will be charged a $5.00 Processing Fee for each billing period during which you are not enrolled in Auto-Pay and/or your bill payment is not an Auto-Pay payment."
+          "rule": "This product requires that, for the entire term, you: (i) authorize Chariot Energy to make transactions against your stored payment method(s) on an automatic and recurring basis for amounts you owe to Chariot Energy (\"Auto-Pay\"); and (ii) you to consent to the receipt of bills, documents, and other communications, INCLUDING (WITHOUT LIMITATION) DISCONNECTION NOTICES, from Chariot Energy electronically (\"E-Bill\")."
         },
         "averages": {
           "kwh500": 12.9,
@@ -74030,8 +74030,8 @@
         "renewablePct": 37.2,
         "renewableRule": "Continued Renewable Content This product is 37.2% renewable.",
         "renewableSource": "label",
-        "prepaid": false,
-        "prepaidRule": null,
+        "prepaid": true,
+        "prepaidRule": "Disclosure Does the REP purchase excess distributed renewable NO",
         "deposit": {
           "required": null,
           "amountUsd": null,
@@ -74572,7 +74572,7 @@
         "autopay": {
           "required": true,
           "feeUsd": null,
-          "rule": "Some locations may be subject to a Lubbock Power and Light Underground Facilities and Cost Recovery Charge authorized by your city that is not included in this price disclosure."
+          "rule": "Autopay required."
         },
         "averages": {
           "kwh500": 13.4,
@@ -75074,8 +75074,8 @@
         "renewablePct": 37.2,
         "renewableRule": "Continued Renewable Content This product is 37.2% renewable.",
         "renewableSource": "label",
-        "prepaid": false,
-        "prepaidRule": null,
+        "prepaid": true,
+        "prepaidRule": "Disclosure Does the REP purchase excess distributed renewable NO",
         "deposit": {
           "required": null,
           "amountUsd": null,
@@ -75626,8 +75626,8 @@
         "renewablePct": 37.2,
         "renewableRule": "Continued Renewable Content This product is 37.2% renewable.",
         "renewableSource": "label",
-        "prepaid": false,
-        "prepaidRule": null,
+        "prepaid": true,
+        "prepaidRule": "Disclosure Does the REP purchase excess distributed renewable NO",
         "deposit": {
           "required": null,
           "amountUsd": null,
@@ -78590,8 +78590,8 @@
         "renewablePct": 6,
         "renewableRule": "This product's renewable content: 6%",
         "renewableSource": "label",
-        "prepaid": true,
-        "prepaidRule": "or pay in",
+        "prepaid": false,
+        "prepaidRule": null,
         "deposit": {
           "required": null,
           "amountUsd": null,
@@ -79398,8 +79398,8 @@
         "renewablePct": 37.2,
         "renewableRule": "Continued Renewable Content This product is 37.2% renewable.",
         "renewableSource": "label",
-        "prepaid": false,
-        "prepaidRule": null,
+        "prepaid": true,
+        "prepaidRule": "Disclosure Does the REP purchase excess distributed renewable NO",
         "deposit": {
           "required": null,
           "amountUsd": null,
@@ -82094,7 +82094,7 @@
         "autopay": {
           "required": true,
           "feeUsd": 5,
-          "rule": "This product requires that, for the entire term, you: (i) authorize Chariot Energy to make transactions against your stored payment method(s) on an automatic and recurring basis for amounts you owe to Chariot Energy (\"Auto-Pay\"); and (ii) you to consent to the receipt of bills, documents, and other communications, INCLUDING (WITHOUT LIMITATION) DISCONNECTION NOTICES, from Chariot Energy electronically (\"E-Bill\"). You will be charged a $5.00 Processing Fee for each billing period during which you are not enrolled in Auto-Pay and/or your bill payment is not an Auto-Pay payment."
+          "rule": "This product requires that, for the entire term, you: (i) authorize Chariot Energy to make transactions against your stored payment method(s) on an automatic and recurring basis for amounts you owe to Chariot Energy (\"Auto-Pay\"); and (ii) you to consent to the receipt of bills, documents, and other communications, INCLUDING (WITHOUT LIMITATION) DISCONNECTION NOTICES, from Chariot Energy electronically (\"E-Bill\")."
         },
         "averages": {
           "kwh500": 14.8,
@@ -87436,8 +87436,8 @@
         "renewablePct": 6,
         "renewableRule": "This product's renewable content: 6%",
         "renewableSource": "label",
-        "prepaid": true,
-        "prepaidRule": "or pay in",
+        "prepaid": false,
+        "prepaidRule": null,
         "deposit": {
           "required": null,
           "amountUsd": null,
@@ -88493,10 +88493,10 @@
         "rateTypeSource": "label",
         "exitFee": {
           "amountUsd": 49,
-          "rule": null,
+          "rule": "Yes - $",
           "source": "listing",
           "kind": "flat",
-          "model": "unparsed",
+          "model": "flat",
           "perMonthUsd": null,
           "maxUsd": 49,
           "termMonths": 6,
@@ -88639,14 +88639,14 @@
       "creditKnown": true,
       "noExitFee": false,
       "exitFee": {
-        "model": "unparsed",
+        "model": "flat",
         "kind": "flat",
         "amountUsd": 49,
         "perMonthUsd": null,
         "maxUsd": 49,
         "display": "$49.00",
         "source": "listing",
-        "rule": null
+        "rule": "Yes - $"
       }
     },
     {
@@ -89047,7 +89047,7 @@
         "autopay": {
           "required": true,
           "feeUsd": null,
-          "rule": "Some locations may be subject to a AEP Texas North Underground Facilities and Cost Recovery Charge authorized by your city that is not included in this price disclosure."
+          "rule": "Autopay required."
         },
         "averages": {
           "kwh500": 13.9,
@@ -91745,8 +91745,8 @@
         "renewablePct": 37.2,
         "renewableRule": "Continued Renewable Content This product is 37.2% renewable.",
         "renewableSource": "label",
-        "prepaid": false,
-        "prepaidRule": null,
+        "prepaid": true,
+        "prepaidRule": "Disclosure Does the REP purchase excess distributed renewable NO",
         "deposit": {
           "required": null,
           "amountUsd": null,
@@ -92516,10 +92516,10 @@
         "rateTypeSource": "label",
         "exitFee": {
           "amountUsd": 49,
-          "rule": null,
+          "rule": "Yes - $",
           "source": "listing",
           "kind": "flat",
-          "model": "unparsed",
+          "model": "flat",
           "perMonthUsd": null,
           "maxUsd": 49,
           "termMonths": 6,
@@ -92662,14 +92662,14 @@
       "creditKnown": true,
       "noExitFee": false,
       "exitFee": {
-        "model": "unparsed",
+        "model": "flat",
         "kind": "flat",
         "amountUsd": 49,
         "perMonthUsd": null,
         "maxUsd": 49,
         "display": "$49.00",
         "source": "listing",
-        "rule": null
+        "rule": "Yes - $"
       }
     },
     {
@@ -92777,10 +92777,10 @@
         "rateTypeSource": "label",
         "exitFee": {
           "amountUsd": 49,
-          "rule": null,
+          "rule": "Yes - $",
           "source": "listing",
           "kind": "flat",
-          "model": "unparsed",
+          "model": "flat",
           "perMonthUsd": null,
           "maxUsd": 49,
           "termMonths": 12,
@@ -92923,14 +92923,14 @@
       "creditKnown": true,
       "noExitFee": false,
       "exitFee": {
-        "model": "unparsed",
+        "model": "flat",
         "kind": "flat",
         "amountUsd": 49,
         "perMonthUsd": null,
         "maxUsd": 49,
         "display": "$49.00",
         "source": "listing",
-        "rule": null
+        "rule": "Yes - $"
       }
     },
     {
@@ -94119,8 +94119,8 @@
         "renewablePct": 37.2,
         "renewableRule": "Continued Renewable Content This product is 37.2% renewable.",
         "renewableSource": "label",
-        "prepaid": false,
-        "prepaidRule": null,
+        "prepaid": true,
+        "prepaidRule": "Disclosure Does the REP purchase excess distributed renewable NO",
         "deposit": {
           "required": null,
           "amountUsd": null,
@@ -94935,7 +94935,7 @@
         "autopay": {
           "required": true,
           "feeUsd": null,
-          "rule": "Assessment)."
+          "rule": "Autopay required."
         },
         "averages": {
           "kwh500": 13.2,
@@ -100162,8 +100162,8 @@
         "renewablePct": 6,
         "renewableRule": "This product's renewable content: 6%",
         "renewableSource": "label",
-        "prepaid": true,
-        "prepaidRule": "or pay in",
+        "prepaid": false,
+        "prepaidRule": null,
         "deposit": {
           "required": null,
           "amountUsd": null,
@@ -100709,7 +100709,7 @@
         "autopay": {
           "required": true,
           "feeUsd": 5,
-          "rule": "This product requires that, for the entire term, you: (i) authorize Chariot Energy to make transactions against your stored payment method(s) on an automatic and recurring basis for amounts you owe to Chariot Energy (\"Auto-Pay\"); and (ii) you to consent to the receipt of bills, documents, and other communications, INCLUDING (WITHOUT LIMITATION) DISCONNECTION NOTICES, from Chariot Energy electronically (\"E-Bill\"). You will be charged a $5.00 Processing Fee for each billing period during which you are not enrolled in Auto-Pay and/or your bill payment is not an Auto-Pay payment."
+          "rule": "This product requires that, for the entire term, you: (i) authorize Chariot Energy to make transactions against your stored payment method(s) on an automatic and recurring basis for amounts you owe to Chariot Energy (\"Auto-Pay\"); and (ii) you to consent to the receipt of bills, documents, and other communications, INCLUDING (WITHOUT LIMITATION) DISCONNECTION NOTICES, from Chariot Energy electronically (\"E-Bill\")."
         },
         "averages": {
           "kwh500": 12.4,
@@ -101225,8 +101225,8 @@
         "renewablePct": 37.2,
         "renewableRule": "Continued Renewable Content This product is 37.2% renewable.",
         "renewableSource": "label",
-        "prepaid": false,
-        "prepaidRule": null,
+        "prepaid": true,
+        "prepaidRule": "Disclosure Does the REP purchase excess distributed renewable NO",
         "deposit": {
           "required": null,
           "amountUsd": null,
@@ -106328,7 +106328,7 @@
         "autopay": {
           "required": true,
           "feeUsd": null,
-          "rule": "Some locations may be subject to a AEP Texas North Underground Facilities and Cost Recovery Charge authorized by your city that is not included in this price disclosure."
+          "rule": "Autopay required."
         },
         "averages": {
           "kwh500": 13.6,
@@ -107091,8 +107091,8 @@
         "renewablePct": 37.2,
         "renewableRule": "Continued Renewable Content This product is 37.2% renewable.",
         "renewableSource": "label",
-        "prepaid": false,
-        "prepaidRule": null,
+        "prepaid": true,
+        "prepaidRule": "Disclosure Does the REP purchase excess distributed renewable NO",
         "deposit": {
           "required": null,
           "amountUsd": null,
@@ -107377,8 +107377,8 @@
         "renewablePct": 37.2,
         "renewableRule": "Continued Renewable Content This product is 37.2% renewable.",
         "renewableSource": "label",
-        "prepaid": false,
-        "prepaidRule": null,
+        "prepaid": true,
+        "prepaidRule": "Disclosure Does the REP purchase excess distributed renewable NO",
         "deposit": {
           "required": null,
           "amountUsd": null,
@@ -107899,8 +107899,8 @@
         "renewablePct": 37.2,
         "renewableRule": "Continued Renewable Content This product is 37.2% renewable.",
         "renewableSource": "label",
-        "prepaid": false,
-        "prepaidRule": null,
+        "prepaid": true,
+        "prepaidRule": "Disclosure Does the REP purchase excess distributed renewable NO",
         "deposit": {
           "required": null,
           "amountUsd": null,
@@ -110534,8 +110534,8 @@
         "renewablePct": 37.2,
         "renewableRule": "Continued Renewable Content This product is 37.2% renewable.",
         "renewableSource": "label",
-        "prepaid": false,
-        "prepaidRule": null,
+        "prepaid": true,
+        "prepaidRule": "Disclosure Does the REP purchase excess distributed renewable NO",
         "deposit": {
           "required": null,
           "amountUsd": null,
@@ -112703,8 +112703,8 @@
         "renewablePct": 6,
         "renewableRule": "This product's renewable content: 6%",
         "renewableSource": "label",
-        "prepaid": true,
-        "prepaidRule": "or pay in",
+        "prepaid": false,
+        "prepaidRule": null,
         "deposit": {
           "required": null,
           "amountUsd": null,
@@ -113760,8 +113760,8 @@
         "renewablePct": 6,
         "renewableRule": "This product's renewable content: 6%",
         "renewableSource": "label",
-        "prepaid": true,
-        "prepaidRule": "or pay in",
+        "prepaid": false,
+        "prepaidRule": null,
         "deposit": {
           "required": null,
           "amountUsd": null,
@@ -116729,8 +116729,8 @@
         "renewablePct": 37.2,
         "renewableRule": "Continued Renewable Content This product is 37.2% renewable.",
         "renewableSource": "label",
-        "prepaid": false,
-        "prepaidRule": null,
+        "prepaid": true,
+        "prepaidRule": "Disclosure Does the REP purchase excess distributed renewable NO",
         "deposit": {
           "required": null,
           "amountUsd": null,
@@ -118316,9 +118316,9 @@
           "termMonths": null,
           "display": "$0 (no exit fee)"
         },
-        "renewablePct": 26,
-        "renewableRule": null,
-        "renewableSource": "listing",
+        "renewablePct": 20,
+        "renewableRule": "Renewable Content for this product: 20.0%",
+        "renewableSource": "label",
         "prepaid": true,
         "prepaidRule": "This is a pre-pay/pay as you go product.",
         "deposit": {
@@ -119651,8 +119651,8 @@
         "renewablePct": 37.2,
         "renewableRule": "Continued Renewable Content This product is 37.2% renewable.",
         "renewableSource": "label",
-        "prepaid": false,
-        "prepaidRule": null,
+        "prepaid": true,
+        "prepaidRule": "Disclosure Does the REP purchase excess distributed renewable NO",
         "deposit": {
           "required": null,
           "amountUsd": null,
@@ -124450,9 +124450,9 @@
           "termMonths": null,
           "display": "$0 (no exit fee)"
         },
-        "renewablePct": 26,
-        "renewableRule": null,
-        "renewableSource": "listing",
+        "renewablePct": 20,
+        "renewableRule": "Renewable Content for this product: 20.0%",
+        "renewableSource": "label",
         "prepaid": true,
         "prepaidRule": "This is a pre-pay/pay as you go product.",
         "deposit": {
@@ -126863,7 +126863,7 @@
         "autopay": {
           "required": true,
           "feeUsd": 5,
-          "rule": "This product requires that, for the entire term, you: (i) authorize Chariot Energy to make transactions against your stored payment method(s) on an automatic and recurring basis for amounts you owe to Chariot Energy (\"Auto-Pay\"); and (ii) you to consent to the receipt of bills, documents, and other communications, INCLUDING (WITHOUT LIMITATION) DISCONNECTION NOTICES, from Chariot Energy electronically (\"E-Bill\"). You will be charged a $5.00 Processing Fee for each billing period during which you are not enrolled in Auto-Pay and/or your bill payment is not an Auto-Pay payment."
+          "rule": "This product requires that, for the entire term, you: (i) authorize Chariot Energy to make transactions against your stored payment method(s) on an automatic and recurring basis for amounts you owe to Chariot Energy (\"Auto-Pay\"); and (ii) you to consent to the receipt of bills, documents, and other communications, INCLUDING (WITHOUT LIMITATION) DISCONNECTION NOTICES, from Chariot Energy electronically (\"E-Bill\")."
         },
         "averages": {
           "kwh500": 13.6,
@@ -128735,8 +128735,8 @@
         "renewablePct": 37.2,
         "renewableRule": "Continued Renewable Content This product is 37.2% renewable.",
         "renewableSource": "label",
-        "prepaid": false,
-        "prepaidRule": null,
+        "prepaid": true,
+        "prepaidRule": "Disclosure Does the REP purchase excess distributed renewable NO",
         "deposit": {
           "required": null,
           "amountUsd": null,
@@ -130826,10 +130826,10 @@
         "rateTypeSource": "label",
         "exitFee": {
           "amountUsd": 49,
-          "rule": null,
+          "rule": "Yes - $",
           "source": "listing",
           "kind": "flat",
-          "model": "unparsed",
+          "model": "flat",
           "perMonthUsd": null,
           "maxUsd": 49,
           "termMonths": 6,
@@ -130972,14 +130972,14 @@
       "creditKnown": true,
       "noExitFee": false,
       "exitFee": {
-        "model": "unparsed",
+        "model": "flat",
         "kind": "flat",
         "amountUsd": 49,
         "perMonthUsd": null,
         "maxUsd": 49,
         "display": "$49.00",
         "source": "listing",
-        "rule": null
+        "rule": "Yes - $"
       }
     },
     {
@@ -132941,8 +132941,8 @@
         "renewablePct": 6,
         "renewableRule": "This product's renewable content: 6%",
         "renewableSource": "label",
-        "prepaid": true,
-        "prepaidRule": "or pay in",
+        "prepaid": false,
+        "prepaidRule": null,
         "deposit": {
           "required": null,
           "amountUsd": null,
@@ -139315,8 +139315,8 @@
         "renewablePct": 37.2,
         "renewableRule": "Continued Renewable Content This product is 37.2% renewable.",
         "renewableSource": "label",
-        "prepaid": false,
-        "prepaidRule": null,
+        "prepaid": true,
+        "prepaidRule": "Disclosure Does the REP purchase excess distributed renewable NO",
         "deposit": {
           "required": null,
           "amountUsd": null,
@@ -140653,7 +140653,7 @@
         "autopay": {
           "required": true,
           "feeUsd": null,
-          "rule": "See TOS for a full listing of fees, deposit policy, and other terms."
+          "rule": "This is a plan that requires enrollment in electronic document delivery and auto-payment."
         },
         "averages": {
           "kwh500": 13.2,
@@ -142517,7 +142517,7 @@
         "autopay": {
           "required": true,
           "feeUsd": 5,
-          "rule": "This product requires that, for the entire term, you: (i) authorize Chariot Energy to make transactions against your stored payment method(s) on an automatic and recurring basis for amounts you owe to Chariot Energy (\"Auto-Pay\"); and (ii) you to consent to the receipt of bills, documents, and other communications, INCLUDING (WITHOUT LIMITATION) DISCONNECTION NOTICES, from Chariot Energy electronically (\"E-Bill\"). You will be charged a $5.00 Processing Fee for each billing period during which you are not enrolled in Auto-Pay and/or your bill payment is not an Auto-Pay payment."
+          "rule": "This product requires that, for the entire term, you: (i) authorize Chariot Energy to make transactions against your stored payment method(s) on an automatic and recurring basis for amounts you owe to Chariot Energy (\"Auto-Pay\"); and (ii) you to consent to the receipt of bills, documents, and other communications, INCLUDING (WITHOUT LIMITATION) DISCONNECTION NOTICES, from Chariot Energy electronically (\"E-Bill\")."
         },
         "averages": {
           "kwh500": 13,
@@ -144645,7 +144645,7 @@
         "autopay": {
           "required": true,
           "feeUsd": null,
-          "rule": "Assessment)."
+          "rule": "Autopay required."
         },
         "averages": {
           "kwh500": 14.1,
@@ -145401,9 +145401,9 @@
           "termMonths": null,
           "display": "$0 (no exit fee)"
         },
-        "renewablePct": 26,
-        "renewableRule": null,
-        "renewableSource": "listing",
+        "renewablePct": 20,
+        "renewableRule": "Renewable Content for this product: 20.0%",
+        "renewableSource": "label",
         "prepaid": true,
         "prepaidRule": "This is a pre-pay/pay as you go product.",
         "deposit": {
@@ -146218,7 +146218,7 @@
         "autopay": {
           "required": true,
           "feeUsd": null,
-          "rule": "Assessment)."
+          "rule": "Autopay required."
         },
         "averages": {
           "kwh500": 13.9,
@@ -146743,8 +146743,8 @@
         "renewablePct": 37.2,
         "renewableRule": "Continued Renewable Content This product is 37.2% renewable.",
         "renewableSource": "label",
-        "prepaid": false,
-        "prepaidRule": null,
+        "prepaid": true,
+        "prepaidRule": "Disclosure Does the REP purchase excess distributed renewable NO",
         "deposit": {
           "required": null,
           "amountUsd": null,
@@ -148062,8 +148062,8 @@
         "renewablePct": 6,
         "renewableRule": "This product's renewable content: 6%",
         "renewableSource": "label",
-        "prepaid": true,
-        "prepaidRule": "or pay in",
+        "prepaid": false,
+        "prepaidRule": null,
         "deposit": {
           "required": null,
           "amountUsd": null,
@@ -153955,8 +153955,8 @@
         "renewablePct": 37.2,
         "renewableRule": "Continued Renewable Content This product is 37.2% renewable.",
         "renewableSource": "label",
-        "prepaid": false,
-        "prepaidRule": null,
+        "prepaid": true,
+        "prepaidRule": "Disclosure Does the REP purchase excess distributed renewable NO",
         "deposit": {
           "required": null,
           "amountUsd": null,
@@ -154516,7 +154516,7 @@
         "autopay": {
           "required": true,
           "feeUsd": 5,
-          "rule": "This product requires that, for the entire term, you: (i) authorize Chariot Energy to make transactions against your stored payment method(s) on an automatic and recurring basis for amounts you owe to Chariot Energy (\"Auto-Pay\"); and (ii) you to consent to the receipt of bills, documents, and other communications, INCLUDING (WITHOUT LIMITATION) DISCONNECTION NOTICES, from Chariot Energy electronically (\"E-Bill\"). You will be charged a $5.00 Processing Fee for each billing period during which you are not enrolled in Auto-Pay and/or your bill payment is not an Auto-Pay payment."
+          "rule": "This product requires that, for the entire term, you: (i) authorize Chariot Energy to make transactions against your stored payment method(s) on an automatic and recurring basis for amounts you owe to Chariot Energy (\"Auto-Pay\"); and (ii) you to consent to the receipt of bills, documents, and other communications, INCLUDING (WITHOUT LIMITATION) DISCONNECTION NOTICES, from Chariot Energy electronically (\"E-Bill\")."
         },
         "averages": {
           "kwh500": 14.4,
@@ -156078,8 +156078,8 @@
         "renewablePct": 6,
         "renewableRule": "This product's renewable content: 6%",
         "renewableSource": "label",
-        "prepaid": true,
-        "prepaidRule": "or pay in",
+        "prepaid": false,
+        "prepaidRule": null,
         "deposit": {
           "required": null,
           "amountUsd": null,
@@ -156339,8 +156339,8 @@
         "renewablePct": 6,
         "renewableRule": "This product's renewable content: 6%",
         "renewableSource": "label",
-        "prepaid": true,
-        "prepaidRule": "or pay in",
+        "prepaid": false,
+        "prepaidRule": null,
         "deposit": {
           "required": null,
           "amountUsd": null,
@@ -157707,7 +157707,7 @@
         "autopay": {
           "required": true,
           "feeUsd": null,
-          "rule": "Some locations may be subject to a Texas New Mexico Power Underground Facilities and Cost Recovery Charge authorized by your city that is not included in this price disclosure."
+          "rule": "Autopay required."
         },
         "averages": {
           "kwh500": 15,
@@ -157948,8 +157948,8 @@
         "renewablePct": 37.2,
         "renewableRule": "Continued Renewable Content This product is 37.2% renewable.",
         "renewableSource": "label",
-        "prepaid": false,
-        "prepaidRule": null,
+        "prepaid": true,
+        "prepaidRule": "Disclosure Does the REP purchase excess distributed renewable NO",
         "deposit": {
           "required": null,
           "amountUsd": null,
@@ -158520,7 +158520,7 @@
         "autopay": {
           "required": true,
           "feeUsd": 5,
-          "rule": "This product requires that, for the entire term, you: (i) authorize Chariot Energy to make transactions against your stored payment method(s) on an automatic and recurring basis for amounts you owe to Chariot Energy (\"Auto-Pay\"); and (ii) you to consent to the receipt of bills, documents, and other communications, INCLUDING (WITHOUT LIMITATION) DISCONNECTION NOTICES, from Chariot Energy electronically (\"E-Bill\"). You will be charged a $5.00 Processing Fee for each billing period during which you are not enrolled in Auto-Pay and/or your bill payment is not an Auto-Pay payment."
+          "rule": "This product requires that, for the entire term, you: (i) authorize Chariot Energy to make transactions against your stored payment method(s) on an automatic and recurring basis for amounts you owe to Chariot Energy (\"Auto-Pay\"); and (ii) you to consent to the receipt of bills, documents, and other communications, INCLUDING (WITHOUT LIMITATION) DISCONNECTION NOTICES, from Chariot Energy electronically (\"E-Bill\")."
         },
         "averages": {
           "kwh500": 13.3,
@@ -159301,8 +159301,8 @@
         "renewablePct": 37.2,
         "renewableRule": "Continued Renewable Content This product is 37.2% renewable.",
         "renewableSource": "label",
-        "prepaid": false,
-        "prepaidRule": null,
+        "prepaid": true,
+        "prepaidRule": "Disclosure Does the REP purchase excess distributed renewable NO",
         "deposit": {
           "required": null,
           "amountUsd": null,
@@ -161944,7 +161944,7 @@
         "autopay": {
           "required": true,
           "feeUsd": null,
-          "rule": "Some locations may be subject to a Texas New Mexico Power Underground Facilities and Cost Recovery Charge authorized by your city that is not included in this price disclosure."
+          "rule": "Autopay required."
         },
         "averages": {
           "kwh500": 15.8,
@@ -162173,10 +162173,10 @@
         "rateTypeSource": "label",
         "exitFee": {
           "amountUsd": 49,
-          "rule": null,
+          "rule": "Yes - $",
           "source": "listing",
           "kind": "flat",
-          "model": "unparsed",
+          "model": "flat",
           "perMonthUsd": null,
           "maxUsd": 49,
           "termMonths": 6,
@@ -162319,14 +162319,14 @@
       "creditKnown": true,
       "noExitFee": false,
       "exitFee": {
-        "model": "unparsed",
+        "model": "flat",
         "kind": "flat",
         "amountUsd": 49,
         "perMonthUsd": null,
         "maxUsd": 49,
         "display": "$49.00",
         "source": "listing",
-        "rule": null
+        "rule": "Yes - $"
       }
     },
     {
@@ -162466,7 +162466,7 @@
         "autopay": {
           "required": true,
           "feeUsd": null,
-          "rule": "Assessment)."
+          "rule": "Autopay required."
         },
         "averages": {
           "kwh500": 13.7,
@@ -164313,7 +164313,7 @@
         "autopay": {
           "required": true,
           "feeUsd": 5,
-          "rule": "This product requires that, for the entire term, you: (i) authorize Chariot Energy to make transactions against your stored payment method(s) on an automatic and recurring basis for amounts you owe to Chariot Energy (\"Auto-Pay\"); and (ii) you to consent to the receipt of bills, documents, and other communications, INCLUDING (WITHOUT LIMITATION) DISCONNECTION NOTICES, from Chariot Energy electronically (\"E-Bill\"). You will be charged a $5.00 Processing Fee for each billing period during which you are not enrolled in Auto-Pay and/or your bill payment is not an Auto-Pay payment."
+          "rule": "This product requires that, for the entire term, you: (i) authorize Chariot Energy to make transactions against your stored payment method(s) on an automatic and recurring basis for amounts you owe to Chariot Energy (\"Auto-Pay\"); and (ii) you to consent to the receipt of bills, documents, and other communications, INCLUDING (WITHOUT LIMITATION) DISCONNECTION NOTICES, from Chariot Energy electronically (\"E-Bill\")."
         },
         "averages": {
           "kwh500": 11.7,
@@ -165612,8 +165612,8 @@
         "renewablePct": 6,
         "renewableRule": "This product's renewable content: 6%",
         "renewableSource": "label",
-        "prepaid": true,
-        "prepaidRule": "or pay in",
+        "prepaid": false,
+        "prepaidRule": null,
         "deposit": {
           "required": null,
           "amountUsd": null,
@@ -165873,8 +165873,8 @@
         "renewablePct": 37.2,
         "renewableRule": "Continued Renewable Content This product is 37.2% renewable.",
         "renewableSource": "label",
-        "prepaid": false,
-        "prepaidRule": null,
+        "prepaid": true,
+        "prepaidRule": "Disclosure Does the REP purchase excess distributed renewable NO",
         "deposit": {
           "required": null,
           "amountUsd": null,
@@ -173377,7 +173377,7 @@
         "autopay": {
           "required": true,
           "feeUsd": 5,
-          "rule": "This product requires that, for the entire term, you: (i) authorize Chariot Energy to make transactions against your stored payment method(s) on an automatic and recurring basis for amounts you owe to Chariot Energy (\"Auto-Pay\"); and (ii) you to consent to the receipt of bills, documents, and other communications, INCLUDING (WITHOUT LIMITATION) DISCONNECTION NOTICES, from Chariot Energy electronically (\"E-Bill\"). You will be charged a $5.00 Processing Fee for each billing period during which you are not enrolled in Auto-Pay and/or your bill payment is not an Auto-Pay payment."
+          "rule": "This product requires that, for the entire term, you: (i) authorize Chariot Energy to make transactions against your stored payment method(s) on an automatic and recurring basis for amounts you owe to Chariot Energy (\"Auto-Pay\"); and (ii) you to consent to the receipt of bills, documents, and other communications, INCLUDING (WITHOUT LIMITATION) DISCONNECTION NOTICES, from Chariot Energy electronically (\"E-Bill\")."
         },
         "averages": {
           "kwh500": 16.4,
@@ -177340,10 +177340,10 @@
         "rateTypeSource": "label",
         "exitFee": {
           "amountUsd": 49,
-          "rule": null,
+          "rule": "Yes - $",
           "source": "listing",
           "kind": "flat",
-          "model": "unparsed",
+          "model": "flat",
           "perMonthUsd": null,
           "maxUsd": 49,
           "termMonths": 12,
@@ -177486,14 +177486,14 @@
       "creditKnown": true,
       "noExitFee": false,
       "exitFee": {
-        "model": "unparsed",
+        "model": "flat",
         "kind": "flat",
         "amountUsd": 49,
         "perMonthUsd": null,
         "maxUsd": 49,
         "display": "$49.00",
         "source": "listing",
-        "rule": null
+        "rule": "Yes - $"
       }
     },
     {
@@ -177894,7 +177894,7 @@
         "autopay": {
           "required": true,
           "feeUsd": null,
-          "rule": "Some locations may be subject to a AEP Texas Central Underground Facilities and Cost Recovery Charge authorized by your city that is not included in this price disclosure."
+          "rule": "Autopay required."
         },
         "averages": {
           "kwh500": 12.7,
@@ -182387,8 +182387,8 @@
         "renewablePct": 6,
         "renewableRule": "This product's renewable content: 6%",
         "renewableSource": "label",
-        "prepaid": true,
-        "prepaidRule": "or pay in",
+        "prepaid": false,
+        "prepaidRule": null,
         "deposit": {
           "required": null,
           "amountUsd": null,
@@ -183991,7 +183991,7 @@
         "autopay": {
           "required": true,
           "feeUsd": 5,
-          "rule": "This product requires that, for the entire term, you: (i) authorize Chariot Energy to make transactions against your stored payment method(s) on an automatic and recurring basis for amounts you owe to Chariot Energy (\"Auto-Pay\"); and (ii) you to consent to the receipt of bills, documents, and other communications, INCLUDING (WITHOUT LIMITATION) DISCONNECTION NOTICES, from Chariot Energy electronically (\"E-Bill\"). You will be charged a $5.00 Processing Fee for each billing period during which you are not enrolled in Auto-Pay and/or your bill payment is not an Auto-Pay payment."
+          "rule": "This product requires that, for the entire term, you: (i) authorize Chariot Energy to make transactions against your stored payment method(s) on an automatic and recurring basis for amounts you owe to Chariot Energy (\"Auto-Pay\"); and (ii) you to consent to the receipt of bills, documents, and other communications, INCLUDING (WITHOUT LIMITATION) DISCONNECTION NOTICES, from Chariot Energy electronically (\"E-Bill\")."
         },
         "averages": {
           "kwh500": 12.5,
@@ -185290,8 +185290,8 @@
         "renewablePct": 6,
         "renewableRule": "This product's renewable content: 6%",
         "renewableSource": "label",
-        "prepaid": true,
-        "prepaidRule": "or pay in",
+        "prepaid": false,
+        "prepaidRule": null,
         "deposit": {
           "required": null,
           "amountUsd": null,
@@ -189530,8 +189530,8 @@
         "renewablePct": 6,
         "renewableRule": "This product's renewable content: 6%",
         "renewableSource": "label",
-        "prepaid": true,
-        "prepaidRule": "or pay in",
+        "prepaid": false,
+        "prepaidRule": null,
         "deposit": {
           "required": null,
           "amountUsd": null,
@@ -192048,7 +192048,7 @@
         "autopay": {
           "required": true,
           "feeUsd": 5,
-          "rule": "This product requires that, for the entire term, you: (i) authorize Chariot Energy to make transactions against your stored payment method(s) on an automatic and recurring basis for amounts you owe to Chariot Energy (\"Auto-Pay\"); and (ii) you to consent to the receipt of bills, documents, and other communications, INCLUDING (WITHOUT LIMITATION) DISCONNECTION NOTICES, from Chariot Energy electronically (\"E-Bill\"). You will be charged a $5.00 Processing Fee for each billing period during which you are not enrolled in Auto-Pay and/or your bill payment is not an Auto-Pay payment."
+          "rule": "This product requires that, for the entire term, you: (i) authorize Chariot Energy to make transactions against your stored payment method(s) on an automatic and recurring basis for amounts you owe to Chariot Energy (\"Auto-Pay\"); and (ii) you to consent to the receipt of bills, documents, and other communications, INCLUDING (WITHOUT LIMITATION) DISCONNECTION NOTICES, from Chariot Energy electronically (\"E-Bill\")."
         },
         "averages": {
           "kwh500": 13.7,
@@ -193385,8 +193385,8 @@
         "renewablePct": 6,
         "renewableRule": "This product's renewable content: 6%",
         "renewableSource": "label",
-        "prepaid": true,
-        "prepaidRule": "or pay in",
+        "prepaid": false,
+        "prepaidRule": null,
         "deposit": {
           "required": null,
           "amountUsd": null,
@@ -196828,7 +196828,7 @@
         "autopay": {
           "required": true,
           "feeUsd": 5,
-          "rule": "This product requires that, for the entire term, you: (i) authorize Chariot Energy to make transactions against your stored payment method(s) on an automatic and recurring basis for amounts you owe to Chariot Energy (\"Auto-Pay\"); and (ii) you to consent to the receipt of bills, documents, and other communications, INCLUDING (WITHOUT LIMITATION) DISCONNECTION NOTICES, from Chariot Energy electronically (\"E-Bill\"). You will be charged a $5.00 Processing Fee for each billing period during which you are not enrolled in Auto-Pay and/or your bill payment is not an Auto-Pay payment."
+          "rule": "This product requires that, for the entire term, you: (i) authorize Chariot Energy to make transactions against your stored payment method(s) on an automatic and recurring basis for amounts you owe to Chariot Energy (\"Auto-Pay\"); and (ii) you to consent to the receipt of bills, documents, and other communications, INCLUDING (WITHOUT LIMITATION) DISCONNECTION NOTICES, from Chariot Energy electronically (\"E-Bill\")."
         },
         "averages": {
           "kwh500": 14.9,
@@ -202948,7 +202948,7 @@
         "autopay": {
           "required": true,
           "feeUsd": 5,
-          "rule": "This product requires that, for the entire term, you: (i) authorize Chariot Energy to make transactions against your stored payment method(s) on an automatic and recurring basis for amounts you owe to Chariot Energy (\"Auto-Pay\"); and (ii) you to consent to the receipt of bills, documents, and other communications, INCLUDING (WITHOUT LIMITATION) DISCONNECTION NOTICES, from Chariot Energy electronically (\"E-Bill\"). You will be charged a $5.00 Processing Fee for each billing period during which you are not enrolled in Auto-Pay and/or your bill payment is not an Auto-Pay payment."
+          "rule": "This product requires that, for the entire term, you: (i) authorize Chariot Energy to make transactions against your stored payment method(s) on an automatic and recurring basis for amounts you owe to Chariot Energy (\"Auto-Pay\"); and (ii) you to consent to the receipt of bills, documents, and other communications, INCLUDING (WITHOUT LIMITATION) DISCONNECTION NOTICES, from Chariot Energy electronically (\"E-Bill\")."
         },
         "averages": {
           "kwh500": 11.7,
@@ -213094,7 +213094,7 @@
         "autopay": {
           "required": true,
           "feeUsd": 5,
-          "rule": "This product requires that, for the entire term, you: (i) authorize Chariot Energy to make transactions against your stored payment method(s) on an automatic and recurring basis for amounts you owe to Chariot Energy (\"Auto-Pay\"); and (ii) you to consent to the receipt of bills, documents, and other communications, INCLUDING (WITHOUT LIMITATION) DISCONNECTION NOTICES, from Chariot Energy electronically (\"E-Bill\"). You will be charged a $5.00 Processing Fee for each billing period during which you are not enrolled in Auto-Pay and/or your bill payment is not an Auto-Pay payment."
+          "rule": "This product requires that, for the entire term, you: (i) authorize Chariot Energy to make transactions against your stored payment method(s) on an automatic and recurring basis for amounts you owe to Chariot Energy (\"Auto-Pay\"); and (ii) you to consent to the receipt of bills, documents, and other communications, INCLUDING (WITHOUT LIMITATION) DISCONNECTION NOTICES, from Chariot Energy electronically (\"E-Bill\")."
         },
         "averages": {
           "kwh500": 14.8,
@@ -213871,8 +213871,8 @@
         "renewablePct": 37.2,
         "renewableRule": "Continued Renewable Content This product is 37.2% renewable.",
         "renewableSource": "label",
-        "prepaid": false,
-        "prepaidRule": null,
+        "prepaid": true,
+        "prepaidRule": "Disclosure Does the REP purchase excess distributed renewable NO",
         "deposit": {
           "required": null,
           "amountUsd": null,
@@ -214665,10 +214665,10 @@
         "rateTypeSource": "label",
         "exitFee": {
           "amountUsd": 49,
-          "rule": null,
+          "rule": "Yes - $",
           "source": "listing",
           "kind": "flat",
-          "model": "unparsed",
+          "model": "flat",
           "perMonthUsd": null,
           "maxUsd": 49,
           "termMonths": 12,
@@ -214811,14 +214811,14 @@
       "creditKnown": true,
       "noExitFee": false,
       "exitFee": {
-        "model": "unparsed",
+        "model": "flat",
         "kind": "flat",
         "amountUsd": 49,
         "perMonthUsd": null,
         "maxUsd": 49,
         "display": "$49.00",
         "source": "listing",
-        "rule": null
+        "rule": "Yes - $"
       }
     },
     {
@@ -214963,7 +214963,7 @@
         "autopay": {
           "required": true,
           "feeUsd": 5,
-          "rule": "This product requires that, for the entire term, you: (i) authorize Chariot Energy to make transactions against your stored payment method(s) on an automatic and recurring basis for amounts you owe to Chariot Energy (\"Auto-Pay\"); and (ii) you to consent to the receipt of bills, documents, and other communications, INCLUDING (WITHOUT LIMITATION) DISCONNECTION NOTICES, from Chariot Energy electronically (\"E-Bill\"). You will be charged a $5.00 Processing Fee for each billing period during which you are not enrolled in Auto-Pay and/or your bill payment is not an Auto-Pay payment."
+          "rule": "This product requires that, for the entire term, you: (i) authorize Chariot Energy to make transactions against your stored payment method(s) on an automatic and recurring basis for amounts you owe to Chariot Energy (\"Auto-Pay\"); and (ii) you to consent to the receipt of bills, documents, and other communications, INCLUDING (WITHOUT LIMITATION) DISCONNECTION NOTICES, from Chariot Energy electronically (\"E-Bill\")."
         },
         "averages": {
           "kwh500": 16.1,
@@ -218682,7 +218682,7 @@
         "autopay": {
           "required": true,
           "feeUsd": null,
-          "rule": "See TOS for a full listing of fees, deposit policy, and other terms."
+          "rule": "This is a plan that requires enrollment in electronic document delivery and auto-payment."
         },
         "averages": {
           "kwh500": 12.5,
@@ -218923,8 +218923,8 @@
         "renewablePct": 37.2,
         "renewableRule": "Continued Renewable Content This product is 37.2% renewable.",
         "renewableSource": "label",
-        "prepaid": false,
-        "prepaidRule": null,
+        "prepaid": true,
+        "prepaidRule": "Disclosure Does the REP purchase excess distributed renewable NO",
         "deposit": {
           "required": null,
           "amountUsd": null,
@@ -223701,8 +223701,8 @@
         "renewablePct": 37.2,
         "renewableRule": "Continued Renewable Content This product is 37.2% renewable.",
         "renewableSource": "label",
-        "prepaid": false,
-        "prepaidRule": null,
+        "prepaid": true,
+        "prepaidRule": "Disclosure Does the REP purchase excess distributed renewable NO",
         "deposit": {
           "required": null,
           "amountUsd": null,
@@ -225789,8 +225789,8 @@
         "renewablePct": 37.2,
         "renewableRule": "Continued Renewable Content This product is 37.2% renewable.",
         "renewableSource": "label",
-        "prepaid": false,
-        "prepaidRule": null,
+        "prepaid": true,
+        "prepaidRule": "Disclosure Does the REP purchase excess distributed renewable NO",
         "deposit": {
           "required": null,
           "amountUsd": null,
@@ -226038,10 +226038,10 @@
         "rateTypeSource": "label",
         "exitFee": {
           "amountUsd": 49,
-          "rule": null,
+          "rule": "Yes - $",
           "source": "listing",
           "kind": "flat",
-          "model": "unparsed",
+          "model": "flat",
           "perMonthUsd": null,
           "maxUsd": 49,
           "termMonths": 12,
@@ -226184,14 +226184,14 @@
       "creditKnown": true,
       "noExitFee": false,
       "exitFee": {
-        "model": "unparsed",
+        "model": "flat",
         "kind": "flat",
         "amountUsd": 49,
         "perMonthUsd": null,
         "maxUsd": 49,
         "display": "$49.00",
         "source": "listing",
-        "rule": null
+        "rule": "Yes - $"
       }
     },
     {
@@ -227380,8 +227380,8 @@
         "renewablePct": 37.2,
         "renewableRule": "Continued Renewable Content This product is 37.2% renewable.",
         "renewableSource": "label",
-        "prepaid": false,
-        "prepaidRule": null,
+        "prepaid": true,
+        "prepaidRule": "Disclosure Does the REP purchase excess distributed renewable NO",
         "deposit": {
           "required": null,
           "amountUsd": null,
@@ -229757,8 +229757,8 @@
         "renewablePct": 6,
         "renewableRule": "This product's renewable content: 6%",
         "renewableSource": "label",
-        "prepaid": true,
-        "prepaidRule": "or pay in",
+        "prepaid": false,
+        "prepaidRule": null,
         "deposit": {
           "required": null,
           "amountUsd": null,
@@ -230821,7 +230821,7 @@
         "autopay": {
           "required": true,
           "feeUsd": null,
-          "rule": "Some locations may be subject to a AEP Texas Central Underground Facilities and Cost Recovery Charge authorized by your city that is not included in this price disclosure."
+          "rule": "Autopay required."
         },
         "averages": {
           "kwh500": 12.1,
@@ -232132,8 +232132,8 @@
         "renewablePct": 37.2,
         "renewableRule": "Continued Renewable Content This product is 37.2% renewable.",
         "renewableSource": "label",
-        "prepaid": false,
-        "prepaidRule": null,
+        "prepaid": true,
+        "prepaidRule": "Disclosure Does the REP purchase excess distributed renewable NO",
         "deposit": {
           "required": null,
           "amountUsd": null,
@@ -233214,7 +233214,7 @@
         "autopay": {
           "required": true,
           "feeUsd": 5,
-          "rule": "This product requires that, for the entire term, you: (i) authorize Chariot Energy to make transactions against your stored payment method(s) on an automatic and recurring basis for amounts you owe to Chariot Energy (\"Auto-Pay\"); and (ii) you to consent to the receipt of bills, documents, and other communications, INCLUDING (WITHOUT LIMITATION) DISCONNECTION NOTICES, from Chariot Energy electronically (\"E-Bill\"). You will be charged a $5.00 Processing Fee for each billing period during which you are not enrolled in Auto-Pay and/or your bill payment is not an Auto-Pay payment."
+          "rule": "This product requires that, for the entire term, you: (i) authorize Chariot Energy to make transactions against your stored payment method(s) on an automatic and recurring basis for amounts you owe to Chariot Energy (\"Auto-Pay\"); and (ii) you to consent to the receipt of bills, documents, and other communications, INCLUDING (WITHOUT LIMITATION) DISCONNECTION NOTICES, from Chariot Energy electronically (\"E-Bill\")."
         },
         "averages": {
           "kwh500": 12.5,
@@ -237384,8 +237384,8 @@
         "renewablePct": 6,
         "renewableRule": "This product's renewable content: 6%",
         "renewableSource": "label",
-        "prepaid": true,
-        "prepaidRule": "or pay in",
+        "prepaid": false,
+        "prepaidRule": null,
         "deposit": {
           "required": null,
           "amountUsd": null,
@@ -241392,8 +241392,8 @@
         "renewablePct": 37.2,
         "renewableRule": "Continued Renewable Content This product is 37.2% renewable.",
         "renewableSource": "label",
-        "prepaid": false,
-        "prepaidRule": null,
+        "prepaid": true,
+        "prepaidRule": "Disclosure Does the REP purchase excess distributed renewable NO",
         "deposit": {
           "required": null,
           "amountUsd": null,
@@ -245137,8 +245137,8 @@
         "renewablePct": 37.2,
         "renewableRule": "Continued Renewable Content This product is 37.2% renewable.",
         "renewableSource": "label",
-        "prepaid": false,
-        "prepaidRule": null,
+        "prepaid": true,
+        "prepaidRule": "Disclosure Does the REP purchase excess distributed renewable NO",
         "deposit": {
           "required": null,
           "amountUsd": null,
@@ -246524,7 +246524,7 @@
         "autopay": {
           "required": true,
           "feeUsd": 5,
-          "rule": "This product requires that, for the entire term, you: (i) authorize Chariot Energy to make transactions against your stored payment method(s) on an automatic and recurring basis for amounts you owe to Chariot Energy (\"Auto-Pay\"); and (ii) you to consent to the receipt of bills, documents, and other communications, INCLUDING (WITHOUT LIMITATION) DISCONNECTION NOTICES, from Chariot Energy electronically (\"E-Bill\"). You will be charged a $5.00 Processing Fee for each billing period during which you are not enrolled in Auto-Pay and/or your bill payment is not an Auto-Pay payment."
+          "rule": "This product requires that, for the entire term, you: (i) authorize Chariot Energy to make transactions against your stored payment method(s) on an automatic and recurring basis for amounts you owe to Chariot Energy (\"Auto-Pay\"); and (ii) you to consent to the receipt of bills, documents, and other communications, INCLUDING (WITHOUT LIMITATION) DISCONNECTION NOTICES, from Chariot Energy electronically (\"E-Bill\")."
         },
         "averages": {
           "kwh500": 15.5,
@@ -249964,8 +249964,8 @@
         "renewablePct": 37.2,
         "renewableRule": "Continued Renewable Content This product is 37.2% renewable.",
         "renewableSource": "label",
-        "prepaid": false,
-        "prepaidRule": null,
+        "prepaid": true,
+        "prepaidRule": "Disclosure Does the REP purchase excess distributed renewable NO",
         "deposit": {
           "required": null,
           "amountUsd": null,
@@ -251008,8 +251008,8 @@
         "renewablePct": 6,
         "renewableRule": "This product's renewable content: 6%",
         "renewableSource": "label",
-        "prepaid": true,
-        "prepaidRule": "or pay in",
+        "prepaid": false,
+        "prepaidRule": null,
         "deposit": {
           "required": null,
           "amountUsd": null,
