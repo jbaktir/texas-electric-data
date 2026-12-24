@@ -8,8 +8,8 @@
     "labelsAsOfLabel": "Dec 24, 2026 · 12:15 AM CT",
     "total": 944,
     "readable": 944,
-    "verified": 856,
-    "fixedVerified": 795,
+    "verified": 882,
+    "fixedVerified": 821,
     "allIn": 10,
     "mismatch": 0,
     "timeOfUse": 41,
@@ -18,7 +18,7 @@
     "stale": 0,
     "ambiguous": 0,
     "unreadable": 0,
-    "unverified": 26,
+    "unverified": 0,
     "inferredTdu": 171,
     "readablePct": 100,
     "sources": {
@@ -41,10 +41,10 @@
       "delivery2027Effective": "2027-01-01",
       "agreement": 87.7,
       "plans": 170,
-      "verified": 154,
-      "fixedVerified": 142,
+      "verified": 161,
+      "fixedVerified": 149,
       "energyMin": 2.23,
-      "energyMedian": 6.19,
+      "energyMedian": 6.18,
       "energyMax": 15.5,
       "advertisedMedian": 13.1,
       "coop": false
@@ -61,10 +61,10 @@
       "delivery2027Effective": "2027-01-01",
       "agreement": 96.2,
       "plans": 172,
-      "verified": 158,
-      "fixedVerified": 146,
+      "verified": 160,
+      "fixedVerified": 148,
       "energyMin": 2.68,
-      "energyMedian": 6.24,
+      "energyMedian": 6.23,
       "energyMax": 14.3,
       "advertisedMedian": 13,
       "coop": false
@@ -81,12 +81,12 @@
       "delivery2027Effective": "2027-01-01",
       "agreement": 94.5,
       "plans": 167,
-      "verified": 150,
-      "fixedVerified": 139,
+      "verified": 155,
+      "fixedVerified": 144,
       "energyMin": 2.0475,
-      "energyMedian": 6.1,
+      "energyMedian": 6.08,
       "energyMax": 15.8,
-      "advertisedMedian": 11.9,
+      "advertisedMedian": 11.8,
       "coop": false
     },
     {
@@ -101,12 +101,12 @@
       "delivery2027Effective": "2027-01-01",
       "agreement": 95.2,
       "plans": 165,
-      "verified": 146,
-      "fixedVerified": 135,
+      "verified": 154,
+      "fixedVerified": 143,
       "energyMin": 3.11,
       "energyMedian": 7.04,
       "energyMax": 16.7,
-      "advertisedMedian": 12.7,
+      "advertisedMedian": 12.8,
       "coop": false
     },
     {
@@ -121,8 +121,8 @@
       "delivery2027Effective": "2027-01-01",
       "agreement": 79.8,
       "plans": 167,
-      "verified": 152,
-      "fixedVerified": 140,
+      "verified": 155,
+      "fixedVerified": 143,
       "energyMin": 2.28,
       "energyMedian": 6.4,
       "energyMax": 15.7,
@@ -141,10 +141,10 @@
       "delivery2027Effective": "2027-01-01",
       "agreement": 100,
       "plans": 102,
-      "verified": 95,
-      "fixedVerified": 93,
+      "verified": 96,
+      "fixedVerified": 94,
       "energyMin": 4.0747,
-      "energyMedian": 7.29,
+      "energyMedian": 7.27,
       "energyMax": 16.042,
       "advertisedMedian": 13.4,
       "coop": false
@@ -928,7 +928,7 @@
       "dispute": null,
       "priceCorrection": null,
       "listingAdvertised1000": 14.1,
-      "priceChecked": false,
+      "priceChecked": true,
       "labelAdvertised1000": 14.1,
       "labelFailure": null,
       "inferredTdu": false,
@@ -939,22 +939,22 @@
       "enrollUrl": "https://www.energytexas.com/?rcid=power-to-choose&utm_source=powertochoose&utm_content=aep-north&utm_campaign=powertochoose&utm_medium=state-shopping&utm_term=NB36",
       "feesCredits": "",
       "bills": {
-        "500": null,
-        "600": null,
-        "700": null,
-        "800": null,
-        "900": null,
-        "1000": null,
-        "1100": null,
-        "1200": null,
-        "1300": null,
-        "1400": null,
-        "1500": null,
-        "1600": null,
-        "1700": null,
-        "1800": null,
-        "1900": null,
-        "2000": null
+        "500": 69.87,
+        "600": 84.19,
+        "700": 98.52,
+        "800": 112.84,
+        "900": 127.17,
+        "1000": 141.49,
+        "1100": 155.82,
+        "1200": 170.14,
+        "1300": 184.47,
+        "1400": 198.79,
+        "1500": 213.12,
+        "1600": 227.44,
+        "1700": 241.77,
+        "1800": 256.09,
+        "1900": 270.42,
+        "2000": 284.74
       },
       "standard": {
         "schema_version": 1,
@@ -1061,23 +1061,12 @@
           }
         }
       },
-      "deepStatus": "unverified",
-      "deepVerified": false,
-      "deepReasons": [
-        {
-          "code": "second_read_mismatch",
-          "label": "Second read of the fact sheet found different numbers",
-          "detail": "first and second reads differ on: energy rate, energy parts, label date"
-        }
-      ],
+      "deepStatus": "verified",
+      "deepVerified": true,
+      "deepReasons": [],
       "deepValidation": {
-        "status": "unverified",
-        "reasons": [
-          {
-            "code": "second_read_mismatch",
-            "detail": "first and second reads differ on: energy rate, energy parts, label date"
-          }
-        ],
+        "status": "verified",
+        "reasons": [],
         "averages": [
           {
             "usageKwh": 500,
@@ -1109,13 +1098,9 @@
         ],
         "secondRead": {
           "method": "pdftotext-fixed",
-          "status": "mismatch",
-          "mismatchedFields": [
-            "energy rate",
-            "energy parts",
-            "label date"
-          ],
-          "detail": "first and second reads differ on: energy rate, energy parts, label date"
+          "status": "agree",
+          "mismatchedFields": [],
+          "detail": null
         },
         "date": {
           "labelDate": "2026-12-23",
@@ -8110,7 +8095,7 @@
       "dispute": null,
       "priceCorrection": null,
       "listingAdvertised1000": 13.5,
-      "priceChecked": false,
+      "priceChecked": true,
       "labelAdvertised1000": 13.5,
       "labelFailure": null,
       "inferredTdu": false,
@@ -8121,22 +8106,22 @@
       "enrollUrl": "https://enroll.bkvenergy.com/?promo=PTCALL0001",
       "feesCredits": "",
       "bills": {
-        "500": null,
-        "600": null,
-        "700": null,
-        "800": null,
-        "900": null,
-        "1000": null,
-        "1100": null,
-        "1200": null,
-        "1300": null,
-        "1400": null,
-        "1500": null,
-        "1600": null,
-        "1700": null,
-        "1800": null,
-        "1900": null,
-        "2000": null
+        "500": 68.84,
+        "600": 82.1,
+        "700": 95.37,
+        "800": 108.64,
+        "900": 121.9,
+        "1000": 135.17,
+        "1100": 148.44,
+        "1200": 161.7,
+        "1300": 174.97,
+        "1400": 188.24,
+        "1500": 201.51,
+        "1600": 214.77,
+        "1700": 228.04,
+        "1800": 241.31,
+        "1900": 254.57,
+        "2000": 267.84
       },
       "standard": {
         "schema_version": 1,
@@ -8230,23 +8215,12 @@
           }
         }
       },
-      "deepStatus": "unverified",
-      "deepVerified": false,
-      "deepReasons": [
-        {
-          "code": "second_read_mismatch",
-          "label": "Second read of the fact sheet found different numbers",
-          "detail": "first and second reads differ on: energy rate, energy parts, label date"
-        }
-      ],
+      "deepStatus": "verified",
+      "deepVerified": true,
+      "deepReasons": [],
       "deepValidation": {
-        "status": "unverified",
-        "reasons": [
-          {
-            "code": "second_read_mismatch",
-            "detail": "first and second reads differ on: energy rate, energy parts, label date"
-          }
-        ],
+        "status": "verified",
+        "reasons": [],
         "averages": [
           {
             "usageKwh": 500,
@@ -8278,13 +8252,9 @@
         ],
         "secondRead": {
           "method": "pdftotext-fixed",
-          "status": "mismatch",
-          "mismatchedFields": [
-            "energy rate",
-            "energy parts",
-            "label date"
-          ],
-          "detail": "first and second reads differ on: energy rate, energy parts, label date"
+          "status": "agree",
+          "mismatchedFields": [],
+          "detail": null
         },
         "date": {
           "labelDate": "2026-12-23",
@@ -13410,7 +13380,7 @@
       "dispute": null,
       "priceCorrection": null,
       "listingAdvertised1000": 10.8,
-      "priceChecked": false,
+      "priceChecked": true,
       "labelAdvertised1000": 10.8,
       "labelFailure": null,
       "inferredTdu": false,
@@ -13421,22 +13391,22 @@
       "enrollUrl": "https://gotrhythm.com/?rcid=power-to-choose&utm_source=powertochoose&utm_campaign=oncor&utm_medium=state-shopping&utm_term=DC6",
       "feesCredits": "",
       "bills": {
-        "500": null,
-        "600": null,
-        "700": null,
-        "800": null,
-        "900": null,
-        "1000": null,
-        "1100": null,
-        "1200": null,
-        "1300": null,
-        "1400": null,
-        "1500": null,
-        "1600": null,
-        "1700": null,
-        "1800": null,
-        "1900": null,
-        "2000": null
+        "500": 54.29,
+        "600": 65.34,
+        "700": 76.38,
+        "800": 87.43,
+        "900": 98.47,
+        "1000": 109.52,
+        "1100": 120.57,
+        "1200": 131.61,
+        "1300": 142.66,
+        "1400": 153.7,
+        "1500": 164.75,
+        "1600": 175.8,
+        "1700": 186.84,
+        "1800": 197.89,
+        "1900": 208.93,
+        "2000": 219.98
       },
       "standard": {
         "schema_version": 1,
@@ -13543,23 +13513,12 @@
           }
         }
       },
-      "deepStatus": "unverified",
-      "deepVerified": false,
-      "deepReasons": [
-        {
-          "code": "second_read_mismatch",
-          "label": "Second read of the fact sheet found different numbers",
-          "detail": "first and second reads differ on: energy rate, energy parts, label date"
-        }
-      ],
+      "deepStatus": "verified",
+      "deepVerified": true,
+      "deepReasons": [],
       "deepValidation": {
-        "status": "unverified",
-        "reasons": [
-          {
-            "code": "second_read_mismatch",
-            "detail": "first and second reads differ on: energy rate, energy parts, label date"
-          }
-        ],
+        "status": "verified",
+        "reasons": [],
         "averages": [
           {
             "usageKwh": 500,
@@ -13591,13 +13550,9 @@
         ],
         "secondRead": {
           "method": "pdftotext-fixed",
-          "status": "mismatch",
-          "mismatchedFields": [
-            "energy rate",
-            "energy parts",
-            "label date"
-          ],
-          "detail": "first and second reads differ on: energy rate, energy parts, label date"
+          "status": "agree",
+          "mismatchedFields": [],
+          "detail": null
         },
         "date": {
           "labelDate": "2026-12-23",
@@ -25908,7 +25863,7 @@
       "dispute": null,
       "priceCorrection": null,
       "listingAdvertised1000": 14.9,
-      "priceChecked": false,
+      "priceChecked": true,
       "labelAdvertised1000": 14.9,
       "labelFailure": null,
       "inferredTdu": false,
@@ -25919,22 +25874,22 @@
       "enrollUrl": "https://www.gotrhythm.com/?rcid=power-to-choose&utm_source=powertochoose&utm_content=tnmp&utm_campaign=powertochoose&utm_medium=state-shopping&utm_term=DC24",
       "feesCredits": "",
       "bills": {
-        "500": null,
-        "600": null,
-        "700": null,
-        "800": null,
-        "900": null,
-        "1000": null,
-        "1100": null,
-        "1200": null,
-        "1300": null,
-        "1400": null,
-        "1500": null,
-        "1600": null,
-        "1700": null,
-        "1800": null,
-        "1900": null,
-        "2000": null
+        "500": 76.03,
+        "600": 90.72,
+        "700": 105.41,
+        "800": 120.1,
+        "900": 134.8,
+        "1000": 149.49,
+        "1100": 164.18,
+        "1200": 178.88,
+        "1300": 193.57,
+        "1400": 208.26,
+        "1500": 222.96,
+        "1600": 237.65,
+        "1700": 252.34,
+        "1800": 267.03,
+        "1900": 281.73,
+        "2000": 296.42
       },
       "standard": {
         "schema_version": 1,
@@ -26041,23 +25996,12 @@
           }
         }
       },
-      "deepStatus": "unverified",
-      "deepVerified": false,
-      "deepReasons": [
-        {
-          "code": "second_read_mismatch",
-          "label": "Second read of the fact sheet found different numbers",
-          "detail": "first and second reads differ on: energy rate, energy parts, label date"
-        }
-      ],
+      "deepStatus": "verified",
+      "deepVerified": true,
+      "deepReasons": [],
       "deepValidation": {
-        "status": "unverified",
-        "reasons": [
-          {
-            "code": "second_read_mismatch",
-            "detail": "first and second reads differ on: energy rate, energy parts, label date"
-          }
-        ],
+        "status": "verified",
+        "reasons": [],
         "averages": [
           {
             "usageKwh": 500,
@@ -26089,13 +26033,9 @@
         ],
         "secondRead": {
           "method": "pdftotext-fixed",
-          "status": "mismatch",
-          "mismatchedFields": [
-            "energy rate",
-            "energy parts",
-            "label date"
-          ],
-          "detail": "first and second reads differ on: energy rate, energy parts, label date"
+          "status": "agree",
+          "mismatchedFields": [],
+          "detail": null
         },
         "date": {
           "labelDate": "2026-12-23",
@@ -31946,7 +31886,7 @@
         {
           "code": "no_energy",
           "label": "No energy rate found",
-          "detail": "This month-to-month prepaid plan prints an average price of 15.9¢ at 1,000 kWh and a daily fee, but no fixed energy rate; the variable price can change each billing cycle."
+          "detail": "This month-to-month prepaid bundle plan prints a variable price with average prices of 17.6¢ at 500 kWh, 15.9¢ at 1,000 kWh and 15.1¢ at 2,000 kWh plus a daily fee, but no single energy rate; the price can change each billing cycle."
         }
       ],
       "deepValidation": {
@@ -31954,7 +31894,7 @@
         "reasons": [
           {
             "code": "no_energy",
-            "detail": "This month-to-month prepaid plan prints an average price of 15.9¢ at 1,000 kWh and a daily fee, but no fixed energy rate; the variable price can change each billing cycle."
+            "detail": "This month-to-month prepaid bundle plan prints a variable price with average prices of 17.6¢ at 500 kWh, 15.9¢ at 1,000 kWh and 15.1¢ at 2,000 kWh plus a daily fee, but no single energy rate; the price can change each billing cycle."
           }
         ],
         "averages": [
@@ -32006,7 +31946,7 @@
       "estimate": {
         "kind": "unpriced",
         "uncertain": true,
-        "note": "No estimate: This month-to-month prepaid plan prints an average price of 15.9¢ at 1,000 kWh and a daily fee, but no fixed energy rate; the variable price can change each billing cycle."
+        "note": "No estimate: This month-to-month prepaid bundle plan prints a variable price with average prices of 17.6¢ at 500 kWh, 15.9¢ at 1,000 kWh and 15.1¢ at 2,000 kWh plus a daily fee, but no single energy rate; the price can change each billing cycle."
       },
       "estimateBills": {
         "500": null,
@@ -38319,7 +38259,7 @@
       "dispute": null,
       "priceCorrection": null,
       "listingAdvertised1000": 16.3,
-      "priceChecked": false,
+      "priceChecked": true,
       "labelAdvertised1000": 16.3,
       "labelFailure": null,
       "inferredTdu": false,
@@ -38330,22 +38270,22 @@
       "enrollUrl": "https://enroll.bkvenergy.com/?promo=PTCALL0001",
       "feesCredits": "",
       "bills": {
-        "500": null,
-        "600": null,
-        "700": null,
-        "800": null,
-        "900": null,
-        "1000": null,
-        "1100": null,
-        "1200": null,
-        "1300": null,
-        "1400": null,
-        "1500": null,
-        "1600": null,
-        "1700": null,
-        "1800": null,
-        "1900": null,
-        "2000": null
+        "500": 77.43,
+        "600": 91.4,
+        "700": 105.37,
+        "800": 119.35,
+        "900": 133.32,
+        "1000": 147.29,
+        "1100": 161.27,
+        "1200": 175.24,
+        "1300": 189.21,
+        "1400": 203.19,
+        "1500": 217.16,
+        "1600": 231.13,
+        "1700": 245.11,
+        "1800": 259.08,
+        "1900": 273.05,
+        "2000": 287.03
       },
       "standard": {
         "schema_version": 1,
@@ -38439,23 +38379,12 @@
           }
         }
       },
-      "deepStatus": "unverified",
-      "deepVerified": false,
-      "deepReasons": [
-        {
-          "code": "second_read_mismatch",
-          "label": "Second read of the fact sheet found different numbers",
-          "detail": "first and second reads differ on: energy rate, energy parts, label date"
-        }
-      ],
+      "deepStatus": "verified",
+      "deepVerified": true,
+      "deepReasons": [],
       "deepValidation": {
-        "status": "unverified",
-        "reasons": [
-          {
-            "code": "second_read_mismatch",
-            "detail": "first and second reads differ on: energy rate, energy parts, label date"
-          }
-        ],
+        "status": "verified",
+        "reasons": [],
         "averages": [
           {
             "usageKwh": 500,
@@ -38487,13 +38416,9 @@
         ],
         "secondRead": {
           "method": "pdftotext-fixed",
-          "status": "mismatch",
-          "mismatchedFields": [
-            "energy rate",
-            "energy parts",
-            "label date"
-          ],
-          "detail": "first and second reads differ on: energy rate, energy parts, label date"
+          "status": "agree",
+          "mismatchedFields": [],
+          "detail": null
         },
         "date": {
           "labelDate": "2026-12-23",
@@ -46775,7 +46700,7 @@
       "dispute": null,
       "priceCorrection": null,
       "listingAdvertised1000": 9.6,
-      "priceChecked": false,
+      "priceChecked": true,
       "labelAdvertised1000": 9.6,
       "labelFailure": null,
       "inferredTdu": false,
@@ -46786,22 +46711,22 @@
       "enrollUrl": "https://gotrhythm.com/?rcid=power-to-choose&utm_source=powertochoose&utm_campaign=aep-central&utm_medium=state-shopping&utm_term=DC3",
       "feesCredits": "",
       "bills": {
-        "500": null,
-        "600": null,
-        "700": null,
-        "800": null,
-        "900": null,
-        "1000": null,
-        "1100": null,
-        "1200": null,
-        "1300": null,
-        "1400": null,
-        "1500": null,
-        "1600": null,
-        "1700": null,
-        "1800": null,
-        "1900": null,
-        "2000": null
+        "500": 47.37,
+        "600": 57.19,
+        "700": 67.02,
+        "800": 76.85,
+        "900": 86.67,
+        "1000": 96.5,
+        "1100": 106.32,
+        "1200": 116.15,
+        "1300": 125.98,
+        "1400": 135.8,
+        "1500": 145.63,
+        "1600": 155.45,
+        "1700": 165.28,
+        "1800": 175.1,
+        "1900": 184.93,
+        "2000": 194.76
       },
       "standard": {
         "schema_version": 1,
@@ -46908,23 +46833,12 @@
           }
         }
       },
-      "deepStatus": "unverified",
-      "deepVerified": false,
-      "deepReasons": [
-        {
-          "code": "second_read_mismatch",
-          "label": "Second read of the fact sheet found different numbers",
-          "detail": "first and second reads differ on: energy rate, energy parts, label date"
-        }
-      ],
+      "deepStatus": "verified",
+      "deepVerified": true,
+      "deepReasons": [],
       "deepValidation": {
-        "status": "unverified",
-        "reasons": [
-          {
-            "code": "second_read_mismatch",
-            "detail": "first and second reads differ on: energy rate, energy parts, label date"
-          }
-        ],
+        "status": "verified",
+        "reasons": [],
         "averages": [
           {
             "usageKwh": 500,
@@ -46956,13 +46870,9 @@
         ],
         "secondRead": {
           "method": "pdftotext-fixed",
-          "status": "mismatch",
-          "mismatchedFields": [
-            "energy rate",
-            "energy parts",
-            "label date"
-          ],
-          "detail": "first and second reads differ on: energy rate, energy parts, label date"
+          "status": "agree",
+          "mismatchedFields": [],
+          "detail": null
         },
         "date": {
           "labelDate": "2026-12-23",
@@ -52871,7 +52781,7 @@
       "dispute": null,
       "priceCorrection": null,
       "listingAdvertised1000": 11.9,
-      "priceChecked": false,
+      "priceChecked": true,
       "labelAdvertised1000": 11.9,
       "labelFailure": null,
       "inferredTdu": false,
@@ -52882,22 +52792,22 @@
       "enrollUrl": "https://enroll.bkvenergy.com/?promo=PTCALL0001",
       "feesCredits": "",
       "bills": {
-        "500": null,
-        "600": null,
-        "700": null,
-        "800": null,
-        "900": null,
-        "1000": null,
-        "1100": null,
-        "1200": null,
-        "1300": null,
-        "1400": null,
-        "1500": null,
-        "1600": null,
-        "1700": null,
-        "1800": null,
-        "1900": null,
-        "2000": null
+        "500": 62.14,
+        "600": 73.58,
+        "700": 85.03,
+        "800": 96.48,
+        "900": 107.93,
+        "1000": 119.37,
+        "1100": 130.82,
+        "1200": 142.27,
+        "1300": 153.71,
+        "1400": 165.16,
+        "1500": 176.61,
+        "1600": 188.06,
+        "1700": 199.5,
+        "1800": 210.95,
+        "1900": 222.4,
+        "2000": 233.84
       },
       "standard": {
         "schema_version": 1,
@@ -52991,23 +52901,12 @@
           }
         }
       },
-      "deepStatus": "unverified",
-      "deepVerified": false,
-      "deepReasons": [
-        {
-          "code": "second_read_mismatch",
-          "label": "Second read of the fact sheet found different numbers",
-          "detail": "first and second reads differ on: energy rate, energy parts, label date"
-        }
-      ],
+      "deepStatus": "verified",
+      "deepVerified": true,
+      "deepReasons": [],
       "deepValidation": {
-        "status": "unverified",
-        "reasons": [
-          {
-            "code": "second_read_mismatch",
-            "detail": "first and second reads differ on: energy rate, energy parts, label date"
-          }
-        ],
+        "status": "verified",
+        "reasons": [],
         "averages": [
           {
             "usageKwh": 500,
@@ -53039,13 +52938,9 @@
         ],
         "secondRead": {
           "method": "pdftotext-fixed",
-          "status": "mismatch",
-          "mismatchedFields": [
-            "energy rate",
-            "energy parts",
-            "label date"
-          ],
-          "detail": "first and second reads differ on: energy rate, energy parts, label date"
+          "status": "agree",
+          "mismatchedFields": [],
+          "detail": null
         },
         "date": {
           "labelDate": "2026-12-23",
@@ -55919,7 +55814,7 @@
         {
           "code": "no_energy",
           "label": "No energy rate found",
-          "detail": "This month-to-month prepaid plan prints an average price of 19¢ at 1,000 kWh and a daily fee, but no fixed energy rate; the variable price can change each billing cycle."
+          "detail": "This month-to-month prepaid bundle plan prints a variable price with average prices of 21¢ at 500 kWh, 19¢ at 1,000 kWh and 18¢ at 2,000 kWh plus a daily fee, but no single energy rate; the price can change each billing cycle."
         }
       ],
       "deepValidation": {
@@ -55927,7 +55822,7 @@
         "reasons": [
           {
             "code": "no_energy",
-            "detail": "This month-to-month prepaid plan prints an average price of 19¢ at 1,000 kWh and a daily fee, but no fixed energy rate; the variable price can change each billing cycle."
+            "detail": "This month-to-month prepaid bundle plan prints a variable price with average prices of 21¢ at 500 kWh, 19¢ at 1,000 kWh and 18¢ at 2,000 kWh plus a daily fee, but no single energy rate; the price can change each billing cycle."
           }
         ],
         "averages": [
@@ -55979,7 +55874,7 @@
       "estimate": {
         "kind": "unpriced",
         "uncertain": true,
-        "note": "No estimate: This month-to-month prepaid plan prints an average price of 19¢ at 1,000 kWh and a daily fee, but no fixed energy rate; the variable price can change each billing cycle."
+        "note": "No estimate: This month-to-month prepaid bundle plan prints a variable price with average prices of 21¢ at 500 kWh, 19¢ at 1,000 kWh and 18¢ at 2,000 kWh plus a daily fee, but no single energy rate; the price can change each billing cycle."
       },
       "estimateBills": {
         "500": null,
@@ -61865,7 +61760,7 @@
       "dispute": null,
       "priceCorrection": null,
       "listingAdvertised1000": 13.4,
-      "priceChecked": false,
+      "priceChecked": true,
       "labelAdvertised1000": 13.4,
       "labelFailure": null,
       "inferredTdu": false,
@@ -61876,22 +61771,22 @@
       "enrollUrl": "https://www.energytexas.com/?rcid=power-to-choose&utm_source=powertochoose&utm_content=aep-north&utm_campaign=powertochoose&utm_medium=state-shopping&utm_term=NB24",
       "feesCredits": "",
       "bills": {
-        "500": null,
-        "600": null,
-        "700": null,
-        "800": null,
-        "900": null,
-        "1000": null,
-        "1100": null,
-        "1200": null,
-        "1300": null,
-        "1400": null,
-        "1500": null,
-        "1600": null,
-        "1700": null,
-        "1800": null,
-        "1900": null,
-        "2000": null
+        "500": 66.37,
+        "600": 79.99,
+        "700": 93.62,
+        "800": 107.24,
+        "900": 120.87,
+        "1000": 134.49,
+        "1100": 148.12,
+        "1200": 161.74,
+        "1300": 175.37,
+        "1400": 188.99,
+        "1500": 202.62,
+        "1600": 216.24,
+        "1700": 229.87,
+        "1800": 243.49,
+        "1900": 257.12,
+        "2000": 270.74
       },
       "standard": {
         "schema_version": 1,
@@ -61998,23 +61893,12 @@
           }
         }
       },
-      "deepStatus": "unverified",
-      "deepVerified": false,
-      "deepReasons": [
-        {
-          "code": "second_read_mismatch",
-          "label": "Second read of the fact sheet found different numbers",
-          "detail": "first and second reads differ on: energy rate, energy parts, label date"
-        }
-      ],
+      "deepStatus": "verified",
+      "deepVerified": true,
+      "deepReasons": [],
       "deepValidation": {
-        "status": "unverified",
-        "reasons": [
-          {
-            "code": "second_read_mismatch",
-            "detail": "first and second reads differ on: energy rate, energy parts, label date"
-          }
-        ],
+        "status": "verified",
+        "reasons": [],
         "averages": [
           {
             "usageKwh": 500,
@@ -62046,13 +61930,9 @@
         ],
         "secondRead": {
           "method": "pdftotext-fixed",
-          "status": "mismatch",
-          "mismatchedFields": [
-            "energy rate",
-            "energy parts",
-            "label date"
-          ],
-          "detail": "first and second reads differ on: energy rate, energy parts, label date"
+          "status": "agree",
+          "mismatchedFields": [],
+          "detail": null
         },
         "date": {
           "labelDate": "2026-12-23",
@@ -64046,7 +63926,7 @@
       "dispute": null,
       "priceCorrection": null,
       "listingAdvertised1000": 11.4,
-      "priceChecked": false,
+      "priceChecked": true,
       "labelAdvertised1000": 11.4,
       "labelFailure": null,
       "inferredTdu": false,
@@ -64057,22 +63937,22 @@
       "enrollUrl": "https://www.energytexas.com/?rcid=power-to-choose&utm_source=powertochoose&utm_content=AEP-NORTH&utm_campaign=powertochoose&utm_medium=state-shopping&utm_term=NB12",
       "feesCredits": "",
       "bills": {
-        "500": null,
-        "600": null,
-        "700": null,
-        "800": null,
-        "900": null,
-        "1000": null,
-        "1100": null,
-        "1200": null,
-        "1300": null,
-        "1400": null,
-        "1500": null,
-        "1600": null,
-        "1700": null,
-        "1800": null,
-        "1900": null,
-        "2000": null
+        "500": 56.37,
+        "600": 67.99,
+        "700": 79.62,
+        "800": 91.24,
+        "900": 102.87,
+        "1000": 114.49,
+        "1100": 126.12,
+        "1200": 137.74,
+        "1300": 149.37,
+        "1400": 160.99,
+        "1500": 172.62,
+        "1600": 184.24,
+        "1700": 195.87,
+        "1800": 207.49,
+        "1900": 219.12,
+        "2000": 230.74
       },
       "standard": {
         "schema_version": 1,
@@ -64179,23 +64059,12 @@
           }
         }
       },
-      "deepStatus": "unverified",
-      "deepVerified": false,
-      "deepReasons": [
-        {
-          "code": "second_read_mismatch",
-          "label": "Second read of the fact sheet found different numbers",
-          "detail": "first and second reads differ on: energy rate, energy parts, label date"
-        }
-      ],
+      "deepStatus": "verified",
+      "deepVerified": true,
+      "deepReasons": [],
       "deepValidation": {
-        "status": "unverified",
-        "reasons": [
-          {
-            "code": "second_read_mismatch",
-            "detail": "first and second reads differ on: energy rate, energy parts, label date"
-          }
-        ],
+        "status": "verified",
+        "reasons": [],
         "averages": [
           {
             "usageKwh": 500,
@@ -64227,13 +64096,9 @@
         ],
         "secondRead": {
           "method": "pdftotext-fixed",
-          "status": "mismatch",
-          "mismatchedFields": [
-            "energy rate",
-            "energy parts",
-            "label date"
-          ],
-          "detail": "first and second reads differ on: energy rate, energy parts, label date"
+          "status": "agree",
+          "mismatchedFields": [],
+          "detail": null
         },
         "date": {
           "labelDate": "2026-12-23",
@@ -67232,7 +67097,7 @@
       "dispute": null,
       "priceCorrection": null,
       "listingAdvertised1000": 13.6,
-      "priceChecked": false,
+      "priceChecked": true,
       "labelAdvertised1000": 13.6,
       "labelFailure": null,
       "inferredTdu": false,
@@ -67243,22 +67108,22 @@
       "enrollUrl": "https://enroll.bkvenergy.com/?promo=PTCALL0001",
       "feesCredits": "",
       "bills": {
-        "500": null,
-        "600": null,
-        "700": null,
-        "800": null,
-        "900": null,
-        "1000": null,
-        "1100": null,
-        "1200": null,
-        "1300": null,
-        "1400": null,
-        "1500": null,
-        "1600": null,
-        "1700": null,
-        "1800": null,
-        "1900": null,
-        "2000": null
+        "500": 69.92,
+        "600": 83.09,
+        "700": 96.26,
+        "800": 109.43,
+        "900": 122.61,
+        "1000": 135.78,
+        "1100": 148.95,
+        "1200": 162.12,
+        "1300": 175.29,
+        "1400": 188.46,
+        "1500": 201.64,
+        "1600": 214.81,
+        "1700": 227.98,
+        "1800": 241.15,
+        "1900": 254.32,
+        "2000": 267.5
       },
       "standard": {
         "schema_version": 1,
@@ -67352,23 +67217,12 @@
           }
         }
       },
-      "deepStatus": "unverified",
-      "deepVerified": false,
-      "deepReasons": [
-        {
-          "code": "second_read_mismatch",
-          "label": "Second read of the fact sheet found different numbers",
-          "detail": "first and second reads differ on: energy rate, energy parts, label date"
-        }
-      ],
+      "deepStatus": "verified",
+      "deepVerified": true,
+      "deepReasons": [],
       "deepValidation": {
-        "status": "unverified",
-        "reasons": [
-          {
-            "code": "second_read_mismatch",
-            "detail": "first and second reads differ on: energy rate, energy parts, label date"
-          }
-        ],
+        "status": "verified",
+        "reasons": [],
         "averages": [
           {
             "usageKwh": 500,
@@ -67400,13 +67254,9 @@
         ],
         "secondRead": {
           "method": "pdftotext-fixed",
-          "status": "mismatch",
-          "mismatchedFields": [
-            "energy rate",
-            "energy parts",
-            "label date"
-          ],
-          "detail": "first and second reads differ on: energy rate, energy parts, label date"
+          "status": "agree",
+          "mismatchedFields": [],
+          "detail": null
         },
         "date": {
           "labelDate": "2026-12-23",
@@ -72544,7 +72394,7 @@
       "dispute": null,
       "priceCorrection": null,
       "listingAdvertised1000": 11.8,
-      "priceChecked": false,
+      "priceChecked": true,
       "labelAdvertised1000": 11.8,
       "labelFailure": null,
       "inferredTdu": false,
@@ -72555,22 +72405,22 @@
       "enrollUrl": "https://enroll.bkvenergy.com/?promo=PTCALL0001",
       "feesCredits": "",
       "bills": {
-        "500": null,
-        "600": null,
-        "700": null,
-        "800": null,
-        "900": null,
-        "1000": null,
-        "1100": null,
-        "1200": null,
-        "1300": null,
-        "1400": null,
-        "1500": null,
-        "1600": null,
-        "1700": null,
-        "1800": null,
-        "1900": null,
-        "2000": null
+        "500": 60.62,
+        "600": 72.09,
+        "700": 83.57,
+        "800": 95.04,
+        "900": 106.52,
+        "1000": 117.99,
+        "1100": 129.47,
+        "1200": 140.94,
+        "1300": 152.42,
+        "1400": 163.89,
+        "1500": 175.37,
+        "1600": 186.85,
+        "1700": 198.32,
+        "1800": 209.8,
+        "1900": 221.27,
+        "2000": 232.75
       },
       "standard": {
         "schema_version": 1,
@@ -72664,23 +72514,12 @@
           }
         }
       },
-      "deepStatus": "unverified",
-      "deepVerified": false,
-      "deepReasons": [
-        {
-          "code": "second_read_mismatch",
-          "label": "Second read of the fact sheet found different numbers",
-          "detail": "first and second reads differ on: energy rate, energy parts, label date"
-        }
-      ],
+      "deepStatus": "verified",
+      "deepVerified": true,
+      "deepReasons": [],
       "deepValidation": {
-        "status": "unverified",
-        "reasons": [
-          {
-            "code": "second_read_mismatch",
-            "detail": "first and second reads differ on: energy rate, energy parts, label date"
-          }
-        ],
+        "status": "verified",
+        "reasons": [],
         "averages": [
           {
             "usageKwh": 500,
@@ -72712,13 +72551,9 @@
         ],
         "secondRead": {
           "method": "pdftotext-fixed",
-          "status": "mismatch",
-          "mismatchedFields": [
-            "energy rate",
-            "energy parts",
-            "label date"
-          ],
-          "detail": "first and second reads differ on: energy rate, energy parts, label date"
+          "status": "agree",
+          "mismatchedFields": [],
+          "detail": null
         },
         "date": {
           "labelDate": "2026-12-23",
@@ -73342,7 +73177,7 @@
       "dispute": null,
       "priceCorrection": null,
       "listingAdvertised1000": 10.9,
-      "priceChecked": false,
+      "priceChecked": true,
       "labelAdvertised1000": 10.9,
       "labelFailure": null,
       "inferredTdu": false,
@@ -73353,22 +73188,22 @@
       "enrollUrl": "https://gotrhythm.com/?rcid=power-to-choose&utm_source=powertochoose&utm_campaign=oncor&utm_medium=state-shopping&utm_term=DC3",
       "feesCredits": "",
       "bills": {
-        "500": null,
-        "600": null,
-        "700": null,
-        "800": null,
-        "900": null,
-        "1000": null,
-        "1100": null,
-        "1200": null,
-        "1300": null,
-        "1400": null,
-        "1500": null,
-        "1600": null,
-        "1700": null,
-        "1800": null,
-        "1900": null,
-        "2000": null
+        "500": 54.79,
+        "600": 65.94,
+        "700": 77.08,
+        "800": 88.23,
+        "900": 99.37,
+        "1000": 110.52,
+        "1100": 121.67,
+        "1200": 132.81,
+        "1300": 143.96,
+        "1400": 155.1,
+        "1500": 166.25,
+        "1600": 177.4,
+        "1700": 188.54,
+        "1800": 199.69,
+        "1900": 210.83,
+        "2000": 221.98
       },
       "standard": {
         "schema_version": 1,
@@ -73475,23 +73310,12 @@
           }
         }
       },
-      "deepStatus": "unverified",
-      "deepVerified": false,
-      "deepReasons": [
-        {
-          "code": "second_read_mismatch",
-          "label": "Second read of the fact sheet found different numbers",
-          "detail": "first and second reads differ on: energy rate, energy parts, label date"
-        }
-      ],
+      "deepStatus": "verified",
+      "deepVerified": true,
+      "deepReasons": [],
       "deepValidation": {
-        "status": "unverified",
-        "reasons": [
-          {
-            "code": "second_read_mismatch",
-            "detail": "first and second reads differ on: energy rate, energy parts, label date"
-          }
-        ],
+        "status": "verified",
+        "reasons": [],
         "averages": [
           {
             "usageKwh": 500,
@@ -73523,13 +73347,9 @@
         ],
         "secondRead": {
           "method": "pdftotext-fixed",
-          "status": "mismatch",
-          "mismatchedFields": [
-            "energy rate",
-            "energy parts",
-            "label date"
-          ],
-          "detail": "first and second reads differ on: energy rate, energy parts, label date"
+          "status": "agree",
+          "mismatchedFields": [],
+          "detail": null
         },
         "date": {
           "labelDate": "2026-12-23",
@@ -77340,7 +77160,7 @@
       "dispute": null,
       "priceCorrection": null,
       "listingAdvertised1000": 11.4,
-      "priceChecked": false,
+      "priceChecked": true,
       "labelAdvertised1000": 11.4,
       "labelFailure": null,
       "inferredTdu": false,
@@ -77351,22 +77171,22 @@
       "enrollUrl": "https://www.gotrhythm.com/?rcid=power-to-choose&utm_source=powertochoose&utm_content=aep-north&utm_campaign=powertochoose&utm_medium=state-shopping&utm_term=DC12",
       "feesCredits": "",
       "bills": {
-        "500": null,
-        "600": null,
-        "700": null,
-        "800": null,
-        "900": null,
-        "1000": null,
-        "1100": null,
-        "1200": null,
-        "1300": null,
-        "1400": null,
-        "1500": null,
-        "1600": null,
-        "1700": null,
-        "1800": null,
-        "1900": null,
-        "2000": null
+        "500": 56.37,
+        "600": 67.99,
+        "700": 79.62,
+        "800": 91.24,
+        "900": 102.87,
+        "1000": 114.49,
+        "1100": 126.12,
+        "1200": 137.74,
+        "1300": 149.37,
+        "1400": 160.99,
+        "1500": 172.62,
+        "1600": 184.24,
+        "1700": 195.87,
+        "1800": 207.49,
+        "1900": 219.12,
+        "2000": 230.74
       },
       "standard": {
         "schema_version": 1,
@@ -77473,23 +77293,12 @@
           }
         }
       },
-      "deepStatus": "unverified",
-      "deepVerified": false,
-      "deepReasons": [
-        {
-          "code": "second_read_mismatch",
-          "label": "Second read of the fact sheet found different numbers",
-          "detail": "first and second reads differ on: energy rate, energy parts, label date"
-        }
-      ],
+      "deepStatus": "verified",
+      "deepVerified": true,
+      "deepReasons": [],
       "deepValidation": {
-        "status": "unverified",
-        "reasons": [
-          {
-            "code": "second_read_mismatch",
-            "detail": "first and second reads differ on: energy rate, energy parts, label date"
-          }
-        ],
+        "status": "verified",
+        "reasons": [],
         "averages": [
           {
             "usageKwh": 500,
@@ -77521,13 +77330,9 @@
         ],
         "secondRead": {
           "method": "pdftotext-fixed",
-          "status": "mismatch",
-          "mismatchedFields": [
-            "energy rate",
-            "energy parts",
-            "label date"
-          ],
-          "detail": "first and second reads differ on: energy rate, energy parts, label date"
+          "status": "agree",
+          "mismatchedFields": [],
+          "detail": null
         },
         "date": {
           "labelDate": "2026-12-23",
@@ -117025,7 +116830,7 @@
       "dispute": null,
       "priceCorrection": null,
       "listingAdvertised1000": 10.9,
-      "priceChecked": false,
+      "priceChecked": true,
       "labelAdvertised1000": 10.9,
       "labelFailure": null,
       "inferredTdu": false,
@@ -117036,22 +116841,22 @@
       "enrollUrl": "https://www.energytexas.com/?rcid=power-to-choose&utm_source=powertochoose&utm_campaign=oncor&utm_medium=state-shopping&utm_term=NB3",
       "feesCredits": "",
       "bills": {
-        "500": null,
-        "600": null,
-        "700": null,
-        "800": null,
-        "900": null,
-        "1000": null,
-        "1100": null,
-        "1200": null,
-        "1300": null,
-        "1400": null,
-        "1500": null,
-        "1600": null,
-        "1700": null,
-        "1800": null,
-        "1900": null,
-        "2000": null
+        "500": 54.79,
+        "600": 65.94,
+        "700": 77.08,
+        "800": 88.23,
+        "900": 99.37,
+        "1000": 110.52,
+        "1100": 121.67,
+        "1200": 132.81,
+        "1300": 143.96,
+        "1400": 155.1,
+        "1500": 166.25,
+        "1600": 177.4,
+        "1700": 188.54,
+        "1800": 199.69,
+        "1900": 210.83,
+        "2000": 221.98
       },
       "standard": {
         "schema_version": 1,
@@ -117158,23 +116963,12 @@
           }
         }
       },
-      "deepStatus": "unverified",
-      "deepVerified": false,
-      "deepReasons": [
-        {
-          "code": "second_read_mismatch",
-          "label": "Second read of the fact sheet found different numbers",
-          "detail": "first and second reads differ on: energy rate, energy parts, label date"
-        }
-      ],
+      "deepStatus": "verified",
+      "deepVerified": true,
+      "deepReasons": [],
       "deepValidation": {
-        "status": "unverified",
-        "reasons": [
-          {
-            "code": "second_read_mismatch",
-            "detail": "first and second reads differ on: energy rate, energy parts, label date"
-          }
-        ],
+        "status": "verified",
+        "reasons": [],
         "averages": [
           {
             "usageKwh": 500,
@@ -117206,13 +117000,9 @@
         ],
         "secondRead": {
           "method": "pdftotext-fixed",
-          "status": "mismatch",
-          "mismatchedFields": [
-            "energy rate",
-            "energy parts",
-            "label date"
-          ],
-          "detail": "first and second reads differ on: energy rate, energy parts, label date"
+          "status": "agree",
+          "mismatchedFields": [],
+          "detail": null
         },
         "date": {
           "labelDate": "2026-12-23",
@@ -117697,7 +117487,7 @@
         {
           "code": "no_energy",
           "label": "No energy rate found",
-          "detail": "This month-to-month prepaid plan prints an average price of 16.4¢ at 1,000 kWh and a daily fee, but no fixed energy rate; the variable price can change each billing cycle."
+          "detail": "This month-to-month prepaid bundle plan prints a variable price with average prices of 17.9¢ at 500 kWh, 16.4¢ at 1,000 kWh and 15.7¢ at 2,000 kWh plus a daily fee, but no single energy rate; the price can change each billing cycle."
         }
       ],
       "deepValidation": {
@@ -117705,7 +117495,7 @@
         "reasons": [
           {
             "code": "no_energy",
-            "detail": "This month-to-month prepaid plan prints an average price of 16.4¢ at 1,000 kWh and a daily fee, but no fixed energy rate; the variable price can change each billing cycle."
+            "detail": "This month-to-month prepaid bundle plan prints a variable price with average prices of 17.9¢ at 500 kWh, 16.4¢ at 1,000 kWh and 15.7¢ at 2,000 kWh plus a daily fee, but no single energy rate; the price can change each billing cycle."
           }
         ],
         "averages": [
@@ -117757,7 +117547,7 @@
       "estimate": {
         "kind": "unpriced",
         "uncertain": true,
-        "note": "No estimate: This month-to-month prepaid plan prints an average price of 16.4¢ at 1,000 kWh and a daily fee, but no fixed energy rate; the variable price can change each billing cycle."
+        "note": "No estimate: This month-to-month prepaid bundle plan prints a variable price with average prices of 17.9¢ at 500 kWh, 16.4¢ at 1,000 kWh and 15.7¢ at 2,000 kWh plus a daily fee, but no single energy rate; the price can change each billing cycle."
       },
       "estimateBills": {
         "500": null,
@@ -122898,7 +122688,7 @@
       "dispute": null,
       "priceCorrection": null,
       "listingAdvertised1000": 12.9,
-      "priceChecked": false,
+      "priceChecked": true,
       "labelAdvertised1000": 12.9,
       "labelFailure": null,
       "inferredTdu": false,
@@ -122909,22 +122699,22 @@
       "enrollUrl": "https://enroll.bkvenergy.com/?promo=PTCALL0001",
       "feesCredits": "",
       "bills": {
-        "500": null,
-        "600": null,
-        "700": null,
-        "800": null,
-        "900": null,
-        "1000": null,
-        "1100": null,
-        "1200": null,
-        "1300": null,
-        "1400": null,
-        "1500": null,
-        "1600": null,
-        "1700": null,
-        "1800": null,
-        "1900": null,
-        "2000": null
+        "500": 66.02,
+        "600": 78.57,
+        "700": 91.13,
+        "800": 103.69,
+        "900": 116.24,
+        "1000": 128.8,
+        "1100": 141.35,
+        "1200": 153.91,
+        "1300": 166.47,
+        "1400": 179.02,
+        "1500": 191.58,
+        "1600": 204.13,
+        "1700": 216.69,
+        "1800": 229.24,
+        "1900": 241.8,
+        "2000": 254.36
       },
       "standard": {
         "schema_version": 1,
@@ -123018,23 +122808,12 @@
           }
         }
       },
-      "deepStatus": "unverified",
-      "deepVerified": false,
-      "deepReasons": [
-        {
-          "code": "second_read_mismatch",
-          "label": "Second read of the fact sheet found different numbers",
-          "detail": "first and second reads differ on: energy rate, energy parts, label date"
-        }
-      ],
+      "deepStatus": "verified",
+      "deepVerified": true,
+      "deepReasons": [],
       "deepValidation": {
-        "status": "unverified",
-        "reasons": [
-          {
-            "code": "second_read_mismatch",
-            "detail": "first and second reads differ on: energy rate, energy parts, label date"
-          }
-        ],
+        "status": "verified",
+        "reasons": [],
         "averages": [
           {
             "usageKwh": 500,
@@ -123066,13 +122845,9 @@
         ],
         "secondRead": {
           "method": "pdftotext-fixed",
-          "status": "mismatch",
-          "mismatchedFields": [
-            "energy rate",
-            "energy parts",
-            "label date"
-          ],
-          "detail": "first and second reads differ on: energy rate, energy parts, label date"
+          "status": "agree",
+          "mismatchedFields": [],
+          "detail": null
         },
         "date": {
           "labelDate": "2026-12-23",
@@ -123557,7 +123332,7 @@
         {
           "code": "no_energy",
           "label": "No energy rate found",
-          "detail": "This month-to-month prepaid plan prints an average price of 16.4¢ at 1,000 kWh and a daily fee, but no fixed energy rate; the variable price can change each billing cycle."
+          "detail": "This month-to-month prepaid bundle plan prints a variable price with average prices of 17.9¢ at 500 kWh, 16.4¢ at 1,000 kWh and 15.7¢ at 2,000 kWh plus a daily fee, but no single energy rate; the price can change each billing cycle."
         }
       ],
       "deepValidation": {
@@ -123565,7 +123340,7 @@
         "reasons": [
           {
             "code": "no_energy",
-            "detail": "This month-to-month prepaid plan prints an average price of 16.4¢ at 1,000 kWh and a daily fee, but no fixed energy rate; the variable price can change each billing cycle."
+            "detail": "This month-to-month prepaid bundle plan prints a variable price with average prices of 17.9¢ at 500 kWh, 16.4¢ at 1,000 kWh and 15.7¢ at 2,000 kWh plus a daily fee, but no single energy rate; the price can change each billing cycle."
           }
         ],
         "averages": [
@@ -123617,7 +123392,7 @@
       "estimate": {
         "kind": "unpriced",
         "uncertain": true,
-        "note": "No estimate: This month-to-month prepaid plan prints an average price of 16.4¢ at 1,000 kWh and a daily fee, but no fixed energy rate; the variable price can change each billing cycle."
+        "note": "No estimate: This month-to-month prepaid bundle plan prints a variable price with average prices of 17.9¢ at 500 kWh, 16.4¢ at 1,000 kWh and 15.7¢ at 2,000 kWh plus a daily fee, but no single energy rate; the price can change each billing cycle."
       },
       "estimateBills": {
         "500": null,
@@ -133758,7 +133533,7 @@
       "dispute": null,
       "priceCorrection": null,
       "listingAdvertised1000": 9.5,
-      "priceChecked": false,
+      "priceChecked": true,
       "labelAdvertised1000": 9.5,
       "labelFailure": null,
       "inferredTdu": false,
@@ -133769,22 +133544,22 @@
       "enrollUrl": "https://www.energytexas.com/?rcid=power-to-choose&utm_source=powertochoose&utm_campaign=aep-central&utm_medium=state-shopping&utm_term=NB6",
       "feesCredits": "",
       "bills": {
-        "500": null,
-        "600": null,
-        "700": null,
-        "800": null,
-        "900": null,
-        "1000": null,
-        "1100": null,
-        "1200": null,
-        "1300": null,
-        "1400": null,
-        "1500": null,
-        "1600": null,
-        "1700": null,
-        "1800": null,
-        "1900": null,
-        "2000": null
+        "500": 46.87,
+        "600": 56.59,
+        "700": 66.32,
+        "800": 76.05,
+        "900": 85.77,
+        "1000": 95.5,
+        "1100": 105.22,
+        "1200": 114.95,
+        "1300": 124.68,
+        "1400": 134.4,
+        "1500": 144.13,
+        "1600": 153.85,
+        "1700": 163.58,
+        "1800": 173.3,
+        "1900": 183.03,
+        "2000": 192.76
       },
       "standard": {
         "schema_version": 1,
@@ -133891,23 +133666,12 @@
           }
         }
       },
-      "deepStatus": "unverified",
-      "deepVerified": false,
-      "deepReasons": [
-        {
-          "code": "second_read_mismatch",
-          "label": "Second read of the fact sheet found different numbers",
-          "detail": "first and second reads differ on: energy rate, energy parts, label date"
-        }
-      ],
+      "deepStatus": "verified",
+      "deepVerified": true,
+      "deepReasons": [],
       "deepValidation": {
-        "status": "unverified",
-        "reasons": [
-          {
-            "code": "second_read_mismatch",
-            "detail": "first and second reads differ on: energy rate, energy parts, label date"
-          }
-        ],
+        "status": "verified",
+        "reasons": [],
         "averages": [
           {
             "usageKwh": 500,
@@ -133939,13 +133703,9 @@
         ],
         "secondRead": {
           "method": "pdftotext-fixed",
-          "status": "mismatch",
-          "mismatchedFields": [
-            "energy rate",
-            "energy parts",
-            "label date"
-          ],
-          "detail": "first and second reads differ on: energy rate, energy parts, label date"
+          "status": "agree",
+          "mismatchedFields": [],
+          "detail": null
         },
         "date": {
           "labelDate": "2026-12-23",
@@ -143665,7 +143425,7 @@
         {
           "code": "no_energy",
           "label": "No energy rate found",
-          "detail": "This month-to-month prepaid plan prints an average price of 17¢ at 1,000 kWh and a daily fee, but no fixed energy rate; the variable price can change each billing cycle."
+          "detail": "This month-to-month prepaid bundle plan prints a variable price with average prices of 18.6¢ at 500 kWh, 17¢ at 1,000 kWh and 16.2¢ at 2,000 kWh plus a daily fee, but no single energy rate; the price can change each billing cycle."
         }
       ],
       "deepValidation": {
@@ -143673,7 +143433,7 @@
         "reasons": [
           {
             "code": "no_energy",
-            "detail": "This month-to-month prepaid plan prints an average price of 17¢ at 1,000 kWh and a daily fee, but no fixed energy rate; the variable price can change each billing cycle."
+            "detail": "This month-to-month prepaid bundle plan prints a variable price with average prices of 18.6¢ at 500 kWh, 17¢ at 1,000 kWh and 16.2¢ at 2,000 kWh plus a daily fee, but no single energy rate; the price can change each billing cycle."
           }
         ],
         "averages": [
@@ -143725,7 +143485,7 @@
       "estimate": {
         "kind": "unpriced",
         "uncertain": true,
-        "note": "No estimate: This month-to-month prepaid plan prints an average price of 17¢ at 1,000 kWh and a daily fee, but no fixed energy rate; the variable price can change each billing cycle."
+        "note": "No estimate: This month-to-month prepaid bundle plan prints a variable price with average prices of 18.6¢ at 500 kWh, 17¢ at 1,000 kWh and 16.2¢ at 2,000 kWh plus a daily fee, but no single energy rate; the price can change each billing cycle."
       },
       "estimateBills": {
         "500": null,
@@ -161088,7 +160848,7 @@
       "dispute": null,
       "priceCorrection": null,
       "listingAdvertised1000": 12.1,
-      "priceChecked": false,
+      "priceChecked": true,
       "labelAdvertised1000": 12.1,
       "labelFailure": null,
       "inferredTdu": false,
@@ -161099,22 +160859,22 @@
       "enrollUrl": "https://enroll.bkvenergy.com/?promo=PTCALL0001",
       "feesCredits": "",
       "bills": {
-        "500": null,
-        "600": null,
-        "700": null,
-        "800": null,
-        "900": null,
-        "1000": null,
-        "1100": null,
-        "1200": null,
-        "1300": null,
-        "1400": null,
-        "1500": null,
-        "1600": null,
-        "1700": null,
-        "1800": null,
-        "1900": null,
-        "2000": null
+        "500": 62.02,
+        "600": 73.77,
+        "700": 85.53,
+        "800": 97.28,
+        "900": 109.04,
+        "1000": 120.79,
+        "1100": 132.55,
+        "1200": 144.3,
+        "1300": 156.06,
+        "1400": 167.81,
+        "1500": 179.57,
+        "1600": 191.32,
+        "1700": 203.08,
+        "1800": 214.84,
+        "1900": 226.59,
+        "2000": 238.35
       },
       "standard": {
         "schema_version": 1,
@@ -161208,23 +160968,12 @@
           }
         }
       },
-      "deepStatus": "unverified",
-      "deepVerified": false,
-      "deepReasons": [
-        {
-          "code": "second_read_mismatch",
-          "label": "Second read of the fact sheet found different numbers",
-          "detail": "first and second reads differ on: energy rate, energy parts, label date"
-        }
-      ],
+      "deepStatus": "verified",
+      "deepVerified": true,
+      "deepReasons": [],
       "deepValidation": {
-        "status": "unverified",
-        "reasons": [
-          {
-            "code": "second_read_mismatch",
-            "detail": "first and second reads differ on: energy rate, energy parts, label date"
-          }
-        ],
+        "status": "verified",
+        "reasons": [],
         "averages": [
           {
             "usageKwh": 500,
@@ -161256,13 +161005,9 @@
         ],
         "secondRead": {
           "method": "pdftotext-fixed",
-          "status": "mismatch",
-          "mismatchedFields": [
-            "energy rate",
-            "energy parts",
-            "label date"
-          ],
-          "detail": "first and second reads differ on: energy rate, energy parts, label date"
+          "status": "agree",
+          "mismatchedFields": [],
+          "detail": null
         },
         "date": {
           "labelDate": "2026-12-23",
@@ -165597,7 +165342,7 @@
       "dispute": null,
       "priceCorrection": null,
       "listingAdvertised1000": 13.6,
-      "priceChecked": false,
+      "priceChecked": true,
       "labelAdvertised1000": 13.6,
       "labelFailure": null,
       "inferredTdu": false,
@@ -165608,22 +165353,22 @@
       "enrollUrl": "https://www.gotrhythm.com/?rcid=power-to-choose&utm_source=powertochoose&utm_content=oncor&utm_campaign=powertochoose&utm_medium=state-shopping&utm_term=DC24",
       "feesCredits": "",
       "bills": {
-        "500": null,
-        "600": null,
-        "700": null,
-        "800": null,
-        "900": null,
-        "1000": null,
-        "1100": null,
-        "1200": null,
-        "1300": null,
-        "1400": null,
-        "1500": null,
-        "1600": null,
-        "1700": null,
-        "1800": null,
-        "1900": null,
-        "2000": null
+        "500": 68.29,
+        "600": 82.14,
+        "700": 95.98,
+        "800": 109.83,
+        "900": 123.67,
+        "1000": 137.52,
+        "1100": 151.37,
+        "1200": 165.21,
+        "1300": 179.06,
+        "1400": 192.9,
+        "1500": 206.75,
+        "1600": 220.6,
+        "1700": 234.44,
+        "1800": 248.29,
+        "1900": 262.13,
+        "2000": 275.98
       },
       "standard": {
         "schema_version": 1,
@@ -165730,23 +165475,12 @@
           }
         }
       },
-      "deepStatus": "unverified",
-      "deepVerified": false,
-      "deepReasons": [
-        {
-          "code": "second_read_mismatch",
-          "label": "Second read of the fact sheet found different numbers",
-          "detail": "first and second reads differ on: energy rate, energy parts, label date"
-        }
-      ],
+      "deepStatus": "verified",
+      "deepVerified": true,
+      "deepReasons": [],
       "deepValidation": {
-        "status": "unverified",
-        "reasons": [
-          {
-            "code": "second_read_mismatch",
-            "detail": "first and second reads differ on: energy rate, energy parts, label date"
-          }
-        ],
+        "status": "verified",
+        "reasons": [],
         "averages": [
           {
             "usageKwh": 500,
@@ -165778,13 +165512,9 @@
         ],
         "secondRead": {
           "method": "pdftotext-fixed",
-          "status": "mismatch",
-          "mismatchedFields": [
-            "energy rate",
-            "energy parts",
-            "label date"
-          ],
-          "detail": "first and second reads differ on: energy rate, energy parts, label date"
+          "status": "agree",
+          "mismatchedFields": [],
+          "detail": null
         },
         "date": {
           "labelDate": "2026-12-23",
@@ -175444,7 +175174,7 @@
       "dispute": null,
       "priceCorrection": null,
       "listingAdvertised1000": 10.8,
-      "priceChecked": false,
+      "priceChecked": true,
       "labelAdvertised1000": 10.8,
       "labelFailure": null,
       "inferredTdu": false,
@@ -175455,22 +175185,22 @@
       "enrollUrl": "https://www.energytexas.com/?rcid=power-to-choose&utm_source=powertochoose&utm_campaign=oncor&utm_medium=state-shopping&utm_term=NB6",
       "feesCredits": "",
       "bills": {
-        "500": null,
-        "600": null,
-        "700": null,
-        "800": null,
-        "900": null,
-        "1000": null,
-        "1100": null,
-        "1200": null,
-        "1300": null,
-        "1400": null,
-        "1500": null,
-        "1600": null,
-        "1700": null,
-        "1800": null,
-        "1900": null,
-        "2000": null
+        "500": 54.29,
+        "600": 65.34,
+        "700": 76.38,
+        "800": 87.43,
+        "900": 98.47,
+        "1000": 109.52,
+        "1100": 120.57,
+        "1200": 131.61,
+        "1300": 142.66,
+        "1400": 153.7,
+        "1500": 164.75,
+        "1600": 175.8,
+        "1700": 186.84,
+        "1800": 197.89,
+        "1900": 208.93,
+        "2000": 219.98
       },
       "standard": {
         "schema_version": 1,
@@ -175577,23 +175307,12 @@
           }
         }
       },
-      "deepStatus": "unverified",
-      "deepVerified": false,
-      "deepReasons": [
-        {
-          "code": "second_read_mismatch",
-          "label": "Second read of the fact sheet found different numbers",
-          "detail": "first and second reads differ on: energy rate, energy parts, label date"
-        }
-      ],
+      "deepStatus": "verified",
+      "deepVerified": true,
+      "deepReasons": [],
       "deepValidation": {
-        "status": "unverified",
-        "reasons": [
-          {
-            "code": "second_read_mismatch",
-            "detail": "first and second reads differ on: energy rate, energy parts, label date"
-          }
-        ],
+        "status": "verified",
+        "reasons": [],
         "averages": [
           {
             "usageKwh": 500,
@@ -175625,13 +175344,9 @@
         ],
         "secondRead": {
           "method": "pdftotext-fixed",
-          "status": "mismatch",
-          "mismatchedFields": [
-            "energy rate",
-            "energy parts",
-            "label date"
-          ],
-          "detail": "first and second reads differ on: energy rate, energy parts, label date"
+          "status": "agree",
+          "mismatchedFields": [],
+          "detail": null
         },
         "date": {
           "labelDate": "2026-12-23",
@@ -204696,7 +204411,7 @@
       "dispute": null,
       "priceCorrection": null,
       "listingAdvertised1000": 13.3,
-      "priceChecked": false,
+      "priceChecked": true,
       "labelAdvertised1000": 13.3,
       "labelFailure": null,
       "inferredTdu": false,
@@ -204707,22 +204422,22 @@
       "enrollUrl": "https://enroll.bkvenergy.com/?promo=PTCALL0001",
       "feesCredits": "",
       "bills": {
-        "500": null,
-        "600": null,
-        "700": null,
-        "800": null,
-        "900": null,
-        "1000": null,
-        "1100": null,
-        "1200": null,
-        "1300": null,
-        "1400": null,
-        "1500": null,
-        "1600": null,
-        "1700": null,
-        "1800": null,
-        "1900": null,
-        "2000": null
+        "500": 68.83,
+        "600": 81.61,
+        "700": 94.4,
+        "800": 107.19,
+        "900": 119.97,
+        "1000": 132.76,
+        "1100": 145.54,
+        "1200": 158.33,
+        "1300": 171.11,
+        "1400": 183.9,
+        "1500": 196.69,
+        "1600": 209.47,
+        "1700": 222.26,
+        "1800": 235.04,
+        "1900": 247.83,
+        "2000": 260.61
       },
       "standard": {
         "schema_version": 1,
@@ -204816,23 +204531,12 @@
           }
         }
       },
-      "deepStatus": "unverified",
-      "deepVerified": false,
-      "deepReasons": [
-        {
-          "code": "second_read_mismatch",
-          "label": "Second read of the fact sheet found different numbers",
-          "detail": "first and second reads differ on: energy rate, energy parts, label date"
-        }
-      ],
+      "deepStatus": "verified",
+      "deepVerified": true,
+      "deepReasons": [],
       "deepValidation": {
-        "status": "unverified",
-        "reasons": [
-          {
-            "code": "second_read_mismatch",
-            "detail": "first and second reads differ on: energy rate, energy parts, label date"
-          }
-        ],
+        "status": "verified",
+        "reasons": [],
         "averages": [
           {
             "usageKwh": 500,
@@ -204864,13 +204568,9 @@
         ],
         "secondRead": {
           "method": "pdftotext-fixed",
-          "status": "mismatch",
-          "mismatchedFields": [
-            "energy rate",
-            "energy parts",
-            "label date"
-          ],
-          "detail": "first and second reads differ on: energy rate, energy parts, label date"
+          "status": "agree",
+          "mismatchedFields": [],
+          "detail": null
         },
         "date": {
           "labelDate": "2026-12-23",
@@ -206043,7 +205743,7 @@
       "dispute": null,
       "priceCorrection": null,
       "listingAdvertised1000": 13.6,
-      "priceChecked": false,
+      "priceChecked": true,
       "labelAdvertised1000": 13.6,
       "labelFailure": null,
       "inferredTdu": false,
@@ -206054,22 +205754,22 @@
       "enrollUrl": "https://www.energytexas.com/?rcid=power-to-choose&utm_source=powertochoose&utm_content=oncor&utm_campaign=powertochoose&utm_medium=state-shopping&utm_term=NB24",
       "feesCredits": "",
       "bills": {
-        "500": null,
-        "600": null,
-        "700": null,
-        "800": null,
-        "900": null,
-        "1000": null,
-        "1100": null,
-        "1200": null,
-        "1300": null,
-        "1400": null,
-        "1500": null,
-        "1600": null,
-        "1700": null,
-        "1800": null,
-        "1900": null,
-        "2000": null
+        "500": 68.29,
+        "600": 82.14,
+        "700": 95.98,
+        "800": 109.83,
+        "900": 123.67,
+        "1000": 137.52,
+        "1100": 151.37,
+        "1200": 165.21,
+        "1300": 179.06,
+        "1400": 192.9,
+        "1500": 206.75,
+        "1600": 220.6,
+        "1700": 234.44,
+        "1800": 248.29,
+        "1900": 262.13,
+        "2000": 275.98
       },
       "standard": {
         "schema_version": 1,
@@ -206176,23 +205876,12 @@
           }
         }
       },
-      "deepStatus": "unverified",
-      "deepVerified": false,
-      "deepReasons": [
-        {
-          "code": "second_read_mismatch",
-          "label": "Second read of the fact sheet found different numbers",
-          "detail": "first and second reads differ on: energy rate, energy parts, label date"
-        }
-      ],
+      "deepStatus": "verified",
+      "deepVerified": true,
+      "deepReasons": [],
       "deepValidation": {
-        "status": "unverified",
-        "reasons": [
-          {
-            "code": "second_read_mismatch",
-            "detail": "first and second reads differ on: energy rate, energy parts, label date"
-          }
-        ],
+        "status": "verified",
+        "reasons": [],
         "averages": [
           {
             "usageKwh": 500,
@@ -206224,13 +205913,9 @@
         ],
         "secondRead": {
           "method": "pdftotext-fixed",
-          "status": "mismatch",
-          "mismatchedFields": [
-            "energy rate",
-            "energy parts",
-            "label date"
-          ],
-          "detail": "first and second reads differ on: energy rate, energy parts, label date"
+          "status": "agree",
+          "mismatchedFields": [],
+          "detail": null
         },
         "date": {
           "labelDate": "2026-12-23",
@@ -206618,7 +206303,7 @@
       "dispute": null,
       "priceCorrection": null,
       "listingAdvertised1000": 14.1,
-      "priceChecked": false,
+      "priceChecked": true,
       "labelAdvertised1000": 14.1,
       "labelFailure": null,
       "inferredTdu": false,
@@ -206629,22 +206314,22 @@
       "enrollUrl": "https://www.gotrhythm.com/?rcid=power-to-choose&utm_source=powertochoose&utm_content=aep-north&utm_campaign=powertochoose&utm_medium=state-shopping&utm_term=DC36",
       "feesCredits": "",
       "bills": {
-        "500": null,
-        "600": null,
-        "700": null,
-        "800": null,
-        "900": null,
-        "1000": null,
-        "1100": null,
-        "1200": null,
-        "1300": null,
-        "1400": null,
-        "1500": null,
-        "1600": null,
-        "1700": null,
-        "1800": null,
-        "1900": null,
-        "2000": null
+        "500": 69.87,
+        "600": 84.19,
+        "700": 98.52,
+        "800": 112.84,
+        "900": 127.17,
+        "1000": 141.49,
+        "1100": 155.82,
+        "1200": 170.14,
+        "1300": 184.47,
+        "1400": 198.79,
+        "1500": 213.12,
+        "1600": 227.44,
+        "1700": 241.77,
+        "1800": 256.09,
+        "1900": 270.42,
+        "2000": 284.74
       },
       "standard": {
         "schema_version": 1,
@@ -206751,23 +206436,12 @@
           }
         }
       },
-      "deepStatus": "unverified",
-      "deepVerified": false,
-      "deepReasons": [
-        {
-          "code": "second_read_mismatch",
-          "label": "Second read of the fact sheet found different numbers",
-          "detail": "first and second reads differ on: energy rate, energy parts, label date"
-        }
-      ],
+      "deepStatus": "verified",
+      "deepVerified": true,
+      "deepReasons": [],
       "deepValidation": {
-        "status": "unverified",
-        "reasons": [
-          {
-            "code": "second_read_mismatch",
-            "detail": "first and second reads differ on: energy rate, energy parts, label date"
-          }
-        ],
+        "status": "verified",
+        "reasons": [],
         "averages": [
           {
             "usageKwh": 500,
@@ -206799,13 +206473,9 @@
         ],
         "secondRead": {
           "method": "pdftotext-fixed",
-          "status": "mismatch",
-          "mismatchedFields": [
-            "energy rate",
-            "energy parts",
-            "label date"
-          ],
-          "detail": "first and second reads differ on: energy rate, energy parts, label date"
+          "status": "agree",
+          "mismatchedFields": [],
+          "detail": null
         },
         "date": {
           "labelDate": "2026-12-23",
@@ -226995,7 +226665,7 @@
       "dispute": null,
       "priceCorrection": null,
       "listingAdvertised1000": 9.6,
-      "priceChecked": false,
+      "priceChecked": true,
       "labelAdvertised1000": 9.6,
       "labelFailure": null,
       "inferredTdu": false,
@@ -227006,22 +226676,22 @@
       "enrollUrl": "https://www.energytexas.com/?rcid=power-to-choose&utm_source=powertochoose&utm_campaign=aep-central&utm_medium=state-shopping&utm_term=NB3",
       "feesCredits": "",
       "bills": {
-        "500": null,
-        "600": null,
-        "700": null,
-        "800": null,
-        "900": null,
-        "1000": null,
-        "1100": null,
-        "1200": null,
-        "1300": null,
-        "1400": null,
-        "1500": null,
-        "1600": null,
-        "1700": null,
-        "1800": null,
-        "1900": null,
-        "2000": null
+        "500": 47.37,
+        "600": 57.19,
+        "700": 67.02,
+        "800": 76.85,
+        "900": 86.67,
+        "1000": 96.5,
+        "1100": 106.32,
+        "1200": 116.15,
+        "1300": 125.98,
+        "1400": 135.8,
+        "1500": 145.63,
+        "1600": 155.45,
+        "1700": 165.28,
+        "1800": 175.1,
+        "1900": 184.93,
+        "2000": 194.76
       },
       "standard": {
         "schema_version": 1,
@@ -227128,23 +226798,12 @@
           }
         }
       },
-      "deepStatus": "unverified",
-      "deepVerified": false,
-      "deepReasons": [
-        {
-          "code": "second_read_mismatch",
-          "label": "Second read of the fact sheet found different numbers",
-          "detail": "first and second reads differ on: energy rate, energy parts, label date"
-        }
-      ],
+      "deepStatus": "verified",
+      "deepVerified": true,
+      "deepReasons": [],
       "deepValidation": {
-        "status": "unverified",
-        "reasons": [
-          {
-            "code": "second_read_mismatch",
-            "detail": "first and second reads differ on: energy rate, energy parts, label date"
-          }
-        ],
+        "status": "verified",
+        "reasons": [],
         "averages": [
           {
             "usageKwh": 500,
@@ -227176,13 +226835,9 @@
         ],
         "secondRead": {
           "method": "pdftotext-fixed",
-          "status": "mismatch",
-          "mismatchedFields": [
-            "energy rate",
-            "energy parts",
-            "label date"
-          ],
-          "detail": "first and second reads differ on: energy rate, energy parts, label date"
+          "status": "agree",
+          "mismatchedFields": [],
+          "detail": null
         },
         "date": {
           "labelDate": "2026-12-23",
@@ -237544,7 +237199,7 @@
       "dispute": null,
       "priceCorrection": null,
       "listingAdvertised1000": 13.4,
-      "priceChecked": false,
+      "priceChecked": true,
       "labelAdvertised1000": 13.4,
       "labelFailure": null,
       "inferredTdu": false,
@@ -237555,22 +237210,22 @@
       "enrollUrl": "https://www.gotrhythm.com/?rcid=power-to-choose&utm_source=powertochoose&utm_content=aep-north&utm_campaign=powertochoose&utm_medium=state-shopping&utm_term=DC24",
       "feesCredits": "",
       "bills": {
-        "500": null,
-        "600": null,
-        "700": null,
-        "800": null,
-        "900": null,
-        "1000": null,
-        "1100": null,
-        "1200": null,
-        "1300": null,
-        "1400": null,
-        "1500": null,
-        "1600": null,
-        "1700": null,
-        "1800": null,
-        "1900": null,
-        "2000": null
+        "500": 66.37,
+        "600": 79.99,
+        "700": 93.62,
+        "800": 107.24,
+        "900": 120.87,
+        "1000": 134.49,
+        "1100": 148.12,
+        "1200": 161.74,
+        "1300": 175.37,
+        "1400": 188.99,
+        "1500": 202.62,
+        "1600": 216.24,
+        "1700": 229.87,
+        "1800": 243.49,
+        "1900": 257.12,
+        "2000": 270.74
       },
       "standard": {
         "schema_version": 1,
@@ -237677,23 +237332,12 @@
           }
         }
       },
-      "deepStatus": "unverified",
-      "deepVerified": false,
-      "deepReasons": [
-        {
-          "code": "second_read_mismatch",
-          "label": "Second read of the fact sheet found different numbers",
-          "detail": "first and second reads differ on: energy rate, energy parts, label date"
-        }
-      ],
+      "deepStatus": "verified",
+      "deepVerified": true,
+      "deepReasons": [],
       "deepValidation": {
-        "status": "unverified",
-        "reasons": [
-          {
-            "code": "second_read_mismatch",
-            "detail": "first and second reads differ on: energy rate, energy parts, label date"
-          }
-        ],
+        "status": "verified",
+        "reasons": [],
         "averages": [
           {
             "usageKwh": 500,
@@ -237725,13 +237369,9 @@
         ],
         "secondRead": {
           "method": "pdftotext-fixed",
-          "status": "mismatch",
-          "mismatchedFields": [
-            "energy rate",
-            "energy parts",
-            "label date"
-          ],
-          "detail": "first and second reads differ on: energy rate, energy parts, label date"
+          "status": "agree",
+          "mismatchedFields": [],
+          "detail": null
         },
         "date": {
           "labelDate": "2026-12-23",
@@ -242847,7 +242487,7 @@
       "dispute": null,
       "priceCorrection": null,
       "listingAdvertised1000": 9.5,
-      "priceChecked": false,
+      "priceChecked": true,
       "labelAdvertised1000": 9.5,
       "labelFailure": null,
       "inferredTdu": false,
@@ -242858,22 +242498,22 @@
       "enrollUrl": "https://gotrhythm.com/?rcid=power-to-choose&utm_source=powertochoose&utm_campaign=aep-central&utm_medium=state-shopping&utm_term=DC6",
       "feesCredits": "",
       "bills": {
-        "500": null,
-        "600": null,
-        "700": null,
-        "800": null,
-        "900": null,
-        "1000": null,
-        "1100": null,
-        "1200": null,
-        "1300": null,
-        "1400": null,
-        "1500": null,
-        "1600": null,
-        "1700": null,
-        "1800": null,
-        "1900": null,
-        "2000": null
+        "500": 46.87,
+        "600": 56.59,
+        "700": 66.32,
+        "800": 76.05,
+        "900": 85.77,
+        "1000": 95.5,
+        "1100": 105.22,
+        "1200": 114.95,
+        "1300": 124.68,
+        "1400": 134.4,
+        "1500": 144.13,
+        "1600": 153.85,
+        "1700": 163.58,
+        "1800": 173.3,
+        "1900": 183.03,
+        "2000": 192.76
       },
       "standard": {
         "schema_version": 1,
@@ -242980,23 +242620,12 @@
           }
         }
       },
-      "deepStatus": "unverified",
-      "deepVerified": false,
-      "deepReasons": [
-        {
-          "code": "second_read_mismatch",
-          "label": "Second read of the fact sheet found different numbers",
-          "detail": "first and second reads differ on: energy rate, energy parts, label date"
-        }
-      ],
+      "deepStatus": "verified",
+      "deepVerified": true,
+      "deepReasons": [],
       "deepValidation": {
-        "status": "unverified",
-        "reasons": [
-          {
-            "code": "second_read_mismatch",
-            "detail": "first and second reads differ on: energy rate, energy parts, label date"
-          }
-        ],
+        "status": "verified",
+        "reasons": [],
         "averages": [
           {
             "usageKwh": 500,
@@ -243028,13 +242657,9 @@
         ],
         "secondRead": {
           "method": "pdftotext-fixed",
-          "status": "mismatch",
-          "mismatchedFields": [
-            "energy rate",
-            "energy parts",
-            "label date"
-          ],
-          "detail": "first and second reads differ on: energy rate, energy parts, label date"
+          "status": "agree",
+          "mismatchedFields": [],
+          "detail": null
         },
         "date": {
           "labelDate": "2026-12-23",
@@ -249551,7 +249176,7 @@
       "dispute": null,
       "priceCorrection": null,
       "listingAdvertised1000": 14.9,
-      "priceChecked": false,
+      "priceChecked": true,
       "labelAdvertised1000": 14.9,
       "labelFailure": null,
       "inferredTdu": false,
@@ -249562,22 +249187,22 @@
       "enrollUrl": "https://www.energytexas.com/?rcid=power-to-choose&utm_source=powertochoose&utm_content=tnmp&utm_campaign=powertochoose&utm_medium=state-shopping&utm_term=NB24",
       "feesCredits": "",
       "bills": {
-        "500": null,
-        "600": null,
-        "700": null,
-        "800": null,
-        "900": null,
-        "1000": null,
-        "1100": null,
-        "1200": null,
-        "1300": null,
-        "1400": null,
-        "1500": null,
-        "1600": null,
-        "1700": null,
-        "1800": null,
-        "1900": null,
-        "2000": null
+        "500": 76.03,
+        "600": 90.72,
+        "700": 105.41,
+        "800": 120.1,
+        "900": 134.8,
+        "1000": 149.49,
+        "1100": 164.18,
+        "1200": 178.88,
+        "1300": 193.57,
+        "1400": 208.26,
+        "1500": 222.96,
+        "1600": 237.65,
+        "1700": 252.34,
+        "1800": 267.03,
+        "1900": 281.73,
+        "2000": 296.42
       },
       "standard": {
         "schema_version": 1,
@@ -249684,23 +249309,12 @@
           }
         }
       },
-      "deepStatus": "unverified",
-      "deepVerified": false,
-      "deepReasons": [
-        {
-          "code": "second_read_mismatch",
-          "label": "Second read of the fact sheet found different numbers",
-          "detail": "first and second reads differ on: energy rate, energy parts, label date"
-        }
-      ],
+      "deepStatus": "verified",
+      "deepVerified": true,
+      "deepReasons": [],
       "deepValidation": {
-        "status": "unverified",
-        "reasons": [
-          {
-            "code": "second_read_mismatch",
-            "detail": "first and second reads differ on: energy rate, energy parts, label date"
-          }
-        ],
+        "status": "verified",
+        "reasons": [],
         "averages": [
           {
             "usageKwh": 500,
@@ -249732,13 +249346,9 @@
         ],
         "secondRead": {
           "method": "pdftotext-fixed",
-          "status": "mismatch",
-          "mismatchedFields": [
-            "energy rate",
-            "energy parts",
-            "label date"
-          ],
-          "detail": "first and second reads differ on: energy rate, energy parts, label date"
+          "status": "agree",
+          "mismatchedFields": [],
+          "detail": null
         },
         "date": {
           "labelDate": "2026-12-23",
@@ -256092,19 +255702,14 @@
   "usageSource": "EIA Texas average month shape (August about 1.8× April); Texas Electricity Examiner home-size table (Dec 2026); 0.63 kWh per sq ft per month. Estimate only.",
   "validationReport": {
     "total": 944,
-    "verified": 856,
+    "verified": 882,
     "allIn": 10,
-    "failed": 78,
+    "failed": 52,
     "reasons": [
       {
         "code": "time_of_use",
         "label": "Time-of-use rates (no single rate)",
         "count": 41
-      },
-      {
-        "code": "second_read_mismatch",
-        "label": "Second read of the fact sheet found different numbers",
-        "count": 26
       },
       {
         "code": "tiered",
@@ -256118,8 +255723,8 @@
       }
     ],
     "secondRead": {
-      "agree": 918,
-      "mismatch": 26,
+      "agree": 944,
+      "mismatch": 0,
       "unavailable": 0,
       "byMethod": {
         "pdftotext-fixed": 915,
