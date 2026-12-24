@@ -8,12 +8,12 @@
     "labelsAsOfLabel": "Dec 24, 2026 · 12:15 PM CT",
     "total": 879,
     "readable": 879,
-    "verified": 817,
-    "fixedVerified": 764,
+    "verified": 864,
+    "fixedVerified": 811,
     "allIn": 10,
     "mismatch": 0,
-    "timeOfUse": 41,
-    "tiered": 6,
+    "timeOfUse": 0,
+    "tiered": 0,
     "noEnergy": 5,
     "stale": 0,
     "ambiguous": 0,
@@ -41,8 +41,8 @@
       "delivery2027Effective": "2027-01-01",
       "agreement": 87.7,
       "plans": 158,
-      "verified": 149,
-      "fixedVerified": 139,
+      "verified": 155,
+      "fixedVerified": 145,
       "energyMin": 2.23,
       "energyMedian": 6.2,
       "energyMax": 15.5,
@@ -61,12 +61,12 @@
       "delivery2027Effective": "2027-01-01",
       "agreement": 96.2,
       "plans": 160,
-      "verified": 148,
-      "fixedVerified": 138,
+      "verified": 157,
+      "fixedVerified": 147,
       "energyMin": 2.68,
-      "energyMedian": 6.24,
+      "energyMedian": 6.25,
       "energyMax": 14.3,
-      "advertisedMedian": 13.15,
+      "advertisedMedian": 13.2,
       "coop": false
     },
     {
@@ -81,10 +81,10 @@
       "delivery2027Effective": "2027-01-01",
       "agreement": 94.5,
       "plans": 155,
-      "verified": 143,
-      "fixedVerified": 133,
+      "verified": 152,
+      "fixedVerified": 142,
       "energyMin": 2.89,
-      "energyMedian": 6.1,
+      "energyMedian": 6.14,
       "energyMax": 15.8,
       "advertisedMedian": 11.9,
       "coop": false
@@ -101,8 +101,8 @@
       "delivery2027Effective": "2027-01-01",
       "agreement": 95.2,
       "plans": 154,
-      "verified": 143,
-      "fixedVerified": 133,
+      "verified": 151,
+      "fixedVerified": 141,
       "energyMin": 3.11,
       "energyMedian": 7.11,
       "energyMax": 16.7,
@@ -121,10 +121,10 @@
       "delivery2027Effective": "2027-01-01",
       "agreement": 79.8,
       "plans": 155,
-      "verified": 143,
-      "fixedVerified": 133,
+      "verified": 152,
+      "fixedVerified": 142,
       "energyMin": 2.28,
-      "energyMedian": 6.4,
+      "energyMedian": 6.45,
       "energyMax": 15.7,
       "advertisedMedian": 14.9,
       "coop": false
@@ -141,12 +141,12 @@
       "delivery2027Effective": "2027-01-01",
       "agreement": 100,
       "plans": 96,
-      "verified": 90,
-      "fixedVerified": 88,
+      "verified": 96,
+      "fixedVerified": 94,
       "energyMin": 4.3,
       "energyMedian": 7.3,
       "energyMax": 16.042,
-      "advertisedMedian": 13.45,
+      "advertisedMedian": 13.5,
       "coop": false
     },
     {
@@ -3573,14 +3573,14 @@
       "credits": [],
       "creditsListed": [],
       "creditApplied": false,
-      "validation": "time_of_use",
-      "labelValidation": "time_of_use",
+      "validation": "match",
+      "labelValidation": "match",
       "labelMatch": "current",
       "disputed": false,
       "dispute": null,
       "priceCorrection": null,
       "listingAdvertised1000": 11.6,
-      "priceChecked": false,
+      "priceChecked": true,
       "labelAdvertised1000": 11.6,
       "labelFailure": null,
       "inferredTdu": false,
@@ -3591,22 +3591,22 @@
       "enrollUrl": "https://signup.chariotenergy.com//Home/index?ProductCode=RNR24001671&Promo=GqAtunAVIGY=",
       "feesCredits": "",
       "bills": {
-        "500": null,
-        "600": null,
-        "700": null,
-        "800": null,
-        "900": null,
-        "1000": null,
-        "1100": null,
-        "1200": null,
-        "1300": null,
-        "1400": null,
-        "1500": null,
-        "1600": null,
-        "1700": null,
-        "1800": null,
-        "1900": null,
-        "2000": null
+        "500": 64.75,
+        "600": 75.06,
+        "700": 85.37,
+        "800": 95.68,
+        "900": 105.99,
+        "1000": 116.3,
+        "1100": 126.61,
+        "1200": 136.93,
+        "1300": 147.24,
+        "1400": 157.55,
+        "1500": 167.86,
+        "1600": 178.17,
+        "1700": 188.48,
+        "1800": 198.79,
+        "1900": 209.1,
+        "2000": 219.42
       },
       "standard": {
         "schema_version": 1,
@@ -3705,49 +3705,38 @@
           }
         }
       },
-      "deepStatus": "unverified",
-      "deepVerified": false,
-      "deepReasons": [
-        {
-          "code": "time_of_use",
-          "label": "Time-of-use rates (no single rate)",
-          "detail": "The label is time-of-use, so no single energy rate describes the bill."
-        }
-      ],
+      "deepStatus": "verified",
+      "deepVerified": true,
+      "deepReasons": [],
       "deepValidation": {
-        "status": "unverified",
-        "reasons": [
-          {
-            "code": "time_of_use",
-            "detail": "The label is time-of-use, so no single energy rate describes the bill."
-          }
-        ],
+        "status": "verified",
+        "reasons": [],
         "averages": [
           {
             "usageKwh": 500,
             "stated": 12.9,
-            "computedNoCredit": null,
-            "computedWithCredit": null,
-            "diff": null,
-            "pass": null,
+            "computedNoCredit": 12.949,
+            "computedWithCredit": 12.949,
+            "diff": 0.049,
+            "pass": true,
             "usedCredit": false
           },
           {
             "usageKwh": 1000,
             "stated": 11.6,
-            "computedNoCredit": null,
-            "computedWithCredit": null,
-            "diff": null,
-            "pass": null,
+            "computedNoCredit": 11.63,
+            "computedWithCredit": 11.63,
+            "diff": 0.03,
+            "pass": true,
             "usedCredit": false
           },
           {
             "usageKwh": 2000,
             "stated": 11,
-            "computedNoCredit": null,
-            "computedWithCredit": null,
-            "diff": null,
-            "pass": null,
+            "computedNoCredit": 10.971,
+            "computedWithCredit": 10.971,
+            "diff": 0.029,
+            "pass": true,
             "usedCredit": false
           }
         ],
@@ -3764,8 +3753,8 @@
         },
         "advertised": {
           "price": 11.6,
-          "implied": null,
-          "labelValidation": "time_of_use"
+          "implied": 11.630299999999998,
+          "labelValidation": "match"
         }
       },
       "estimate": {
@@ -7566,14 +7555,14 @@
       "credits": [],
       "creditsListed": [],
       "creditApplied": false,
-      "validation": "time_of_use",
-      "labelValidation": "time_of_use",
+      "validation": "match",
+      "labelValidation": "match",
       "labelMatch": "current",
       "disputed": false,
       "dispute": null,
       "priceCorrection": null,
       "listingAdvertised1000": 9.5,
-      "priceChecked": false,
+      "priceChecked": true,
       "labelAdvertised1000": 9.5,
       "labelFailure": null,
       "inferredTdu": false,
@@ -7584,22 +7573,22 @@
       "enrollUrl": "https://amigoenergy.com/lp/ptcsl/?utm_source=powertochoose&utm_medium=referral&utm_campaign=ST",
       "feesCredits": "",
       "bills": {
-        "500": null,
-        "600": null,
-        "700": null,
-        "800": null,
-        "900": null,
-        "1000": null,
-        "1100": null,
-        "1200": null,
-        "1300": null,
-        "1400": null,
-        "1500": null,
-        "1600": null,
-        "1700": null,
-        "1800": null,
-        "1900": null,
-        "2000": null
+        "500": 51.26,
+        "600": 60.04,
+        "700": 68.81,
+        "800": 77.58,
+        "900": 86.35,
+        "1000": 95.12,
+        "1100": 103.9,
+        "1200": 112.67,
+        "1300": 121.44,
+        "1400": 130.21,
+        "1500": 138.98,
+        "1600": 147.75,
+        "1700": 156.53,
+        "1800": 165.3,
+        "1900": 174.07,
+        "2000": 182.84
       },
       "standard": {
         "schema_version": 1,
@@ -7695,49 +7684,38 @@
           }
         }
       },
-      "deepStatus": "unverified",
-      "deepVerified": false,
-      "deepReasons": [
-        {
-          "code": "time_of_use",
-          "label": "Time-of-use rates (no single rate)",
-          "detail": "The label is time-of-use, so no single energy rate describes the bill."
-        }
-      ],
+      "deepStatus": "verified",
+      "deepVerified": true,
+      "deepReasons": [],
       "deepValidation": {
-        "status": "unverified",
-        "reasons": [
-          {
-            "code": "time_of_use",
-            "detail": "The label is time-of-use, so no single energy rate describes the bill."
-          }
-        ],
+        "status": "verified",
+        "reasons": [],
         "averages": [
           {
             "usageKwh": 500,
             "stated": 10.3,
-            "computedNoCredit": 11.771,
-            "computedWithCredit": 11.771,
-            "diff": 1.471,
-            "pass": false,
+            "computedNoCredit": 10.253,
+            "computedWithCredit": 10.253,
+            "diff": 0.047,
+            "pass": true,
             "usedCredit": false
           },
           {
             "usageKwh": 1000,
             "stated": 9.5,
-            "computedNoCredit": 11.03,
-            "computedWithCredit": 11.03,
-            "diff": 1.53,
-            "pass": false,
+            "computedNoCredit": 9.512,
+            "computedWithCredit": 9.512,
+            "diff": 0.012,
+            "pass": true,
             "usedCredit": false
           },
           {
             "usageKwh": 2000,
             "stated": 9.1,
-            "computedNoCredit": 10.66,
-            "computedWithCredit": 10.66,
-            "diff": 1.56,
-            "pass": false,
+            "computedNoCredit": 9.142,
+            "computedWithCredit": 9.142,
+            "diff": 0.042,
+            "pass": true,
             "usedCredit": false
           }
         ],
@@ -7754,8 +7732,8 @@
         },
         "advertised": {
           "price": 9.5,
-          "implied": null,
-          "labelValidation": "time_of_use"
+          "implied": 9.512383333333332,
+          "labelValidation": "match"
         }
       },
       "estimate": {
@@ -8900,14 +8878,14 @@
       "credits": [],
       "creditsListed": [],
       "creditApplied": false,
-      "validation": "time_of_use",
-      "labelValidation": "time_of_use",
+      "validation": "match",
+      "labelValidation": "match",
       "labelMatch": "current",
       "disputed": false,
       "dispute": null,
       "priceCorrection": null,
       "listingAdvertised1000": 12.3,
-      "priceChecked": false,
+      "priceChecked": true,
       "labelAdvertised1000": 12.3,
       "labelFailure": null,
       "inferredTdu": false,
@@ -8918,22 +8896,22 @@
       "enrollUrl": "https://signup.chariotenergy.com//Home/index?ProductCode=RNR12002708&Promo=GqAtunAVIGY=",
       "feesCredits": "",
       "bills": {
-        "500": null,
-        "600": null,
-        "700": null,
-        "800": null,
-        "900": null,
-        "1000": null,
-        "1100": null,
-        "1200": null,
-        "1300": null,
-        "1400": null,
-        "1500": null,
-        "1600": null,
-        "1700": null,
-        "1800": null,
-        "1900": null,
-        "2000": null
+        "500": 69.07,
+        "600": 79.92,
+        "700": 90.76,
+        "800": 101.61,
+        "900": 112.45,
+        "1000": 123.3,
+        "1100": 134.14,
+        "1200": 144.99,
+        "1300": 155.83,
+        "1400": 166.67,
+        "1500": 177.52,
+        "1600": 188.36,
+        "1700": 199.21,
+        "1800": 210.05,
+        "1900": 220.9,
+        "2000": 231.74
       },
       "standard": {
         "schema_version": 1,
@@ -9032,49 +9010,38 @@
           }
         }
       },
-      "deepStatus": "unverified",
-      "deepVerified": false,
-      "deepReasons": [
-        {
-          "code": "time_of_use",
-          "label": "Time-of-use rates (no single rate)",
-          "detail": "The label is time-of-use, so no single energy rate describes the bill."
-        }
-      ],
+      "deepStatus": "verified",
+      "deepVerified": true,
+      "deepReasons": [],
       "deepValidation": {
-        "status": "unverified",
-        "reasons": [
-          {
-            "code": "time_of_use",
-            "detail": "The label is time-of-use, so no single energy rate describes the bill."
-          }
-        ],
+        "status": "verified",
+        "reasons": [],
         "averages": [
           {
             "usageKwh": 500,
             "stated": 13.8,
-            "computedNoCredit": null,
-            "computedWithCredit": null,
-            "diff": null,
-            "pass": null,
+            "computedNoCredit": 13.815,
+            "computedWithCredit": 13.815,
+            "diff": 0.015,
+            "pass": true,
             "usedCredit": false
           },
           {
             "usageKwh": 1000,
             "stated": 12.3,
-            "computedNoCredit": null,
-            "computedWithCredit": null,
-            "diff": null,
-            "pass": null,
+            "computedNoCredit": 12.33,
+            "computedWithCredit": 12.33,
+            "diff": 0.03,
+            "pass": true,
             "usedCredit": false
           },
           {
             "usageKwh": 2000,
             "stated": 11.6,
-            "computedNoCredit": null,
-            "computedWithCredit": null,
-            "diff": null,
-            "pass": null,
+            "computedNoCredit": 11.587,
+            "computedWithCredit": 11.587,
+            "diff": 0.013,
+            "pass": true,
             "usedCredit": false
           }
         ],
@@ -9091,8 +9058,8 @@
         },
         "advertised": {
           "price": 12.3,
-          "implied": null,
-          "labelValidation": "time_of_use"
+          "implied": 12.3296,
+          "labelValidation": "match"
         }
       },
       "estimate": {
@@ -12603,14 +12570,14 @@
       "credits": [],
       "creditsListed": [],
       "creditApplied": false,
-      "validation": "time_of_use",
-      "labelValidation": "time_of_use",
+      "validation": "match",
+      "labelValidation": "match",
       "labelMatch": "current",
       "disputed": false,
       "dispute": null,
       "priceCorrection": null,
       "listingAdvertised1000": 11.6,
-      "priceChecked": false,
+      "priceChecked": true,
       "labelAdvertised1000": 11.6,
       "labelFailure": null,
       "inferredTdu": false,
@@ -12621,22 +12588,22 @@
       "enrollUrl": "https://signup.chariotenergy.com//Home/index?ProductCode=RNR06000897&Promo=GqAtunAVIGY=",
       "feesCredits": "",
       "bills": {
-        "500": null,
-        "600": null,
-        "700": null,
-        "800": null,
-        "900": null,
-        "1000": null,
-        "1100": null,
-        "1200": null,
-        "1300": null,
-        "1400": null,
-        "1500": null,
-        "1600": null,
-        "1700": null,
-        "1800": null,
-        "1900": null,
-        "2000": null
+        "500": 65.56,
+        "600": 75.71,
+        "700": 85.85,
+        "800": 95.99,
+        "900": 106.13,
+        "1000": 116.28,
+        "1100": 126.42,
+        "1200": 136.56,
+        "1300": 146.7,
+        "1400": 156.85,
+        "1500": 166.99,
+        "1600": 177.13,
+        "1700": 187.27,
+        "1800": 197.42,
+        "1900": 207.56,
+        "2000": 217.7
       },
       "standard": {
         "schema_version": 1,
@@ -12735,49 +12702,38 @@
           }
         }
       },
-      "deepStatus": "unverified",
-      "deepVerified": false,
-      "deepReasons": [
-        {
-          "code": "time_of_use",
-          "label": "Time-of-use rates (no single rate)",
-          "detail": "The label is time-of-use, so no single energy rate describes the bill."
-        }
-      ],
+      "deepStatus": "verified",
+      "deepVerified": true,
+      "deepReasons": [],
       "deepValidation": {
-        "status": "unverified",
-        "reasons": [
-          {
-            "code": "time_of_use",
-            "detail": "The label is time-of-use, so no single energy rate describes the bill."
-          }
-        ],
+        "status": "verified",
+        "reasons": [],
         "averages": [
           {
             "usageKwh": 500,
             "stated": 13.1,
-            "computedNoCredit": null,
-            "computedWithCredit": null,
-            "diff": null,
-            "pass": null,
+            "computedNoCredit": 13.113,
+            "computedWithCredit": 13.113,
+            "diff": 0.013,
+            "pass": true,
             "usedCredit": false
           },
           {
             "usageKwh": 1000,
             "stated": 11.6,
-            "computedNoCredit": null,
-            "computedWithCredit": null,
-            "diff": null,
-            "pass": null,
+            "computedNoCredit": 11.628,
+            "computedWithCredit": 11.628,
+            "diff": 0.028,
+            "pass": true,
             "usedCredit": false
           },
           {
             "usageKwh": 2000,
             "stated": 10.9,
-            "computedNoCredit": null,
-            "computedWithCredit": null,
-            "diff": null,
-            "pass": null,
+            "computedNoCredit": 10.885,
+            "computedWithCredit": 10.885,
+            "diff": 0.015,
+            "pass": true,
             "usedCredit": false
           }
         ],
@@ -12794,8 +12750,8 @@
         },
         "advertised": {
           "price": 11.6,
-          "implied": null,
-          "labelValidation": "time_of_use"
+          "implied": 11.6276,
+          "labelValidation": "match"
         }
       },
       "estimate": {
@@ -13666,14 +13622,14 @@
       "credits": [],
       "creditsListed": [],
       "creditApplied": false,
-      "validation": "tiered",
-      "labelValidation": "tiered",
+      "validation": "match",
+      "labelValidation": "match",
       "labelMatch": "current",
       "disputed": false,
       "dispute": null,
       "priceCorrection": null,
       "listingAdvertised1000": 13.5,
-      "priceChecked": false,
+      "priceChecked": true,
       "labelAdvertised1000": 13.5,
       "labelFailure": null,
       "inferredTdu": false,
@@ -13684,22 +13640,22 @@
       "enrollUrl": "https://signup.texanschoicepower.com/",
       "feesCredits": "Pay the same amount every month whenever your usage is below 1,000 kWh.",
       "bills": {
-        "500": null,
-        "600": null,
-        "700": null,
-        "800": null,
-        "900": null,
-        "1000": null,
-        "1100": null,
-        "1200": null,
-        "1300": null,
-        "1400": null,
-        "1500": null,
-        "1600": null,
-        "1700": null,
-        "1800": null,
-        "1900": null,
-        "2000": null
+        "500": 135,
+        "600": 135,
+        "700": 135,
+        "800": 135,
+        "900": 135,
+        "1000": 135,
+        "1100": 149,
+        "1200": 163,
+        "1300": 177,
+        "1400": 191,
+        "1500": 205,
+        "1600": 219,
+        "1700": 233,
+        "1800": 247,
+        "1900": 261,
+        "2000": 275
       },
       "standard": {
         "schema_version": 1,
@@ -13793,23 +13749,12 @@
           }
         }
       },
-      "deepStatus": "unverified",
-      "deepVerified": false,
-      "deepReasons": [
-        {
-          "code": "tiered",
-          "label": "Rate changes with usage tiers",
-          "detail": "The energy rate applies only above a usage threshold."
-        }
-      ],
+      "deepStatus": "verified",
+      "deepVerified": true,
+      "deepReasons": [],
       "deepValidation": {
-        "status": "unverified",
-        "reasons": [
-          {
-            "code": "tiered",
-            "detail": "The energy rate applies only above a usage threshold."
-          }
-        ],
+        "status": "verified",
+        "reasons": [],
         "averages": [
           {
             "usageKwh": 500,
@@ -13852,8 +13797,8 @@
         },
         "advertised": {
           "price": 13.5,
-          "implied": null,
-          "labelValidation": "tiered"
+          "implied": 13.5,
+          "labelValidation": "match"
         }
       },
       "estimate": {
@@ -18467,14 +18412,14 @@
       "credits": [],
       "creditsListed": [],
       "creditApplied": false,
-      "validation": "time_of_use",
-      "labelValidation": "time_of_use",
+      "validation": "match",
+      "labelValidation": "match",
       "labelMatch": "current",
       "disputed": false,
       "dispute": null,
       "priceCorrection": null,
       "listingAdvertised1000": 12.3,
-      "priceChecked": false,
+      "priceChecked": true,
       "labelAdvertised1000": 12.3,
       "labelFailure": null,
       "inferredTdu": false,
@@ -18485,22 +18430,22 @@
       "enrollUrl": "https://signup.chariotenergy.com//Home/index?ProductCode=RNR36002713&Promo=GqAtunAVIGY=",
       "feesCredits": "",
       "bills": {
-        "500": null,
-        "600": null,
-        "700": null,
-        "800": null,
-        "900": null,
-        "1000": null,
-        "1100": null,
-        "1200": null,
-        "1300": null,
-        "1400": null,
-        "1500": null,
-        "1600": null,
-        "1700": null,
-        "1800": null,
-        "1900": null,
-        "2000": null
+        "500": 68.24,
+        "600": 79.24,
+        "700": 90.25,
+        "800": 101.26,
+        "900": 112.27,
+        "1000": 123.28,
+        "1100": 134.29,
+        "1200": 145.3,
+        "1300": 156.31,
+        "1400": 167.32,
+        "1500": 178.33,
+        "1600": 189.34,
+        "1700": 200.34,
+        "1800": 211.35,
+        "1900": 222.36,
+        "2000": 233.37
       },
       "standard": {
         "schema_version": 1,
@@ -18599,49 +18544,38 @@
           }
         }
       },
-      "deepStatus": "unverified",
-      "deepVerified": false,
-      "deepReasons": [
-        {
-          "code": "time_of_use",
-          "label": "Time-of-use rates (no single rate)",
-          "detail": "The label is time-of-use, so no single energy rate describes the bill."
-        }
-      ],
+      "deepStatus": "verified",
+      "deepVerified": true,
+      "deepReasons": [],
       "deepValidation": {
-        "status": "unverified",
-        "reasons": [
-          {
-            "code": "time_of_use",
-            "detail": "The label is time-of-use, so no single energy rate describes the bill."
-          }
-        ],
+        "status": "verified",
+        "reasons": [],
         "averages": [
           {
             "usageKwh": 500,
             "stated": 13.6,
-            "computedNoCredit": null,
-            "computedWithCredit": null,
-            "diff": null,
-            "pass": null,
+            "computedNoCredit": 13.647,
+            "computedWithCredit": 13.647,
+            "diff": 0.047,
+            "pass": true,
             "usedCredit": false
           },
           {
             "usageKwh": 1000,
             "stated": 12.3,
-            "computedNoCredit": null,
-            "computedWithCredit": null,
-            "diff": null,
-            "pass": null,
+            "computedNoCredit": 12.328,
+            "computedWithCredit": 12.328,
+            "diff": 0.028,
+            "pass": true,
             "usedCredit": false
           },
           {
             "usageKwh": 2000,
             "stated": 11.7,
-            "computedNoCredit": null,
-            "computedWithCredit": null,
-            "diff": null,
-            "pass": null,
+            "computedNoCredit": 11.669,
+            "computedWithCredit": 11.669,
+            "diff": 0.031,
+            "pass": true,
             "usedCredit": false
           }
         ],
@@ -18658,8 +18592,8 @@
         },
         "advertised": {
           "price": 12.3,
-          "implied": null,
-          "labelValidation": "time_of_use"
+          "implied": 12.3281,
+          "labelValidation": "match"
         }
       },
       "estimate": {
@@ -23794,14 +23728,14 @@
       "credits": [],
       "creditsListed": [],
       "creditApplied": false,
-      "validation": "time_of_use",
-      "labelValidation": "time_of_use",
+      "validation": "match",
+      "labelValidation": "match",
       "labelMatch": "current",
       "disputed": false,
       "dispute": null,
       "priceCorrection": null,
       "listingAdvertised1000": 12,
-      "priceChecked": false,
+      "priceChecked": true,
       "labelAdvertised1000": 12,
       "labelFailure": null,
       "inferredTdu": false,
@@ -23812,22 +23746,22 @@
       "enrollUrl": "https://signup.chariotenergy.com//Home/index?ProductCode=RNR36002711&Promo=GqAtunAVIGY=",
       "feesCredits": "",
       "bills": {
-        "500": null,
-        "600": null,
-        "700": null,
-        "800": null,
-        "900": null,
-        "1000": null,
-        "1100": null,
-        "1200": null,
-        "1300": null,
-        "1400": null,
-        "1500": null,
-        "1600": null,
-        "1700": null,
-        "1800": null,
-        "1900": null,
-        "2000": null
+        "500": 66.73,
+        "600": 77.44,
+        "700": 88.14,
+        "800": 98.85,
+        "900": 109.56,
+        "1000": 120.27,
+        "1100": 130.98,
+        "1200": 141.68,
+        "1300": 152.39,
+        "1400": 163.1,
+        "1500": 173.81,
+        "1600": 184.51,
+        "1700": 195.22,
+        "1800": 205.93,
+        "1900": 216.64,
+        "2000": 227.35
       },
       "standard": {
         "schema_version": 1,
@@ -23926,49 +23860,38 @@
           }
         }
       },
-      "deepStatus": "unverified",
-      "deepVerified": false,
-      "deepReasons": [
-        {
-          "code": "time_of_use",
-          "label": "Time-of-use rates (no single rate)",
-          "detail": "The label is time-of-use, so no single energy rate describes the bill."
-        }
-      ],
+      "deepStatus": "verified",
+      "deepVerified": true,
+      "deepReasons": [],
       "deepValidation": {
-        "status": "unverified",
-        "reasons": [
-          {
-            "code": "time_of_use",
-            "detail": "The label is time-of-use, so no single energy rate describes the bill."
-          }
-        ],
+        "status": "verified",
+        "reasons": [],
         "averages": [
           {
             "usageKwh": 500,
             "stated": 13.3,
-            "computedNoCredit": null,
-            "computedWithCredit": null,
-            "diff": null,
-            "pass": null,
+            "computedNoCredit": 13.346,
+            "computedWithCredit": 13.346,
+            "diff": 0.046,
+            "pass": true,
             "usedCredit": false
           },
           {
             "usageKwh": 1000,
             "stated": 12,
-            "computedNoCredit": null,
-            "computedWithCredit": null,
-            "diff": null,
-            "pass": null,
+            "computedNoCredit": 12.027,
+            "computedWithCredit": 12.027,
+            "diff": 0.027,
+            "pass": true,
             "usedCredit": false
           },
           {
             "usageKwh": 2000,
             "stated": 11.4,
-            "computedNoCredit": null,
-            "computedWithCredit": null,
-            "diff": null,
-            "pass": null,
+            "computedNoCredit": 11.367,
+            "computedWithCredit": 11.367,
+            "diff": 0.033,
+            "pass": true,
             "usedCredit": false
           }
         ],
@@ -23985,8 +23908,8 @@
         },
         "advertised": {
           "price": 12,
-          "implied": null,
-          "labelValidation": "time_of_use"
+          "implied": 12.026799999999998,
+          "labelValidation": "match"
         }
       },
       "estimate": {
@@ -25131,14 +25054,14 @@
       "credits": [],
       "creditsListed": [],
       "creditApplied": false,
-      "validation": "time_of_use",
-      "labelValidation": "time_of_use",
+      "validation": "match",
+      "labelValidation": "match",
       "labelMatch": "current",
       "disputed": false,
       "dispute": null,
       "priceCorrection": null,
       "listingAdvertised1000": 10.1,
-      "priceChecked": false,
+      "priceChecked": true,
       "labelAdvertised1000": 10.1,
       "labelFailure": null,
       "inferredTdu": false,
@@ -25149,22 +25072,22 @@
       "enrollUrl": "https://amigoenergy.com/lp/ptcsl/?utm_source=powertochoose&utm_medium=referral&utm_campaign=ST",
       "feesCredits": "",
       "bills": {
-        "500": null,
-        "600": null,
-        "700": null,
-        "800": null,
-        "900": null,
-        "1000": null,
-        "1100": null,
-        "1200": null,
-        "1300": null,
-        "1400": null,
-        "1500": null,
-        "1600": null,
-        "1700": null,
-        "1800": null,
-        "1900": null,
-        "2000": null
+        "500": 55.14,
+        "600": 64.52,
+        "700": 73.9,
+        "800": 83.28,
+        "900": 92.66,
+        "1000": 102.05,
+        "1100": 111.43,
+        "1200": 120.81,
+        "1300": 130.19,
+        "1400": 139.57,
+        "1500": 148.96,
+        "1600": 158.34,
+        "1700": 167.72,
+        "1800": 177.1,
+        "1900": 186.48,
+        "2000": 195.87
       },
       "standard": {
         "schema_version": 1,
@@ -25260,49 +25183,38 @@
           }
         }
       },
-      "deepStatus": "unverified",
-      "deepVerified": false,
-      "deepReasons": [
-        {
-          "code": "time_of_use",
-          "label": "Time-of-use rates (no single rate)",
-          "detail": "The label is time-of-use, so no single energy rate describes the bill."
-        }
-      ],
+      "deepStatus": "verified",
+      "deepVerified": true,
+      "deepReasons": [],
       "deepValidation": {
-        "status": "unverified",
-        "reasons": [
-          {
-            "code": "time_of_use",
-            "detail": "The label is time-of-use, so no single energy rate describes the bill."
-          }
-        ],
+        "status": "verified",
+        "reasons": [],
         "averages": [
           {
             "usageKwh": 500,
             "stated": 10.9,
-            "computedNoCredit": 12.112,
-            "computedWithCredit": 12.112,
-            "diff": 1.212,
-            "pass": false,
+            "computedNoCredit": 10.924,
+            "computedWithCredit": 10.924,
+            "diff": 0.024,
+            "pass": true,
             "usedCredit": false
           },
           {
             "usageKwh": 1000,
             "stated": 10.1,
-            "computedNoCredit": 11.29,
-            "computedWithCredit": 11.29,
-            "diff": 1.19,
-            "pass": false,
+            "computedNoCredit": 10.102,
+            "computedWithCredit": 10.102,
+            "diff": 0.002,
+            "pass": true,
             "usedCredit": false
           },
           {
             "usageKwh": 2000,
             "stated": 9.7,
-            "computedNoCredit": 10.879,
-            "computedWithCredit": 10.879,
-            "diff": 1.179,
-            "pass": false,
+            "computedNoCredit": 9.691,
+            "computedWithCredit": 9.691,
+            "diff": 0.009,
+            "pass": true,
             "usedCredit": false
           }
         ],
@@ -25319,8 +25231,8 @@
         },
         "advertised": {
           "price": 10.1,
-          "implied": null,
-          "labelValidation": "time_of_use"
+          "implied": 10.101883333333333,
+          "labelValidation": "match"
         }
       },
       "estimate": {
@@ -29167,14 +29079,14 @@
       "credits": [],
       "creditsListed": [],
       "creditApplied": false,
-      "validation": "time_of_use",
-      "labelValidation": "time_of_use",
+      "validation": "match",
+      "labelValidation": "match",
       "labelMatch": "current",
       "disputed": false,
       "dispute": null,
       "priceCorrection": null,
       "listingAdvertised1000": 10.1,
-      "priceChecked": false,
+      "priceChecked": true,
       "labelAdvertised1000": 10.1,
       "labelFailure": null,
       "inferredTdu": false,
@@ -29185,22 +29097,22 @@
       "enrollUrl": "https://taraenergy.com/ptcsl/?utm_source=powertochoose&utm_medium=referral&utm_campaign=ST",
       "feesCredits": "",
       "bills": {
-        "500": null,
-        "600": null,
-        "700": null,
-        "800": null,
-        "900": null,
-        "1000": null,
-        "1100": null,
-        "1200": null,
-        "1300": null,
-        "1400": null,
-        "1500": null,
-        "1600": null,
-        "1700": null,
-        "1800": null,
-        "1900": null,
-        "2000": null
+        "500": 55.14,
+        "600": 64.52,
+        "700": 73.9,
+        "800": 83.28,
+        "900": 92.66,
+        "1000": 102.05,
+        "1100": 111.43,
+        "1200": 120.81,
+        "1300": 130.19,
+        "1400": 139.57,
+        "1500": 148.96,
+        "1600": 158.34,
+        "1700": 167.72,
+        "1800": 177.1,
+        "1900": 186.48,
+        "2000": 195.87
       },
       "standard": {
         "schema_version": 1,
@@ -29296,49 +29208,38 @@
           }
         }
       },
-      "deepStatus": "unverified",
-      "deepVerified": false,
-      "deepReasons": [
-        {
-          "code": "time_of_use",
-          "label": "Time-of-use rates (no single rate)",
-          "detail": "The label is time-of-use, so no single energy rate describes the bill."
-        }
-      ],
+      "deepStatus": "verified",
+      "deepVerified": true,
+      "deepReasons": [],
       "deepValidation": {
-        "status": "unverified",
-        "reasons": [
-          {
-            "code": "time_of_use",
-            "detail": "The label is time-of-use, so no single energy rate describes the bill."
-          }
-        ],
+        "status": "verified",
+        "reasons": [],
         "averages": [
           {
             "usageKwh": 500,
             "stated": 10.9,
-            "computedNoCredit": 12.112,
-            "computedWithCredit": 12.112,
-            "diff": 1.212,
-            "pass": false,
+            "computedNoCredit": 10.924,
+            "computedWithCredit": 10.924,
+            "diff": 0.024,
+            "pass": true,
             "usedCredit": false
           },
           {
             "usageKwh": 1000,
             "stated": 10.1,
-            "computedNoCredit": 11.29,
-            "computedWithCredit": 11.29,
-            "diff": 1.19,
-            "pass": false,
+            "computedNoCredit": 10.102,
+            "computedWithCredit": 10.102,
+            "diff": 0.002,
+            "pass": true,
             "usedCredit": false
           },
           {
             "usageKwh": 2000,
             "stated": 9.7,
-            "computedNoCredit": 10.879,
-            "computedWithCredit": 10.879,
-            "diff": 1.179,
-            "pass": false,
+            "computedNoCredit": 9.691,
+            "computedWithCredit": 9.691,
+            "diff": 0.009,
+            "pass": true,
             "usedCredit": false
           }
         ],
@@ -29355,8 +29256,8 @@
         },
         "advertised": {
           "price": 10.1,
-          "implied": null,
-          "labelValidation": "time_of_use"
+          "implied": 10.101883333333333,
+          "labelValidation": "match"
         }
       },
       "estimate": {
@@ -29730,14 +29631,14 @@
       "credits": [],
       "creditsListed": [],
       "creditApplied": false,
-      "validation": "time_of_use",
-      "labelValidation": "time_of_use",
+      "validation": "match",
+      "labelValidation": "match",
       "labelMatch": "current",
       "disputed": false,
       "dispute": null,
       "priceCorrection": null,
       "listingAdvertised1000": 10,
-      "priceChecked": false,
+      "priceChecked": true,
       "labelAdvertised1000": 10,
       "labelFailure": null,
       "inferredTdu": false,
@@ -29748,22 +29649,22 @@
       "enrollUrl": "https://justenergy.com/affiliatepartner/ptcsl/?utm_source=powertochoose&utm_medium=referral&utm_campaign=ST",
       "feesCredits": "",
       "bills": {
-        "500": null,
-        "600": null,
-        "700": null,
-        "800": null,
-        "900": null,
-        "1000": null,
-        "1100": null,
-        "1200": null,
-        "1300": null,
-        "1400": null,
-        "1500": null,
-        "1600": null,
-        "1700": null,
-        "1800": null,
-        "1900": null,
-        "2000": null
+        "500": 54.47,
+        "600": 63.71,
+        "700": 72.96,
+        "800": 82.21,
+        "900": 91.46,
+        "1000": 100.71,
+        "1100": 109.95,
+        "1200": 119.2,
+        "1300": 128.45,
+        "1400": 137.7,
+        "1500": 146.95,
+        "1600": 156.19,
+        "1700": 165.44,
+        "1800": 174.69,
+        "1900": 183.94,
+        "2000": 193.19
       },
       "standard": {
         "schema_version": 1,
@@ -29861,49 +29762,38 @@
           }
         }
       },
-      "deepStatus": "unverified",
-      "deepVerified": false,
-      "deepReasons": [
-        {
-          "code": "time_of_use",
-          "label": "Time-of-use rates (no single rate)",
-          "detail": "The label is time-of-use, so no single energy rate describes the bill."
-        }
-      ],
+      "deepStatus": "verified",
+      "deepVerified": true,
+      "deepReasons": [],
       "deepValidation": {
-        "status": "unverified",
-        "reasons": [
-          {
-            "code": "time_of_use",
-            "detail": "The label is time-of-use, so no single energy rate describes the bill."
-          }
-        ],
+        "status": "verified",
+        "reasons": [],
         "averages": [
           {
             "usageKwh": 500,
             "stated": 10.8,
-            "computedNoCredit": 11.912,
-            "computedWithCredit": 11.912,
-            "diff": 1.112,
-            "pass": false,
+            "computedNoCredit": 10.79,
+            "computedWithCredit": 10.79,
+            "diff": 0.01,
+            "pass": true,
             "usedCredit": false
           },
           {
             "usageKwh": 1000,
             "stated": 10,
-            "computedNoCredit": 11.09,
-            "computedWithCredit": 11.09,
-            "diff": 1.09,
-            "pass": false,
+            "computedNoCredit": 9.968,
+            "computedWithCredit": 9.968,
+            "diff": 0.032,
+            "pass": true,
             "usedCredit": false
           },
           {
             "usageKwh": 2000,
             "stated": 9.6,
-            "computedNoCredit": 10.679,
-            "computedWithCredit": 10.679,
-            "diff": 1.079,
-            "pass": false,
+            "computedNoCredit": 9.557,
+            "computedWithCredit": 9.557,
+            "diff": 0.043,
+            "pass": true,
             "usedCredit": false
           }
         ],
@@ -29920,8 +29810,8 @@
         },
         "advertised": {
           "price": 10,
-          "implied": null,
-          "labelValidation": "time_of_use"
+          "implied": 9.967883333333333,
+          "labelValidation": "match"
         }
       },
       "estimate": {
@@ -34334,14 +34224,14 @@
       "credits": [],
       "creditsListed": [],
       "creditApplied": false,
-      "validation": "time_of_use",
-      "labelValidation": "time_of_use",
+      "validation": "match",
+      "labelValidation": "match",
       "labelMatch": "current",
       "disputed": false,
       "dispute": null,
       "priceCorrection": null,
       "listingAdvertised1000": 9.5,
-      "priceChecked": false,
+      "priceChecked": true,
       "labelAdvertised1000": 9.5,
       "labelFailure": null,
       "inferredTdu": false,
@@ -34352,22 +34242,22 @@
       "enrollUrl": "https://taraenergy.com/ptcsl/?utm_source=powertochoose&utm_medium=referral&utm_campaign=ST",
       "feesCredits": "",
       "bills": {
-        "500": null,
-        "600": null,
-        "700": null,
-        "800": null,
-        "900": null,
-        "1000": null,
-        "1100": null,
-        "1200": null,
-        "1300": null,
-        "1400": null,
-        "1500": null,
-        "1600": null,
-        "1700": null,
-        "1800": null,
-        "1900": null,
-        "2000": null
+        "500": 51.26,
+        "600": 60.04,
+        "700": 68.81,
+        "800": 77.58,
+        "900": 86.35,
+        "1000": 95.12,
+        "1100": 103.9,
+        "1200": 112.67,
+        "1300": 121.44,
+        "1400": 130.21,
+        "1500": 138.98,
+        "1600": 147.75,
+        "1700": 156.53,
+        "1800": 165.3,
+        "1900": 174.07,
+        "2000": 182.84
       },
       "standard": {
         "schema_version": 1,
@@ -34463,49 +34353,38 @@
           }
         }
       },
-      "deepStatus": "unverified",
-      "deepVerified": false,
-      "deepReasons": [
-        {
-          "code": "time_of_use",
-          "label": "Time-of-use rates (no single rate)",
-          "detail": "The label is time-of-use, so no single energy rate describes the bill."
-        }
-      ],
+      "deepStatus": "verified",
+      "deepVerified": true,
+      "deepReasons": [],
       "deepValidation": {
-        "status": "unverified",
-        "reasons": [
-          {
-            "code": "time_of_use",
-            "detail": "The label is time-of-use, so no single energy rate describes the bill."
-          }
-        ],
+        "status": "verified",
+        "reasons": [],
         "averages": [
           {
             "usageKwh": 500,
             "stated": 10.3,
-            "computedNoCredit": 11.771,
-            "computedWithCredit": 11.771,
-            "diff": 1.471,
-            "pass": false,
+            "computedNoCredit": 10.253,
+            "computedWithCredit": 10.253,
+            "diff": 0.047,
+            "pass": true,
             "usedCredit": false
           },
           {
             "usageKwh": 1000,
             "stated": 9.5,
-            "computedNoCredit": 11.03,
-            "computedWithCredit": 11.03,
-            "diff": 1.53,
-            "pass": false,
+            "computedNoCredit": 9.512,
+            "computedWithCredit": 9.512,
+            "diff": 0.012,
+            "pass": true,
             "usedCredit": false
           },
           {
             "usageKwh": 2000,
             "stated": 9.1,
-            "computedNoCredit": 10.66,
-            "computedWithCredit": 10.66,
-            "diff": 1.56,
-            "pass": false,
+            "computedNoCredit": 9.142,
+            "computedWithCredit": 9.142,
+            "diff": 0.042,
+            "pass": true,
             "usedCredit": false
           }
         ],
@@ -34522,8 +34401,8 @@
         },
         "advertised": {
           "price": 9.5,
-          "implied": null,
-          "labelValidation": "time_of_use"
+          "implied": 9.512383333333332,
+          "labelValidation": "match"
         }
       },
       "estimate": {
@@ -56008,14 +55887,14 @@
       "credits": [],
       "creditsListed": [],
       "creditApplied": false,
-      "validation": "time_of_use",
-      "labelValidation": "time_of_use",
+      "validation": "match",
+      "labelValidation": "match",
       "labelMatch": "current",
       "disputed": false,
       "dispute": null,
       "priceCorrection": null,
       "listingAdvertised1000": 10.3,
-      "priceChecked": false,
+      "priceChecked": true,
       "labelAdvertised1000": 10.3,
       "labelFailure": null,
       "inferredTdu": false,
@@ -56026,22 +55905,22 @@
       "enrollUrl": "https://taraenergy.com/ptcsl/?utm_source=powertochoose&utm_medium=referral&utm_campaign=ST",
       "feesCredits": "",
       "bills": {
-        "500": null,
-        "600": null,
-        "700": null,
-        "800": null,
-        "900": null,
-        "1000": null,
-        "1100": null,
-        "1200": null,
-        "1300": null,
-        "1400": null,
-        "1500": null,
-        "1600": null,
-        "1700": null,
-        "1800": null,
-        "1900": null,
-        "2000": null
+        "500": 55.94,
+        "600": 65.32,
+        "700": 74.69,
+        "800": 84.07,
+        "900": 93.44,
+        "1000": 102.82,
+        "1100": 112.19,
+        "1200": 121.57,
+        "1300": 130.94,
+        "1400": 140.32,
+        "1500": 149.69,
+        "1600": 159.07,
+        "1700": 168.44,
+        "1800": 177.82,
+        "1900": 187.19,
+        "2000": 196.57
       },
       "standard": {
         "schema_version": 1,
@@ -56137,49 +56016,38 @@
           }
         }
       },
-      "deepStatus": "unverified",
-      "deepVerified": false,
-      "deepReasons": [
-        {
-          "code": "time_of_use",
-          "label": "Time-of-use rates (no single rate)",
-          "detail": "The label is time-of-use, so no single energy rate describes the bill."
-        }
-      ],
+      "deepStatus": "verified",
+      "deepVerified": true,
+      "deepReasons": [],
       "deepValidation": {
-        "status": "unverified",
-        "reasons": [
-          {
-            "code": "time_of_use",
-            "detail": "The label is time-of-use, so no single energy rate describes the bill."
-          }
-        ],
+        "status": "verified",
+        "reasons": [],
         "averages": [
           {
             "usageKwh": 500,
             "stated": 11.2,
-            "computedNoCredit": 12.574,
-            "computedWithCredit": 12.574,
-            "diff": 1.374,
-            "pass": false,
+            "computedNoCredit": 11.188,
+            "computedWithCredit": 11.188,
+            "diff": 0.012,
+            "pass": true,
             "usedCredit": false
           },
           {
             "usageKwh": 1000,
             "stated": 10.3,
-            "computedNoCredit": 11.668,
-            "computedWithCredit": 11.668,
-            "diff": 1.368,
-            "pass": false,
+            "computedNoCredit": 10.282,
+            "computedWithCredit": 10.282,
+            "diff": 0.018,
+            "pass": true,
             "usedCredit": false
           },
           {
             "usageKwh": 2000,
             "stated": 9.8,
-            "computedNoCredit": 11.214,
-            "computedWithCredit": 11.214,
-            "diff": 1.414,
-            "pass": false,
+            "computedNoCredit": 9.828,
+            "computedWithCredit": 9.828,
+            "diff": 0.028,
+            "pass": true,
             "usedCredit": false
           }
         ],
@@ -56196,8 +56064,8 @@
         },
         "advertised": {
           "price": 10.3,
-          "implied": null,
-          "labelValidation": "time_of_use"
+          "implied": 10.281683333333334,
+          "labelValidation": "match"
         }
       },
       "estimate": {
@@ -57389,14 +57257,14 @@
       "credits": [],
       "creditsListed": [],
       "creditApplied": false,
-      "validation": "time_of_use",
-      "labelValidation": "time_of_use",
+      "validation": "match",
+      "labelValidation": "match",
       "labelMatch": "current",
       "disputed": false,
       "dispute": null,
       "priceCorrection": null,
       "listingAdvertised1000": 9.4,
-      "priceChecked": false,
+      "priceChecked": true,
       "labelAdvertised1000": 9.4,
       "labelFailure": null,
       "inferredTdu": false,
@@ -57407,22 +57275,22 @@
       "enrollUrl": "https://justenergy.com/affiliatepartner/ptcsl/?utm_source=powertochoose&utm_medium=referral&utm_campaign=ST",
       "feesCredits": "",
       "bills": {
-        "500": null,
-        "600": null,
-        "700": null,
-        "800": null,
-        "900": null,
-        "1000": null,
-        "1100": null,
-        "1200": null,
-        "1300": null,
-        "1400": null,
-        "1500": null,
-        "1600": null,
-        "1700": null,
-        "1800": null,
-        "1900": null,
-        "2000": null
+        "500": 50.59,
+        "600": 59.23,
+        "700": 67.87,
+        "800": 76.51,
+        "900": 85.15,
+        "1000": 93.78,
+        "1100": 102.42,
+        "1200": 111.06,
+        "1300": 119.7,
+        "1400": 128.34,
+        "1500": 136.97,
+        "1600": 145.61,
+        "1700": 154.25,
+        "1800": 162.89,
+        "1900": 171.52,
+        "2000": 180.16
       },
       "standard": {
         "schema_version": 1,
@@ -57520,49 +57388,38 @@
           }
         }
       },
-      "deepStatus": "unverified",
-      "deepVerified": false,
-      "deepReasons": [
-        {
-          "code": "time_of_use",
-          "label": "Time-of-use rates (no single rate)",
-          "detail": "The label is time-of-use, so no single energy rate describes the bill."
-        }
-      ],
+      "deepStatus": "verified",
+      "deepVerified": true,
+      "deepReasons": [],
       "deepValidation": {
-        "status": "unverified",
-        "reasons": [
-          {
-            "code": "time_of_use",
-            "detail": "The label is time-of-use, so no single energy rate describes the bill."
-          }
-        ],
+        "status": "verified",
+        "reasons": [],
         "averages": [
           {
             "usageKwh": 500,
             "stated": 10.1,
-            "computedNoCredit": 11.571,
-            "computedWithCredit": 11.571,
-            "diff": 1.471,
-            "pass": false,
+            "computedNoCredit": 10.119,
+            "computedWithCredit": 10.119,
+            "diff": 0.019,
+            "pass": true,
             "usedCredit": false
           },
           {
             "usageKwh": 1000,
             "stated": 9.4,
-            "computedNoCredit": 10.83,
-            "computedWithCredit": 10.83,
-            "diff": 1.43,
-            "pass": false,
+            "computedNoCredit": 9.378,
+            "computedWithCredit": 9.378,
+            "diff": 0.022,
+            "pass": true,
             "usedCredit": false
           },
           {
             "usageKwh": 2000,
             "stated": 9,
-            "computedNoCredit": 10.46,
-            "computedWithCredit": 10.46,
-            "diff": 1.46,
-            "pass": false,
+            "computedNoCredit": 9.008,
+            "computedWithCredit": 9.008,
+            "diff": 0.008,
+            "pass": true,
             "usedCredit": false
           }
         ],
@@ -57579,8 +57436,8 @@
         },
         "advertised": {
           "price": 9.4,
-          "implied": null,
-          "labelValidation": "time_of_use"
+          "implied": 9.378383333333334,
+          "labelValidation": "match"
         }
       },
       "estimate": {
@@ -65595,14 +65452,14 @@
       "credits": [],
       "creditsListed": [],
       "creditApplied": false,
-      "validation": "time_of_use",
-      "labelValidation": "time_of_use",
+      "validation": "match",
+      "labelValidation": "match",
       "labelMatch": "current",
       "disputed": false,
       "dispute": null,
       "priceCorrection": null,
       "listingAdvertised1000": 11.5,
-      "priceChecked": false,
+      "priceChecked": true,
       "labelAdvertised1000": 11.5,
       "labelFailure": null,
       "inferredTdu": false,
@@ -65613,22 +65470,22 @@
       "enrollUrl": "https://signup.chariotenergy.com//Home/index?ProductCode=RNR06000898&Promo=GqAtunAVIGY=",
       "feesCredits": "",
       "bills": {
-        "500": null,
-        "600": null,
-        "700": null,
-        "800": null,
-        "900": null,
-        "1000": null,
-        "1100": null,
-        "1200": null,
-        "1300": null,
-        "1400": null,
-        "1500": null,
-        "1600": null,
-        "1700": null,
-        "1800": null,
-        "1900": null,
-        "2000": null
+        "500": 65.18,
+        "600": 75.41,
+        "700": 85.64,
+        "800": 95.87,
+        "900": 106.11,
+        "1000": 116.34,
+        "1100": 126.57,
+        "1200": 136.81,
+        "1300": 147.04,
+        "1400": 157.27,
+        "1500": 167.51,
+        "1600": 177.74,
+        "1700": 187.97,
+        "1800": 198.2,
+        "1900": 208.44,
+        "2000": 218.67
       },
       "standard": {
         "schema_version": 1,
@@ -65727,49 +65584,38 @@
           }
         }
       },
-      "deepStatus": "unverified",
-      "deepVerified": false,
-      "deepReasons": [
-        {
-          "code": "time_of_use",
-          "label": "Time-of-use rates (no single rate)",
-          "detail": "The label is time-of-use, so no single energy rate describes the bill."
-        }
-      ],
+      "deepStatus": "verified",
+      "deepVerified": true,
+      "deepReasons": [],
       "deepValidation": {
-        "status": "unverified",
-        "reasons": [
-          {
-            "code": "time_of_use",
-            "detail": "The label is time-of-use, so no single energy rate describes the bill."
-          }
-        ],
+        "status": "verified",
+        "reasons": [],
         "averages": [
           {
             "usageKwh": 500,
             "stated": 12.9,
-            "computedNoCredit": null,
-            "computedWithCredit": null,
-            "diff": null,
-            "pass": null,
+            "computedNoCredit": 12.932,
+            "computedWithCredit": 12.932,
+            "diff": 0.032,
+            "pass": true,
             "usedCredit": false
           },
           {
             "usageKwh": 1000,
             "stated": 11.5,
-            "computedNoCredit": null,
-            "computedWithCredit": null,
-            "diff": null,
-            "pass": null,
+            "computedNoCredit": 11.531,
+            "computedWithCredit": 11.531,
+            "diff": 0.031,
+            "pass": true,
             "usedCredit": false
           },
           {
             "usageKwh": 2000,
             "stated": 10.8,
-            "computedNoCredit": null,
-            "computedWithCredit": null,
-            "diff": null,
-            "pass": null,
+            "computedNoCredit": 10.831,
+            "computedWithCredit": 10.831,
+            "diff": 0.031,
+            "pass": true,
             "usedCredit": false
           }
         ],
@@ -65786,8 +65632,8 @@
         },
         "advertised": {
           "price": 11.5,
-          "implied": null,
-          "labelValidation": "time_of_use"
+          "implied": 11.5313,
+          "labelValidation": "match"
         }
       },
       "estimate": {
@@ -68498,14 +68344,14 @@
       "credits": [],
       "creditsListed": [],
       "creditApplied": false,
-      "validation": "tiered",
-      "labelValidation": "tiered",
+      "validation": "match",
+      "labelValidation": "match",
       "labelMatch": "current",
       "disputed": false,
       "dispute": null,
       "priceCorrection": null,
       "listingAdvertised1000": 13.5,
-      "priceChecked": false,
+      "priceChecked": true,
       "labelAdvertised1000": 13.5,
       "labelFailure": null,
       "inferredTdu": false,
@@ -68516,22 +68362,22 @@
       "enrollUrl": "https://signup.texanschoicepower.com/",
       "feesCredits": "Pay the same amount every month whenever your usage is below 1,000 kWh.",
       "bills": {
-        "500": null,
-        "600": null,
-        "700": null,
-        "800": null,
-        "900": null,
-        "1000": null,
-        "1100": null,
-        "1200": null,
-        "1300": null,
-        "1400": null,
-        "1500": null,
-        "1600": null,
-        "1700": null,
-        "1800": null,
-        "1900": null,
-        "2000": null
+        "500": 135,
+        "600": 135,
+        "700": 135,
+        "800": 135,
+        "900": 135,
+        "1000": 135,
+        "1100": 149,
+        "1200": 163,
+        "1300": 177,
+        "1400": 191,
+        "1500": 205,
+        "1600": 219,
+        "1700": 233,
+        "1800": 247,
+        "1900": 261,
+        "2000": 275
       },
       "standard": {
         "schema_version": 1,
@@ -68625,23 +68471,12 @@
           }
         }
       },
-      "deepStatus": "unverified",
-      "deepVerified": false,
-      "deepReasons": [
-        {
-          "code": "tiered",
-          "label": "Rate changes with usage tiers",
-          "detail": "The energy rate applies only above a usage threshold."
-        }
-      ],
+      "deepStatus": "verified",
+      "deepVerified": true,
+      "deepReasons": [],
       "deepValidation": {
-        "status": "unverified",
-        "reasons": [
-          {
-            "code": "tiered",
-            "detail": "The energy rate applies only above a usage threshold."
-          }
-        ],
+        "status": "verified",
+        "reasons": [],
         "averages": [
           {
             "usageKwh": 500,
@@ -68684,8 +68519,8 @@
         },
         "advertised": {
           "price": 13.5,
-          "implied": null,
-          "labelValidation": "tiered"
+          "implied": 13.5,
+          "labelValidation": "match"
         }
       },
       "estimate": {
@@ -69034,14 +68869,14 @@
       "credits": [],
       "creditsListed": [],
       "creditApplied": false,
-      "validation": "time_of_use",
-      "labelValidation": "time_of_use",
+      "validation": "match",
+      "labelValidation": "match",
       "labelMatch": "current",
       "disputed": false,
       "dispute": null,
       "priceCorrection": null,
       "listingAdvertised1000": 9.6,
-      "priceChecked": false,
+      "priceChecked": true,
       "labelAdvertised1000": 9.6,
       "labelFailure": null,
       "inferredTdu": false,
@@ -69052,22 +68887,22 @@
       "enrollUrl": "https://taraenergy.com/ptcsl/?utm_source=powertochoose&utm_medium=referral&utm_campaign=ST",
       "feesCredits": "",
       "bills": {
-        "500": null,
-        "600": null,
-        "700": null,
-        "800": null,
-        "900": null,
-        "1000": null,
-        "1100": null,
-        "1200": null,
-        "1300": null,
-        "1400": null,
-        "1500": null,
-        "1600": null,
-        "1700": null,
-        "1800": null,
-        "1900": null,
-        "2000": null
+        "500": 51.7,
+        "600": 60.55,
+        "700": 69.41,
+        "800": 78.27,
+        "900": 87.13,
+        "1000": 95.99,
+        "1100": 104.84,
+        "1200": 113.7,
+        "1300": 122.56,
+        "1400": 131.42,
+        "1500": 140.28,
+        "1600": 149.14,
+        "1700": 157.99,
+        "1800": 166.85,
+        "1900": 175.71,
+        "2000": 184.57
       },
       "standard": {
         "schema_version": 1,
@@ -69163,49 +68998,38 @@
           }
         }
       },
-      "deepStatus": "unverified",
-      "deepVerified": false,
-      "deepReasons": [
-        {
-          "code": "time_of_use",
-          "label": "Time-of-use rates (no single rate)",
-          "detail": "The label is time-of-use, so no single energy rate describes the bill."
-        }
-      ],
+      "deepStatus": "verified",
+      "deepVerified": true,
+      "deepReasons": [],
       "deepValidation": {
-        "status": "unverified",
-        "reasons": [
-          {
-            "code": "time_of_use",
-            "detail": "The label is time-of-use, so no single energy rate describes the bill."
-          }
-        ],
+        "status": "verified",
+        "reasons": [],
         "averages": [
           {
             "usageKwh": 500,
             "stated": 10.3,
-            "computedNoCredit": 11.956,
-            "computedWithCredit": 11.956,
-            "diff": 1.656,
-            "pass": false,
+            "computedNoCredit": 10.339,
+            "computedWithCredit": 10.339,
+            "diff": 0.039,
+            "pass": true,
             "usedCredit": false
           },
           {
             "usageKwh": 1000,
             "stated": 9.6,
-            "computedNoCredit": 11.216,
-            "computedWithCredit": 11.216,
-            "diff": 1.616,
-            "pass": false,
+            "computedNoCredit": 9.599,
+            "computedWithCredit": 9.599,
+            "diff": 0.001,
+            "pass": true,
             "usedCredit": false
           },
           {
             "usageKwh": 2000,
             "stated": 9.2,
-            "computedNoCredit": 10.845,
-            "computedWithCredit": 10.845,
-            "diff": 1.645,
-            "pass": false,
+            "computedNoCredit": 9.228,
+            "computedWithCredit": 9.228,
+            "diff": 0.028,
+            "pass": true,
             "usedCredit": false
           }
         ],
@@ -69222,8 +69046,8 @@
         },
         "advertised": {
           "price": 9.6,
-          "implied": null,
-          "labelValidation": "time_of_use"
+          "implied": 9.598683333333334,
+          "labelValidation": "match"
         }
       },
       "estimate": {
@@ -75202,14 +75026,14 @@
       "credits": [],
       "creditsListed": [],
       "creditApplied": false,
-      "validation": "time_of_use",
-      "labelValidation": "time_of_use",
+      "validation": "match",
+      "labelValidation": "match",
       "labelMatch": "current",
       "disputed": false,
       "dispute": null,
       "priceCorrection": null,
       "listingAdvertised1000": 13.5,
-      "priceChecked": false,
+      "priceChecked": true,
       "labelAdvertised1000": 13.5,
       "labelFailure": null,
       "inferredTdu": false,
@@ -75220,22 +75044,22 @@
       "enrollUrl": "https://signup.chariotenergy.com//Home/index?ProductCode=RRT36002708&Promo=GqAtunAVIGY=",
       "feesCredits": "",
       "bills": {
-        "500": null,
-        "600": null,
-        "700": null,
-        "800": null,
-        "900": null,
-        "1000": null,
-        "1100": null,
-        "1200": null,
-        "1300": null,
-        "1400": null,
-        "1500": null,
-        "1600": null,
-        "1700": null,
-        "1800": null,
-        "1900": null,
-        "2000": null
+        "500": 73.88,
+        "600": 86.17,
+        "700": 98.46,
+        "800": 110.75,
+        "900": 123.03,
+        "1000": 135.32,
+        "1100": 147.61,
+        "1200": 159.89,
+        "1300": 172.18,
+        "1400": 184.47,
+        "1500": 196.76,
+        "1600": 209.04,
+        "1700": 221.33,
+        "1800": 233.62,
+        "1900": 245.9,
+        "2000": 258.19
       },
       "standard": {
         "schema_version": 1,
@@ -75334,49 +75158,38 @@
           }
         }
       },
-      "deepStatus": "unverified",
-      "deepVerified": false,
-      "deepReasons": [
-        {
-          "code": "time_of_use",
-          "label": "Time-of-use rates (no single rate)",
-          "detail": "The label is time-of-use, so no single energy rate describes the bill."
-        }
-      ],
+      "deepStatus": "verified",
+      "deepVerified": true,
+      "deepReasons": [],
       "deepValidation": {
-        "status": "unverified",
-        "reasons": [
-          {
-            "code": "time_of_use",
-            "detail": "The label is time-of-use, so no single energy rate describes the bill."
-          }
-        ],
+        "status": "verified",
+        "reasons": [],
         "averages": [
           {
             "usageKwh": 500,
             "stated": 14.8,
-            "computedNoCredit": null,
-            "computedWithCredit": null,
-            "diff": null,
-            "pass": null,
+            "computedNoCredit": 14.777,
+            "computedWithCredit": 14.777,
+            "diff": 0.023,
+            "pass": true,
             "usedCredit": false
           },
           {
             "usageKwh": 1000,
             "stated": 13.5,
-            "computedNoCredit": null,
-            "computedWithCredit": null,
-            "diff": null,
-            "pass": null,
+            "computedNoCredit": 13.532,
+            "computedWithCredit": 13.532,
+            "diff": 0.032,
+            "pass": true,
             "usedCredit": false
           },
           {
             "usageKwh": 2000,
             "stated": 12.9,
-            "computedNoCredit": null,
-            "computedWithCredit": null,
-            "diff": null,
-            "pass": null,
+            "computedNoCredit": 12.909,
+            "computedWithCredit": 12.909,
+            "diff": 0.009,
+            "pass": true,
             "usedCredit": false
           }
         ],
@@ -75393,8 +75206,8 @@
         },
         "advertised": {
           "price": 13.5,
-          "implied": null,
-          "labelValidation": "time_of_use"
+          "implied": 13.531999999999998,
+          "labelValidation": "match"
         }
       },
       "estimate": {
@@ -91684,14 +91497,14 @@
       "credits": [],
       "creditsListed": [],
       "creditApplied": false,
-      "validation": "time_of_use",
-      "labelValidation": "time_of_use",
+      "validation": "match",
+      "labelValidation": "match",
       "labelMatch": "current",
       "disputed": false,
       "dispute": null,
       "priceCorrection": null,
       "listingAdvertised1000": 11.1,
-      "priceChecked": false,
+      "priceChecked": true,
       "labelAdvertised1000": 11.1,
       "labelFailure": null,
       "inferredTdu": false,
@@ -91702,22 +91515,22 @@
       "enrollUrl": "https://signup.chariotenergy.com//Home/index?ProductCode=RNR12002711&Promo=GqAtunAVIGY=",
       "feesCredits": "",
       "bills": {
-        "500": null,
-        "600": null,
-        "700": null,
-        "800": null,
-        "900": null,
-        "1000": null,
-        "1100": null,
-        "1200": null,
-        "1300": null,
-        "1400": null,
-        "1500": null,
-        "1600": null,
-        "1700": null,
-        "1800": null,
-        "1900": null,
-        "2000": null
+        "500": 62.24,
+        "600": 72.05,
+        "700": 81.87,
+        "800": 91.68,
+        "900": 101.49,
+        "1000": 111.3,
+        "1100": 121.11,
+        "1200": 130.92,
+        "1300": 140.73,
+        "1400": 150.54,
+        "1500": 160.35,
+        "1600": 170.16,
+        "1700": 179.97,
+        "1800": 189.78,
+        "1900": 199.6,
+        "2000": 209.41
       },
       "standard": {
         "schema_version": 1,
@@ -91816,49 +91629,38 @@
           }
         }
       },
-      "deepStatus": "unverified",
-      "deepVerified": false,
-      "deepReasons": [
-        {
-          "code": "time_of_use",
-          "label": "Time-of-use rates (no single rate)",
-          "detail": "The label is time-of-use, so no single energy rate describes the bill."
-        }
-      ],
+      "deepStatus": "verified",
+      "deepVerified": true,
+      "deepReasons": [],
       "deepValidation": {
-        "status": "unverified",
-        "reasons": [
-          {
-            "code": "time_of_use",
-            "detail": "The label is time-of-use, so no single energy rate describes the bill."
-          }
-        ],
+        "status": "verified",
+        "reasons": [],
         "averages": [
           {
             "usageKwh": 500,
             "stated": 12.4,
-            "computedNoCredit": null,
-            "computedWithCredit": null,
-            "diff": null,
-            "pass": null,
+            "computedNoCredit": 12.449,
+            "computedWithCredit": 12.449,
+            "diff": 0.049,
+            "pass": true,
             "usedCredit": false
           },
           {
             "usageKwh": 1000,
             "stated": 11.1,
-            "computedNoCredit": null,
-            "computedWithCredit": null,
-            "diff": null,
-            "pass": null,
+            "computedNoCredit": 11.13,
+            "computedWithCredit": 11.13,
+            "diff": 0.03,
+            "pass": true,
             "usedCredit": false
           },
           {
             "usageKwh": 2000,
             "stated": 10.5,
-            "computedNoCredit": null,
-            "computedWithCredit": null,
-            "diff": null,
-            "pass": null,
+            "computedNoCredit": 10.47,
+            "computedWithCredit": 10.47,
+            "diff": 0.03,
+            "pass": true,
             "usedCredit": false
           }
         ],
@@ -91875,8 +91677,8 @@
         },
         "advertised": {
           "price": 11.1,
-          "implied": null,
-          "labelValidation": "time_of_use"
+          "implied": 11.1298,
+          "labelValidation": "match"
         }
       },
       "estimate": {
@@ -92225,14 +92027,14 @@
       "credits": [],
       "creditsListed": [],
       "creditApplied": false,
-      "validation": "tiered",
-      "labelValidation": "tiered",
+      "validation": "match",
+      "labelValidation": "match",
       "labelMatch": "current",
       "disputed": false,
       "dispute": null,
       "priceCorrection": null,
       "listingAdvertised1000": 16,
-      "priceChecked": false,
+      "priceChecked": true,
       "labelAdvertised1000": 16,
       "labelFailure": null,
       "inferredTdu": false,
@@ -92243,22 +92045,22 @@
       "enrollUrl": "https://signup.texanschoicepower.com/",
       "feesCredits": "Pay the same amount every month whenever your usage is below 1,000 kWh.",
       "bills": {
-        "500": null,
-        "600": null,
-        "700": null,
-        "800": null,
-        "900": null,
-        "1000": null,
-        "1100": null,
-        "1200": null,
-        "1300": null,
-        "1400": null,
-        "1500": null,
-        "1600": null,
-        "1700": null,
-        "1800": null,
-        "1900": null,
-        "2000": null
+        "500": 160,
+        "600": 160,
+        "700": 160,
+        "800": 160,
+        "900": 160,
+        "1000": 160,
+        "1100": 174,
+        "1200": 188,
+        "1300": 202,
+        "1400": 216,
+        "1500": 230,
+        "1600": 244,
+        "1700": 258,
+        "1800": 272,
+        "1900": 286,
+        "2000": 300
       },
       "standard": {
         "schema_version": 1,
@@ -92352,23 +92154,12 @@
           }
         }
       },
-      "deepStatus": "unverified",
-      "deepVerified": false,
-      "deepReasons": [
-        {
-          "code": "tiered",
-          "label": "Rate changes with usage tiers",
-          "detail": "The energy rate applies only above a usage threshold."
-        }
-      ],
+      "deepStatus": "verified",
+      "deepVerified": true,
+      "deepReasons": [],
       "deepValidation": {
-        "status": "unverified",
-        "reasons": [
-          {
-            "code": "tiered",
-            "detail": "The energy rate applies only above a usage threshold."
-          }
-        ],
+        "status": "verified",
+        "reasons": [],
         "averages": [
           {
             "usageKwh": 500,
@@ -92411,8 +92202,8 @@
         },
         "advertised": {
           "price": 16,
-          "implied": null,
-          "labelValidation": "tiered"
+          "implied": 16,
+          "labelValidation": "match"
         }
       },
       "estimate": {
@@ -102364,14 +102155,14 @@
       "credits": [],
       "creditsListed": [],
       "creditApplied": false,
-      "validation": "time_of_use",
-      "labelValidation": "time_of_use",
+      "validation": "match",
+      "labelValidation": "match",
       "labelMatch": "current",
       "disputed": false,
       "dispute": null,
       "priceCorrection": null,
       "listingAdvertised1000": 18.1,
-      "priceChecked": false,
+      "priceChecked": true,
       "labelAdvertised1000": 18.1,
       "labelFailure": null,
       "inferredTdu": false,
@@ -102382,22 +102173,22 @@
       "enrollUrl": "https://www.championenergyservices.com/Residential/Sign-Up?promo=powertochoose",
       "feesCredits": "",
       "bills": {
-        "500": null,
-        "600": null,
-        "700": null,
-        "800": null,
-        "900": null,
-        "1000": null,
-        "1100": null,
-        "1200": null,
-        "1300": null,
-        "1400": null,
-        "1500": null,
-        "1600": null,
-        "1700": null,
-        "1800": null,
-        "1900": null,
-        "2000": null
+        "500": 86.67,
+        "600": 102.49,
+        "700": 118.31,
+        "800": 134.13,
+        "900": 149.95,
+        "1000": 165.77,
+        "1100": 181.59,
+        "1200": 197.41,
+        "1300": 213.23,
+        "1400": 229.05,
+        "1500": 244.87,
+        "1600": 260.7,
+        "1700": 276.52,
+        "1800": 292.34,
+        "1900": 308.16,
+        "2000": 323.98
       },
       "standard": {
         "schema_version": 1,
@@ -102496,49 +102287,38 @@
           }
         }
       },
-      "deepStatus": "unverified",
-      "deepVerified": false,
-      "deepReasons": [
-        {
-          "code": "time_of_use",
-          "label": "Time-of-use rates (no single rate)",
-          "detail": "The label is time-of-use, so no single energy rate describes the bill."
-        }
-      ],
+      "deepStatus": "verified",
+      "deepVerified": true,
+      "deepReasons": [],
       "deepValidation": {
-        "status": "unverified",
-        "reasons": [
-          {
-            "code": "time_of_use",
-            "detail": "The label is time-of-use, so no single energy rate describes the bill."
-          }
-        ],
+        "status": "verified",
+        "reasons": [],
         "averages": [
           {
             "usageKwh": 500,
             "stated": 18.9,
-            "computedNoCredit": null,
-            "computedWithCredit": null,
-            "diff": null,
-            "pass": null,
+            "computedNoCredit": 18.902,
+            "computedWithCredit": 18.902,
+            "diff": 0.002,
+            "pass": true,
             "usedCredit": false
           },
           {
             "usageKwh": 1000,
             "stated": 18.1,
-            "computedNoCredit": null,
-            "computedWithCredit": null,
-            "diff": null,
-            "pass": null,
+            "computedNoCredit": 18.146,
+            "computedWithCredit": 18.146,
+            "diff": 0.046,
+            "pass": true,
             "usedCredit": false
           },
           {
             "usageKwh": 2000,
             "stated": 17.8,
-            "computedNoCredit": null,
-            "computedWithCredit": null,
-            "diff": null,
-            "pass": null,
+            "computedNoCredit": 17.768,
+            "computedWithCredit": 17.768,
+            "diff": 0.032,
+            "pass": true,
             "usedCredit": false
           }
         ],
@@ -102555,8 +102335,8 @@
         },
         "advertised": {
           "price": 18.1,
-          "implied": null,
-          "labelValidation": "time_of_use"
+          "implied": 18.146,
+          "labelValidation": "match"
         }
       },
       "estimate": {
@@ -108778,14 +108558,14 @@
       "credits": [],
       "creditsListed": [],
       "creditApplied": false,
-      "validation": "time_of_use",
-      "labelValidation": "time_of_use",
+      "validation": "match",
+      "labelValidation": "match",
       "labelMatch": "current",
       "disputed": false,
       "dispute": null,
       "priceCorrection": null,
       "listingAdvertised1000": 10.3,
-      "priceChecked": false,
+      "priceChecked": true,
       "labelAdvertised1000": 10.3,
       "labelFailure": null,
       "inferredTdu": false,
@@ -108796,22 +108576,22 @@
       "enrollUrl": "https://amigoenergy.com/lp/ptcsl/?utm_source=powertochoose&utm_medium=referral&utm_campaign=ST",
       "feesCredits": "",
       "bills": {
-        "500": null,
-        "600": null,
-        "700": null,
-        "800": null,
-        "900": null,
-        "1000": null,
-        "1100": null,
-        "1200": null,
-        "1300": null,
-        "1400": null,
-        "1500": null,
-        "1600": null,
-        "1700": null,
-        "1800": null,
-        "1900": null,
-        "2000": null
+        "500": 55.94,
+        "600": 65.32,
+        "700": 74.69,
+        "800": 84.07,
+        "900": 93.44,
+        "1000": 102.82,
+        "1100": 112.19,
+        "1200": 121.57,
+        "1300": 130.94,
+        "1400": 140.32,
+        "1500": 149.69,
+        "1600": 159.07,
+        "1700": 168.44,
+        "1800": 177.82,
+        "1900": 187.19,
+        "2000": 196.57
       },
       "standard": {
         "schema_version": 1,
@@ -108907,49 +108687,38 @@
           }
         }
       },
-      "deepStatus": "unverified",
-      "deepVerified": false,
-      "deepReasons": [
-        {
-          "code": "time_of_use",
-          "label": "Time-of-use rates (no single rate)",
-          "detail": "The label is time-of-use, so no single energy rate describes the bill."
-        }
-      ],
+      "deepStatus": "verified",
+      "deepVerified": true,
+      "deepReasons": [],
       "deepValidation": {
-        "status": "unverified",
-        "reasons": [
-          {
-            "code": "time_of_use",
-            "detail": "The label is time-of-use, so no single energy rate describes the bill."
-          }
-        ],
+        "status": "verified",
+        "reasons": [],
         "averages": [
           {
             "usageKwh": 500,
             "stated": 11.2,
-            "computedNoCredit": 12.574,
-            "computedWithCredit": 12.574,
-            "diff": 1.374,
-            "pass": false,
+            "computedNoCredit": 11.188,
+            "computedWithCredit": 11.188,
+            "diff": 0.012,
+            "pass": true,
             "usedCredit": false
           },
           {
             "usageKwh": 1000,
             "stated": 10.3,
-            "computedNoCredit": 11.668,
-            "computedWithCredit": 11.668,
-            "diff": 1.368,
-            "pass": false,
+            "computedNoCredit": 10.282,
+            "computedWithCredit": 10.282,
+            "diff": 0.018,
+            "pass": true,
             "usedCredit": false
           },
           {
             "usageKwh": 2000,
             "stated": 9.8,
-            "computedNoCredit": 11.214,
-            "computedWithCredit": 11.214,
-            "diff": 1.414,
-            "pass": false,
+            "computedNoCredit": 9.828,
+            "computedWithCredit": 9.828,
+            "diff": 0.028,
+            "pass": true,
             "usedCredit": false
           }
         ],
@@ -108966,8 +108735,8 @@
         },
         "advertised": {
           "price": 10.3,
-          "implied": null,
-          "labelValidation": "time_of_use"
+          "implied": 10.281683333333334,
+          "labelValidation": "match"
         }
       },
       "estimate": {
@@ -109055,14 +108824,14 @@
       "credits": [],
       "creditsListed": [],
       "creditApplied": false,
-      "validation": "tiered",
-      "labelValidation": "tiered",
+      "validation": "match",
+      "labelValidation": "match",
       "labelMatch": "current",
       "disputed": false,
       "dispute": null,
       "priceCorrection": null,
       "listingAdvertised1000": 13.5,
-      "priceChecked": false,
+      "priceChecked": true,
       "labelAdvertised1000": 13.5,
       "labelFailure": null,
       "inferredTdu": false,
@@ -109073,22 +108842,22 @@
       "enrollUrl": "https://signup.texanschoicepower.com/",
       "feesCredits": "Pay the same amount every month whenever your usage is below 1,000 kWh.",
       "bills": {
-        "500": null,
-        "600": null,
-        "700": null,
-        "800": null,
-        "900": null,
-        "1000": null,
-        "1100": null,
-        "1200": null,
-        "1300": null,
-        "1400": null,
-        "1500": null,
-        "1600": null,
-        "1700": null,
-        "1800": null,
-        "1900": null,
-        "2000": null
+        "500": 135,
+        "600": 135,
+        "700": 135,
+        "800": 135,
+        "900": 135,
+        "1000": 135,
+        "1100": 149,
+        "1200": 163,
+        "1300": 177,
+        "1400": 191,
+        "1500": 205,
+        "1600": 219,
+        "1700": 233,
+        "1800": 247,
+        "1900": 261,
+        "2000": 275
       },
       "standard": {
         "schema_version": 1,
@@ -109182,23 +108951,12 @@
           }
         }
       },
-      "deepStatus": "unverified",
-      "deepVerified": false,
-      "deepReasons": [
-        {
-          "code": "tiered",
-          "label": "Rate changes with usage tiers",
-          "detail": "The energy rate applies only above a usage threshold."
-        }
-      ],
+      "deepStatus": "verified",
+      "deepVerified": true,
+      "deepReasons": [],
       "deepValidation": {
-        "status": "unverified",
-        "reasons": [
-          {
-            "code": "tiered",
-            "detail": "The energy rate applies only above a usage threshold."
-          }
-        ],
+        "status": "verified",
+        "reasons": [],
         "averages": [
           {
             "usageKwh": 500,
@@ -109241,8 +108999,8 @@
         },
         "advertised": {
           "price": 13.5,
-          "implied": null,
-          "labelValidation": "tiered"
+          "implied": 13.5,
+          "labelValidation": "match"
         }
       },
       "estimate": {
@@ -116227,14 +115985,14 @@
       "credits": [],
       "creditsListed": [],
       "creditApplied": false,
-      "validation": "time_of_use",
-      "labelValidation": "time_of_use",
+      "validation": "match",
+      "labelValidation": "match",
       "labelMatch": "current",
       "disputed": false,
       "dispute": null,
       "priceCorrection": null,
       "listingAdvertised1000": 12.2,
-      "priceChecked": false,
+      "priceChecked": true,
       "labelAdvertised1000": 12.2,
       "labelFailure": null,
       "inferredTdu": false,
@@ -116245,22 +116003,22 @@
       "enrollUrl": "https://signup.chariotenergy.com//Home/index?ProductCode=RNR12002706&Promo=GqAtunAVIGY=",
       "feesCredits": "",
       "bills": {
-        "500": null,
-        "600": null,
-        "700": null,
-        "800": null,
-        "900": null,
-        "1000": null,
-        "1100": null,
-        "1200": null,
-        "1300": null,
-        "1400": null,
-        "1500": null,
-        "1600": null,
-        "1700": null,
-        "1800": null,
-        "1900": null,
-        "2000": null
+        "500": 68.65,
+        "600": 79.58,
+        "700": 90.51,
+        "800": 101.44,
+        "900": 112.37,
+        "1000": 123.29,
+        "1100": 134.22,
+        "1200": 145.15,
+        "1300": 156.08,
+        "1400": 167.01,
+        "1500": 177.94,
+        "1600": 188.87,
+        "1700": 199.79,
+        "1800": 210.72,
+        "1900": 221.65,
+        "2000": 232.58
       },
       "standard": {
         "schema_version": 1,
@@ -116359,49 +116117,38 @@
           }
         }
       },
-      "deepStatus": "unverified",
-      "deepVerified": false,
-      "deepReasons": [
-        {
-          "code": "time_of_use",
-          "label": "Time-of-use rates (no single rate)",
-          "detail": "The label is time-of-use, so no single energy rate describes the bill."
-        }
-      ],
+      "deepStatus": "verified",
+      "deepVerified": true,
+      "deepReasons": [],
       "deepValidation": {
-        "status": "unverified",
-        "reasons": [
-          {
-            "code": "time_of_use",
-            "detail": "The label is time-of-use, so no single energy rate describes the bill."
-          }
-        ],
+        "status": "verified",
+        "reasons": [],
         "averages": [
           {
             "usageKwh": 500,
             "stated": 13.6,
-            "computedNoCredit": null,
-            "computedWithCredit": null,
-            "diff": null,
-            "pass": null,
+            "computedNoCredit": 13.628,
+            "computedWithCredit": 13.628,
+            "diff": 0.028,
+            "pass": true,
             "usedCredit": false
           },
           {
             "usageKwh": 1000,
             "stated": 12.2,
-            "computedNoCredit": null,
-            "computedWithCredit": null,
-            "diff": null,
-            "pass": null,
+            "computedNoCredit": 12.227,
+            "computedWithCredit": 12.227,
+            "diff": 0.027,
+            "pass": true,
             "usedCredit": false
           },
           {
             "usageKwh": 2000,
             "stated": 11.5,
-            "computedNoCredit": null,
-            "computedWithCredit": null,
-            "diff": null,
-            "pass": null,
+            "computedNoCredit": 11.526,
+            "computedWithCredit": 11.526,
+            "diff": 0.026,
+            "pass": true,
             "usedCredit": false
           }
         ],
@@ -116418,8 +116165,8 @@
         },
         "advertised": {
           "price": 12.2,
-          "implied": null,
-          "labelValidation": "time_of_use"
+          "implied": 12.2268,
+          "labelValidation": "match"
         }
       },
       "estimate": {
@@ -130501,14 +130248,14 @@
       "credits": [],
       "creditsListed": [],
       "creditApplied": false,
-      "validation": "time_of_use",
-      "labelValidation": "time_of_use",
+      "validation": "match",
+      "labelValidation": "match",
       "labelMatch": "current",
       "disputed": false,
       "dispute": null,
       "priceCorrection": null,
       "listingAdvertised1000": 11.7,
-      "priceChecked": false,
+      "priceChecked": true,
       "labelAdvertised1000": 11.7,
       "labelFailure": null,
       "inferredTdu": false,
@@ -130519,22 +130266,22 @@
       "enrollUrl": "https://signup.chariotenergy.com//Home/index?ProductCode=RRT12002702&Promo=GqAtunAVIGY=",
       "feesCredits": "",
       "bills": {
-        "500": null,
-        "600": null,
-        "700": null,
-        "800": null,
-        "900": null,
-        "1000": null,
-        "1100": null,
-        "1200": null,
-        "1300": null,
-        "1400": null,
-        "1500": null,
-        "1600": null,
-        "1700": null,
-        "1800": null,
-        "1900": null,
-        "2000": null
+        "500": 64.88,
+        "600": 75.37,
+        "700": 85.86,
+        "800": 96.34,
+        "900": 106.83,
+        "1000": 117.32,
+        "1100": 127.8,
+        "1200": 138.29,
+        "1300": 148.77,
+        "1400": 159.26,
+        "1500": 169.75,
+        "1600": 180.23,
+        "1700": 190.72,
+        "1800": 201.21,
+        "1900": 211.69,
+        "2000": 222.18
       },
       "standard": {
         "schema_version": 1,
@@ -130633,49 +130380,38 @@
           }
         }
       },
-      "deepStatus": "unverified",
-      "deepVerified": false,
-      "deepReasons": [
-        {
-          "code": "time_of_use",
-          "label": "Time-of-use rates (no single rate)",
-          "detail": "The label is time-of-use, so no single energy rate describes the bill."
-        }
-      ],
+      "deepStatus": "verified",
+      "deepVerified": true,
+      "deepReasons": [],
       "deepValidation": {
-        "status": "unverified",
-        "reasons": [
-          {
-            "code": "time_of_use",
-            "detail": "The label is time-of-use, so no single energy rate describes the bill."
-          }
-        ],
+        "status": "verified",
+        "reasons": [],
         "averages": [
           {
             "usageKwh": 500,
             "stated": 13,
-            "computedNoCredit": null,
-            "computedWithCredit": null,
-            "diff": null,
-            "pass": null,
+            "computedNoCredit": 12.977,
+            "computedWithCredit": 12.977,
+            "diff": 0.024,
+            "pass": true,
             "usedCredit": false
           },
           {
             "usageKwh": 1000,
             "stated": 11.7,
-            "computedNoCredit": null,
-            "computedWithCredit": null,
-            "diff": null,
-            "pass": null,
+            "computedNoCredit": 11.732,
+            "computedWithCredit": 11.732,
+            "diff": 0.032,
+            "pass": true,
             "usedCredit": false
           },
           {
             "usageKwh": 2000,
             "stated": 11.1,
-            "computedNoCredit": null,
-            "computedWithCredit": null,
-            "diff": null,
-            "pass": null,
+            "computedNoCredit": 11.109,
+            "computedWithCredit": 11.109,
+            "diff": 0.009,
+            "pass": true,
             "usedCredit": false
           }
         ],
@@ -130692,8 +130428,8 @@
         },
         "advertised": {
           "price": 11.7,
-          "implied": null,
-          "labelValidation": "time_of_use"
+          "implied": 11.731499999999999,
+          "labelValidation": "match"
         }
       },
       "estimate": {
@@ -134478,14 +134214,14 @@
       "credits": [],
       "creditsListed": [],
       "creditApplied": false,
-      "validation": "tiered",
-      "labelValidation": "tiered",
+      "validation": "match",
+      "labelValidation": "match",
       "labelMatch": "current",
       "disputed": false,
       "dispute": null,
       "priceCorrection": null,
       "listingAdvertised1000": 12.5,
-      "priceChecked": false,
+      "priceChecked": true,
       "labelAdvertised1000": 12.5,
       "labelFailure": null,
       "inferredTdu": false,
@@ -134496,22 +134232,22 @@
       "enrollUrl": "https://signup.texanschoicepower.com/",
       "feesCredits": "Pay the same amount every month whenever your usage is below 1,000 kWh.",
       "bills": {
-        "500": null,
-        "600": null,
-        "700": null,
-        "800": null,
-        "900": null,
-        "1000": null,
-        "1100": null,
-        "1200": null,
-        "1300": null,
-        "1400": null,
-        "1500": null,
-        "1600": null,
-        "1700": null,
-        "1800": null,
-        "1900": null,
-        "2000": null
+        "500": 125,
+        "600": 125,
+        "700": 125,
+        "800": 125,
+        "900": 125,
+        "1000": 125,
+        "1100": 139,
+        "1200": 153,
+        "1300": 167,
+        "1400": 181,
+        "1500": 195,
+        "1600": 209,
+        "1700": 223,
+        "1800": 237,
+        "1900": 251,
+        "2000": 265
       },
       "standard": {
         "schema_version": 1,
@@ -134605,23 +134341,12 @@
           }
         }
       },
-      "deepStatus": "unverified",
-      "deepVerified": false,
-      "deepReasons": [
-        {
-          "code": "tiered",
-          "label": "Rate changes with usage tiers",
-          "detail": "The energy rate applies only above a usage threshold."
-        }
-      ],
+      "deepStatus": "verified",
+      "deepVerified": true,
+      "deepReasons": [],
       "deepValidation": {
-        "status": "unverified",
-        "reasons": [
-          {
-            "code": "tiered",
-            "detail": "The energy rate applies only above a usage threshold."
-          }
-        ],
+        "status": "verified",
+        "reasons": [],
         "averages": [
           {
             "usageKwh": 500,
@@ -134664,8 +134389,8 @@
         },
         "advertised": {
           "price": 12.5,
-          "implied": null,
-          "labelValidation": "tiered"
+          "implied": 12.5,
+          "labelValidation": "match"
         }
       },
       "estimate": {
@@ -136058,14 +135783,14 @@
       "credits": [],
       "creditsListed": [],
       "creditApplied": false,
-      "validation": "time_of_use",
-      "labelValidation": "time_of_use",
+      "validation": "match",
+      "labelValidation": "match",
       "labelMatch": "current",
       "disputed": false,
       "dispute": null,
       "priceCorrection": null,
       "listingAdvertised1000": 11.4,
-      "priceChecked": false,
+      "priceChecked": true,
       "labelAdvertised1000": 11.4,
       "labelFailure": null,
       "inferredTdu": false,
@@ -136076,22 +135801,22 @@
       "enrollUrl": "https://taraenergy.com/ptcsl/?utm_source=powertochoose&utm_medium=referral&utm_campaign=ST",
       "feesCredits": "",
       "bills": {
-        "500": null,
-        "600": null,
-        "700": null,
-        "800": null,
-        "900": null,
-        "1000": null,
-        "1100": null,
-        "1200": null,
-        "1300": null,
-        "1400": null,
-        "1500": null,
-        "1600": null,
-        "1700": null,
-        "1800": null,
-        "1900": null,
-        "2000": null
+        "500": 62.64,
+        "600": 72.82,
+        "700": 83.01,
+        "800": 93.19,
+        "900": 103.37,
+        "1000": 113.56,
+        "1100": 123.74,
+        "1200": 133.92,
+        "1300": 144.1,
+        "1400": 154.29,
+        "1500": 164.47,
+        "1600": 174.65,
+        "1700": 184.84,
+        "1800": 195.02,
+        "1900": 205.2,
+        "2000": 215.39
       },
       "standard": {
         "schema_version": 1,
@@ -136187,49 +135912,38 @@
           }
         }
       },
-      "deepStatus": "unverified",
-      "deepVerified": false,
-      "deepReasons": [
-        {
-          "code": "time_of_use",
-          "label": "Time-of-use rates (no single rate)",
-          "detail": "The label is time-of-use, so no single energy rate describes the bill."
-        }
-      ],
+      "deepStatus": "verified",
+      "deepVerified": true,
+      "deepReasons": [],
       "deepValidation": {
-        "status": "unverified",
-        "reasons": [
-          {
-            "code": "time_of_use",
-            "detail": "The label is time-of-use, so no single energy rate describes the bill."
-          }
-        ],
+        "status": "verified",
+        "reasons": [],
         "averages": [
           {
             "usageKwh": 500,
             "stated": 12.5,
-            "computedNoCredit": 13.716,
-            "computedWithCredit": 13.716,
-            "diff": 1.216,
-            "pass": false,
+            "computedNoCredit": 12.528,
+            "computedWithCredit": 12.528,
+            "diff": 0.028,
+            "pass": true,
             "usedCredit": false
           },
           {
             "usageKwh": 1000,
             "stated": 11.4,
-            "computedNoCredit": 12.544,
-            "computedWithCredit": 12.544,
-            "diff": 1.144,
-            "pass": false,
+            "computedNoCredit": 11.356,
+            "computedWithCredit": 11.356,
+            "diff": 0.044,
+            "pass": true,
             "usedCredit": false
           },
           {
             "usageKwh": 2000,
             "stated": 10.8,
-            "computedNoCredit": 11.957,
-            "computedWithCredit": 11.957,
-            "diff": 1.157,
-            "pass": false,
+            "computedNoCredit": 10.769,
+            "computedWithCredit": 10.769,
+            "diff": 0.031,
+            "pass": true,
             "usedCredit": false
           }
         ],
@@ -136246,8 +135960,8 @@
         },
         "advertised": {
           "price": 11.4,
-          "implied": null,
-          "labelValidation": "time_of_use"
+          "implied": 11.355583333333334,
+          "labelValidation": "match"
         }
       },
       "estimate": {
@@ -136596,14 +136310,14 @@
       "credits": [],
       "creditsListed": [],
       "creditApplied": false,
-      "validation": "time_of_use",
-      "labelValidation": "time_of_use",
+      "validation": "match",
+      "labelValidation": "match",
       "labelMatch": "current",
       "disputed": false,
       "dispute": null,
       "priceCorrection": null,
       "listingAdvertised1000": 9.5,
-      "priceChecked": false,
+      "priceChecked": true,
       "labelAdvertised1000": 9.5,
       "labelFailure": null,
       "inferredTdu": false,
@@ -136614,22 +136328,22 @@
       "enrollUrl": "https://justenergy.com/affiliatepartner/ptcsl/?utm_source=powertochoose&utm_medium=referral&utm_campaign=ST",
       "feesCredits": "",
       "bills": {
-        "500": null,
-        "600": null,
-        "700": null,
-        "800": null,
-        "900": null,
-        "1000": null,
-        "1100": null,
-        "1200": null,
-        "1300": null,
-        "1400": null,
-        "1500": null,
-        "1600": null,
-        "1700": null,
-        "1800": null,
-        "1900": null,
-        "2000": null
+        "500": 51.03,
+        "600": 59.75,
+        "700": 68.47,
+        "800": 77.2,
+        "900": 85.92,
+        "1000": 94.65,
+        "1100": 103.37,
+        "1200": 112.1,
+        "1300": 120.82,
+        "1400": 129.54,
+        "1500": 138.27,
+        "1600": 146.99,
+        "1700": 155.72,
+        "1800": 164.44,
+        "1900": 173.16,
+        "2000": 181.89
       },
       "standard": {
         "schema_version": 1,
@@ -136727,49 +136441,38 @@
           }
         }
       },
-      "deepStatus": "unverified",
-      "deepVerified": false,
-      "deepReasons": [
-        {
-          "code": "time_of_use",
-          "label": "Time-of-use rates (no single rate)",
-          "detail": "The label is time-of-use, so no single energy rate describes the bill."
-        }
-      ],
+      "deepStatus": "verified",
+      "deepVerified": true,
+      "deepReasons": [],
       "deepValidation": {
-        "status": "unverified",
-        "reasons": [
-          {
-            "code": "time_of_use",
-            "detail": "The label is time-of-use, so no single energy rate describes the bill."
-          }
-        ],
+        "status": "verified",
+        "reasons": [],
         "averages": [
           {
             "usageKwh": 500,
             "stated": 10.2,
-            "computedNoCredit": 11.756,
-            "computedWithCredit": 11.756,
-            "diff": 1.556,
-            "pass": false,
+            "computedNoCredit": 10.205,
+            "computedWithCredit": 10.205,
+            "diff": 0.005,
+            "pass": true,
             "usedCredit": false
           },
           {
             "usageKwh": 1000,
             "stated": 9.5,
-            "computedNoCredit": 11.016,
-            "computedWithCredit": 11.016,
-            "diff": 1.516,
-            "pass": false,
+            "computedNoCredit": 9.465,
+            "computedWithCredit": 9.465,
+            "diff": 0.035,
+            "pass": true,
             "usedCredit": false
           },
           {
             "usageKwh": 2000,
             "stated": 9.1,
-            "computedNoCredit": 10.645,
-            "computedWithCredit": 10.645,
-            "diff": 1.545,
-            "pass": false,
+            "computedNoCredit": 9.094,
+            "computedWithCredit": 9.094,
+            "diff": 0.006,
+            "pass": true,
             "usedCredit": false
           }
         ],
@@ -136786,8 +136489,8 @@
         },
         "advertised": {
           "price": 9.5,
-          "implied": null,
-          "labelValidation": "time_of_use"
+          "implied": 9.464683333333333,
+          "labelValidation": "match"
         }
       },
       "estimate": {
@@ -141414,14 +141117,14 @@
       "credits": [],
       "creditsListed": [],
       "creditApplied": false,
-      "validation": "tiered",
-      "labelValidation": "tiered",
+      "validation": "match",
+      "labelValidation": "match",
       "labelMatch": "current",
       "disputed": false,
       "dispute": null,
       "priceCorrection": null,
       "listingAdvertised1000": 13.5,
-      "priceChecked": false,
+      "priceChecked": true,
       "labelAdvertised1000": 13.5,
       "labelFailure": null,
       "inferredTdu": false,
@@ -141432,22 +141135,22 @@
       "enrollUrl": "https://signup.texanschoicepower.com/",
       "feesCredits": "Pay the same amount every month whenever your usage is below 1,000 kWh.",
       "bills": {
-        "500": null,
-        "600": null,
-        "700": null,
-        "800": null,
-        "900": null,
-        "1000": null,
-        "1100": null,
-        "1200": null,
-        "1300": null,
-        "1400": null,
-        "1500": null,
-        "1600": null,
-        "1700": null,
-        "1800": null,
-        "1900": null,
-        "2000": null
+        "500": 135,
+        "600": 135,
+        "700": 135,
+        "800": 135,
+        "900": 135,
+        "1000": 135,
+        "1100": 149,
+        "1200": 163,
+        "1300": 177,
+        "1400": 191,
+        "1500": 205,
+        "1600": 219,
+        "1700": 233,
+        "1800": 247,
+        "1900": 261,
+        "2000": 275
       },
       "standard": {
         "schema_version": 1,
@@ -141541,23 +141244,12 @@
           }
         }
       },
-      "deepStatus": "unverified",
-      "deepVerified": false,
-      "deepReasons": [
-        {
-          "code": "tiered",
-          "label": "Rate changes with usage tiers",
-          "detail": "The energy rate applies only above a usage threshold."
-        }
-      ],
+      "deepStatus": "verified",
+      "deepVerified": true,
+      "deepReasons": [],
       "deepValidation": {
-        "status": "unverified",
-        "reasons": [
-          {
-            "code": "tiered",
-            "detail": "The energy rate applies only above a usage threshold."
-          }
-        ],
+        "status": "verified",
+        "reasons": [],
         "averages": [
           {
             "usageKwh": 500,
@@ -141600,8 +141292,8 @@
         },
         "advertised": {
           "price": 13.5,
-          "implied": null,
-          "labelValidation": "tiered"
+          "implied": 13.5,
+          "labelValidation": "match"
         }
       },
       "estimate": {
@@ -141689,14 +141381,14 @@
       "credits": [],
       "creditsListed": [],
       "creditApplied": false,
-      "validation": "time_of_use",
-      "labelValidation": "time_of_use",
+      "validation": "match",
+      "labelValidation": "match",
       "labelMatch": "current",
       "disputed": false,
       "dispute": null,
       "priceCorrection": null,
       "listingAdvertised1000": 12.9,
-      "priceChecked": false,
+      "priceChecked": true,
       "labelAdvertised1000": 12.9,
       "labelFailure": null,
       "inferredTdu": false,
@@ -141707,22 +141399,22 @@
       "enrollUrl": "https://signup.chariotenergy.com//Home/index?ProductCode=RNR24001668&Promo=GqAtunAVIGY=",
       "feesCredits": "",
       "bills": {
-        "500": null,
-        "600": null,
-        "700": null,
-        "800": null,
-        "900": null,
-        "1000": null,
-        "1100": null,
-        "1200": null,
-        "1300": null,
-        "1400": null,
-        "1500": null,
-        "1600": null,
-        "1700": null,
-        "1800": null,
-        "1900": null,
-        "2000": null
+        "500": 72.06,
+        "600": 83.51,
+        "700": 94.95,
+        "800": 106.39,
+        "900": 117.83,
+        "1000": 129.28,
+        "1100": 140.72,
+        "1200": 152.16,
+        "1300": 163.6,
+        "1400": 175.05,
+        "1500": 186.49,
+        "1600": 197.93,
+        "1700": 209.37,
+        "1800": 220.82,
+        "1900": 232.26,
+        "2000": 243.7
       },
       "standard": {
         "schema_version": 1,
@@ -141821,49 +141513,38 @@
           }
         }
       },
-      "deepStatus": "unverified",
-      "deepVerified": false,
-      "deepReasons": [
-        {
-          "code": "time_of_use",
-          "label": "Time-of-use rates (no single rate)",
-          "detail": "The label is time-of-use, so no single energy rate describes the bill."
-        }
-      ],
+      "deepStatus": "verified",
+      "deepVerified": true,
+      "deepReasons": [],
       "deepValidation": {
-        "status": "unverified",
-        "reasons": [
-          {
-            "code": "time_of_use",
-            "detail": "The label is time-of-use, so no single energy rate describes the bill."
-          }
-        ],
+        "status": "verified",
+        "reasons": [],
         "averages": [
           {
             "usageKwh": 500,
             "stated": 14.4,
-            "computedNoCredit": null,
-            "computedWithCredit": null,
-            "diff": null,
-            "pass": null,
+            "computedNoCredit": 14.413,
+            "computedWithCredit": 14.413,
+            "diff": 0.013,
+            "pass": true,
             "usedCredit": false
           },
           {
             "usageKwh": 1000,
             "stated": 12.9,
-            "computedNoCredit": null,
-            "computedWithCredit": null,
-            "diff": null,
-            "pass": null,
+            "computedNoCredit": 12.928,
+            "computedWithCredit": 12.928,
+            "diff": 0.028,
+            "pass": true,
             "usedCredit": false
           },
           {
             "usageKwh": 2000,
             "stated": 12.2,
-            "computedNoCredit": null,
-            "computedWithCredit": null,
-            "diff": null,
-            "pass": null,
+            "computedNoCredit": 12.185,
+            "computedWithCredit": 12.185,
+            "diff": 0.015,
+            "pass": true,
             "usedCredit": false
           }
         ],
@@ -141880,8 +141561,8 @@
         },
         "advertised": {
           "price": 12.9,
-          "implied": null,
-          "labelValidation": "time_of_use"
+          "implied": 12.927599999999998,
+          "labelValidation": "match"
         }
       },
       "estimate": {
@@ -143537,14 +143218,14 @@
       "credits": [],
       "creditsListed": [],
       "creditApplied": false,
-      "validation": "time_of_use",
-      "labelValidation": "time_of_use",
+      "validation": "match",
+      "labelValidation": "match",
       "labelMatch": "current",
       "disputed": false,
       "dispute": null,
       "priceCorrection": null,
       "listingAdvertised1000": 11.3,
-      "priceChecked": false,
+      "priceChecked": true,
       "labelAdvertised1000": 11.3,
       "labelFailure": null,
       "inferredTdu": false,
@@ -143555,22 +143236,22 @@
       "enrollUrl": "https://justenergy.com/affiliatepartner/ptcsl/?utm_source=powertochoose&utm_medium=referral&utm_campaign=ST",
       "feesCredits": "",
       "bills": {
-        "500": null,
-        "600": null,
-        "700": null,
-        "800": null,
-        "900": null,
-        "1000": null,
-        "1100": null,
-        "1200": null,
-        "1300": null,
-        "1400": null,
-        "1500": null,
-        "1600": null,
-        "1700": null,
-        "1800": null,
-        "1900": null,
-        "2000": null
+        "500": 62.31,
+        "600": 72.42,
+        "700": 82.54,
+        "800": 92.65,
+        "900": 102.77,
+        "1000": 112.89,
+        "1100": 123,
+        "1200": 133.12,
+        "1300": 143.23,
+        "1400": 153.35,
+        "1500": 163.47,
+        "1600": 173.58,
+        "1700": 183.7,
+        "1800": 193.81,
+        "1900": 203.93,
+        "2000": 214.05
       },
       "standard": {
         "schema_version": 1,
@@ -143668,49 +143349,38 @@
           }
         }
       },
-      "deepStatus": "unverified",
-      "deepVerified": false,
-      "deepReasons": [
-        {
-          "code": "time_of_use",
-          "label": "Time-of-use rates (no single rate)",
-          "detail": "The label is time-of-use, so no single energy rate describes the bill."
-        }
-      ],
+      "deepStatus": "verified",
+      "deepVerified": true,
+      "deepReasons": [],
       "deepValidation": {
-        "status": "unverified",
-        "reasons": [
-          {
-            "code": "time_of_use",
-            "detail": "The label is time-of-use, so no single energy rate describes the bill."
-          }
-        ],
+        "status": "verified",
+        "reasons": [],
         "averages": [
           {
             "usageKwh": 500,
             "stated": 12.5,
-            "computedNoCredit": 13.616,
-            "computedWithCredit": 13.616,
-            "diff": 1.116,
-            "pass": false,
+            "computedNoCredit": 12.461,
+            "computedWithCredit": 12.461,
+            "diff": 0.039,
+            "pass": true,
             "usedCredit": false
           },
           {
             "usageKwh": 1000,
             "stated": 11.3,
-            "computedNoCredit": 12.444,
-            "computedWithCredit": 12.444,
-            "diff": 1.144,
-            "pass": false,
+            "computedNoCredit": 11.289,
+            "computedWithCredit": 11.289,
+            "diff": 0.011,
+            "pass": true,
             "usedCredit": false
           },
           {
             "usageKwh": 2000,
             "stated": 10.7,
-            "computedNoCredit": 11.857,
-            "computedWithCredit": 11.857,
-            "diff": 1.157,
-            "pass": false,
+            "computedNoCredit": 10.702,
+            "computedWithCredit": 10.702,
+            "diff": 0.002,
+            "pass": true,
             "usedCredit": false
           }
         ],
@@ -143727,8 +143397,8 @@
         },
         "advertised": {
           "price": 11.3,
-          "implied": null,
-          "labelValidation": "time_of_use"
+          "implied": 11.288583333333333,
+          "labelValidation": "match"
         }
       },
       "estimate": {
@@ -145171,14 +144841,14 @@
       "credits": [],
       "creditsListed": [],
       "creditApplied": false,
-      "validation": "time_of_use",
-      "labelValidation": "time_of_use",
+      "validation": "match",
+      "labelValidation": "match",
       "labelMatch": "current",
       "disputed": false,
       "dispute": null,
       "priceCorrection": null,
       "listingAdvertised1000": 11.9,
-      "priceChecked": false,
+      "priceChecked": true,
       "labelAdvertised1000": 11.9,
       "labelFailure": null,
       "inferredTdu": false,
@@ -145189,22 +144859,22 @@
       "enrollUrl": "https://signup.chariotenergy.com//Home/index?ProductCode=RNR24001669&Promo=GqAtunAVIGY=",
       "feesCredits": "",
       "bills": {
-        "500": null,
-        "600": null,
-        "700": null,
-        "800": null,
-        "900": null,
-        "1000": null,
-        "1100": null,
-        "1200": null,
-        "1300": null,
-        "1400": null,
-        "1500": null,
-        "1600": null,
-        "1700": null,
-        "1800": null,
-        "1900": null,
-        "2000": null
+        "500": 66.25,
+        "600": 76.87,
+        "700": 87.48,
+        "800": 98.09,
+        "900": 108.7,
+        "1000": 119.32,
+        "1100": 129.93,
+        "1200": 140.54,
+        "1300": 151.15,
+        "1400": 161.77,
+        "1500": 172.38,
+        "1600": 182.99,
+        "1700": 193.6,
+        "1800": 204.22,
+        "1900": 214.83,
+        "2000": 225.44
       },
       "standard": {
         "schema_version": 1,
@@ -145303,49 +144973,38 @@
           }
         }
       },
-      "deepStatus": "unverified",
-      "deepVerified": false,
-      "deepReasons": [
-        {
-          "code": "time_of_use",
-          "label": "Time-of-use rates (no single rate)",
-          "detail": "The label is time-of-use, so no single energy rate describes the bill."
-        }
-      ],
+      "deepStatus": "verified",
+      "deepVerified": true,
+      "deepReasons": [],
       "deepValidation": {
-        "status": "unverified",
-        "reasons": [
-          {
-            "code": "time_of_use",
-            "detail": "The label is time-of-use, so no single energy rate describes the bill."
-          }
-        ],
+        "status": "verified",
+        "reasons": [],
         "averages": [
           {
             "usageKwh": 500,
             "stated": 13.3,
-            "computedNoCredit": null,
-            "computedWithCredit": null,
-            "diff": null,
-            "pass": null,
+            "computedNoCredit": 13.251,
+            "computedWithCredit": 13.251,
+            "diff": 0.049,
+            "pass": true,
             "usedCredit": false
           },
           {
             "usageKwh": 1000,
             "stated": 11.9,
-            "computedNoCredit": null,
-            "computedWithCredit": null,
-            "diff": null,
-            "pass": null,
+            "computedNoCredit": 11.932,
+            "computedWithCredit": 11.932,
+            "diff": 0.032,
+            "pass": true,
             "usedCredit": false
           },
           {
             "usageKwh": 2000,
             "stated": 11.3,
-            "computedNoCredit": null,
-            "computedWithCredit": null,
-            "diff": null,
-            "pass": null,
+            "computedNoCredit": 11.272,
+            "computedWithCredit": 11.272,
+            "diff": 0.028,
+            "pass": true,
             "usedCredit": false
           }
         ],
@@ -145362,8 +145021,8 @@
         },
         "advertised": {
           "price": 11.9,
-          "implied": null,
-          "labelValidation": "time_of_use"
+          "implied": 11.9316,
+          "labelValidation": "match"
         }
       },
       "estimate": {
@@ -150949,14 +150608,14 @@
       "credits": [],
       "creditsListed": [],
       "creditApplied": false,
-      "validation": "time_of_use",
-      "labelValidation": "time_of_use",
+      "validation": "match",
+      "labelValidation": "match",
       "labelMatch": "current",
       "disputed": false,
       "dispute": null,
       "priceCorrection": null,
       "listingAdvertised1000": 10.4,
-      "priceChecked": false,
+      "priceChecked": true,
       "labelAdvertised1000": 10.4,
       "labelFailure": null,
       "inferredTdu": false,
@@ -150967,22 +150626,22 @@
       "enrollUrl": "https://signup.chariotenergy.com//Home/index?ProductCode=RNR06000900&Promo=GqAtunAVIGY=",
       "feesCredits": "",
       "bills": {
-        "500": null,
-        "600": null,
-        "700": null,
-        "800": null,
-        "900": null,
-        "1000": null,
-        "1100": null,
-        "1200": null,
-        "1300": null,
-        "1400": null,
-        "1500": null,
-        "1600": null,
-        "1700": null,
-        "1800": null,
-        "1900": null,
-        "2000": null
+        "500": 58.73,
+        "600": 67.84,
+        "700": 76.95,
+        "800": 86.06,
+        "900": 95.17,
+        "1000": 104.28,
+        "1100": 113.39,
+        "1200": 122.5,
+        "1300": 131.6,
+        "1400": 140.71,
+        "1500": 149.82,
+        "1600": 158.93,
+        "1700": 168.04,
+        "1800": 177.15,
+        "1900": 186.26,
+        "2000": 195.37
       },
       "standard": {
         "schema_version": 1,
@@ -151081,49 +150740,38 @@
           }
         }
       },
-      "deepStatus": "unverified",
-      "deepVerified": false,
-      "deepReasons": [
-        {
-          "code": "time_of_use",
-          "label": "Time-of-use rates (no single rate)",
-          "detail": "The label is time-of-use, so no single energy rate describes the bill."
-        }
-      ],
+      "deepStatus": "verified",
+      "deepVerified": true,
+      "deepReasons": [],
       "deepValidation": {
-        "status": "unverified",
-        "reasons": [
-          {
-            "code": "time_of_use",
-            "detail": "The label is time-of-use, so no single energy rate describes the bill."
-          }
-        ],
+        "status": "verified",
+        "reasons": [],
         "averages": [
           {
             "usageKwh": 500,
             "stated": 11.7,
-            "computedNoCredit": null,
-            "computedWithCredit": null,
-            "diff": null,
-            "pass": null,
+            "computedNoCredit": 11.747,
+            "computedWithCredit": 11.747,
+            "diff": 0.047,
+            "pass": true,
             "usedCredit": false
           },
           {
             "usageKwh": 1000,
             "stated": 10.4,
-            "computedNoCredit": null,
-            "computedWithCredit": null,
-            "diff": null,
-            "pass": null,
+            "computedNoCredit": 10.428,
+            "computedWithCredit": 10.428,
+            "diff": 0.028,
+            "pass": true,
             "usedCredit": false
           },
           {
             "usageKwh": 2000,
             "stated": 9.8,
-            "computedNoCredit": null,
-            "computedWithCredit": null,
-            "diff": null,
-            "pass": null,
+            "computedNoCredit": 9.768,
+            "computedWithCredit": 9.768,
+            "diff": 0.032,
+            "pass": true,
             "usedCredit": false
           }
         ],
@@ -151140,8 +150788,8 @@
         },
         "advertised": {
           "price": 10.4,
-          "implied": null,
-          "labelValidation": "time_of_use"
+          "implied": 10.427800000000001,
+          "labelValidation": "match"
         }
       },
       "estimate": {
@@ -157372,14 +157020,14 @@
       "credits": [],
       "creditsListed": [],
       "creditApplied": false,
-      "validation": "time_of_use",
-      "labelValidation": "time_of_use",
+      "validation": "match",
+      "labelValidation": "match",
       "labelMatch": "current",
       "disputed": false,
       "dispute": null,
       "priceCorrection": null,
       "listingAdvertised1000": 11.4,
-      "priceChecked": false,
+      "priceChecked": true,
       "labelAdvertised1000": 11.4,
       "labelFailure": null,
       "inferredTdu": false,
@@ -157390,22 +157038,22 @@
       "enrollUrl": "https://amigoenergy.com/lp/ptcsl/?utm_source=powertochoose&utm_medium=referral&utm_campaign=ST",
       "feesCredits": "",
       "bills": {
-        "500": null,
-        "600": null,
-        "700": null,
-        "800": null,
-        "900": null,
-        "1000": null,
-        "1100": null,
-        "1200": null,
-        "1300": null,
-        "1400": null,
-        "1500": null,
-        "1600": null,
-        "1700": null,
-        "1800": null,
-        "1900": null,
-        "2000": null
+        "500": 62.64,
+        "600": 72.82,
+        "700": 83.01,
+        "800": 93.19,
+        "900": 103.37,
+        "1000": 113.56,
+        "1100": 123.74,
+        "1200": 133.92,
+        "1300": 144.1,
+        "1400": 154.29,
+        "1500": 164.47,
+        "1600": 174.65,
+        "1700": 184.84,
+        "1800": 195.02,
+        "1900": 205.2,
+        "2000": 215.39
       },
       "standard": {
         "schema_version": 1,
@@ -157501,49 +157149,38 @@
           }
         }
       },
-      "deepStatus": "unverified",
-      "deepVerified": false,
-      "deepReasons": [
-        {
-          "code": "time_of_use",
-          "label": "Time-of-use rates (no single rate)",
-          "detail": "The label is time-of-use, so no single energy rate describes the bill."
-        }
-      ],
+      "deepStatus": "verified",
+      "deepVerified": true,
+      "deepReasons": [],
       "deepValidation": {
-        "status": "unverified",
-        "reasons": [
-          {
-            "code": "time_of_use",
-            "detail": "The label is time-of-use, so no single energy rate describes the bill."
-          }
-        ],
+        "status": "verified",
+        "reasons": [],
         "averages": [
           {
             "usageKwh": 500,
             "stated": 12.5,
-            "computedNoCredit": 13.716,
-            "computedWithCredit": 13.716,
-            "diff": 1.216,
-            "pass": false,
+            "computedNoCredit": 12.528,
+            "computedWithCredit": 12.528,
+            "diff": 0.028,
+            "pass": true,
             "usedCredit": false
           },
           {
             "usageKwh": 1000,
             "stated": 11.4,
-            "computedNoCredit": 12.544,
-            "computedWithCredit": 12.544,
-            "diff": 1.144,
-            "pass": false,
+            "computedNoCredit": 11.356,
+            "computedWithCredit": 11.356,
+            "diff": 0.044,
+            "pass": true,
             "usedCredit": false
           },
           {
             "usageKwh": 2000,
             "stated": 10.8,
-            "computedNoCredit": 11.957,
-            "computedWithCredit": 11.957,
-            "diff": 1.157,
-            "pass": false,
+            "computedNoCredit": 10.769,
+            "computedWithCredit": 10.769,
+            "diff": 0.031,
+            "pass": true,
             "usedCredit": false
           }
         ],
@@ -157560,8 +157197,8 @@
         },
         "advertised": {
           "price": 11.4,
-          "implied": null,
-          "labelValidation": "time_of_use"
+          "implied": 11.355583333333334,
+          "labelValidation": "match"
         }
       },
       "estimate": {
@@ -159215,14 +158852,14 @@
       "credits": [],
       "creditsListed": [],
       "creditApplied": false,
-      "validation": "time_of_use",
-      "labelValidation": "time_of_use",
+      "validation": "match",
+      "labelValidation": "match",
       "labelMatch": "current",
       "disputed": false,
       "dispute": null,
       "priceCorrection": null,
       "listingAdvertised1000": 14.6,
-      "priceChecked": false,
+      "priceChecked": true,
       "labelAdvertised1000": 14.6,
       "labelFailure": null,
       "inferredTdu": false,
@@ -159233,22 +158870,22 @@
       "enrollUrl": "https://signup.chariotenergy.com//Home/index?ProductCode=RNR36002710&Promo=GqAtunAVIGY=",
       "feesCredits": "",
       "bills": {
-        "500": null,
-        "600": null,
-        "700": null,
-        "800": null,
-        "900": null,
-        "1000": null,
-        "1100": null,
-        "1200": null,
-        "1300": null,
-        "1400": null,
-        "1500": null,
-        "1600": null,
-        "1700": null,
-        "1800": null,
-        "1900": null,
-        "2000": null
+        "500": 81.91,
+        "600": 94.79,
+        "700": 107.67,
+        "800": 120.55,
+        "900": 133.43,
+        "1000": 146.31,
+        "1100": 159.19,
+        "1200": 172.07,
+        "1300": 184.95,
+        "1400": 197.83,
+        "1500": 210.71,
+        "1600": 223.59,
+        "1700": 236.47,
+        "1800": 249.35,
+        "1900": 262.23,
+        "2000": 275.11
       },
       "standard": {
         "schema_version": 1,
@@ -159347,49 +158984,38 @@
           }
         }
       },
-      "deepStatus": "unverified",
-      "deepVerified": false,
-      "deepReasons": [
-        {
-          "code": "time_of_use",
-          "label": "Time-of-use rates (no single rate)",
-          "detail": "The label is time-of-use, so no single energy rate describes the bill."
-        }
-      ],
+      "deepStatus": "verified",
+      "deepVerified": true,
+      "deepReasons": [],
       "deepValidation": {
-        "status": "unverified",
-        "reasons": [
-          {
-            "code": "time_of_use",
-            "detail": "The label is time-of-use, so no single energy rate describes the bill."
-          }
-        ],
+        "status": "verified",
+        "reasons": [],
         "averages": [
           {
             "usageKwh": 500,
             "stated": 16.4,
-            "computedNoCredit": null,
-            "computedWithCredit": null,
-            "diff": null,
-            "pass": null,
+            "computedNoCredit": 16.382,
+            "computedWithCredit": 16.382,
+            "diff": 0.018,
+            "pass": true,
             "usedCredit": false
           },
           {
             "usageKwh": 1000,
             "stated": 14.6,
-            "computedNoCredit": null,
-            "computedWithCredit": null,
-            "diff": null,
-            "pass": null,
+            "computedNoCredit": 14.631,
+            "computedWithCredit": 14.631,
+            "diff": 0.031,
+            "pass": true,
             "usedCredit": false
           },
           {
             "usageKwh": 2000,
             "stated": 13.8,
-            "computedNoCredit": null,
-            "computedWithCredit": null,
-            "diff": null,
-            "pass": null,
+            "computedNoCredit": 13.755,
+            "computedWithCredit": 13.755,
+            "diff": 0.045,
+            "pass": true,
             "usedCredit": false
           }
         ],
@@ -159406,8 +159032,8 @@
         },
         "advertised": {
           "price": 14.6,
-          "implied": null,
-          "labelValidation": "time_of_use"
+          "implied": 14.630999999999998,
+          "labelValidation": "match"
         }
       },
       "estimate": {
@@ -170075,14 +169701,14 @@
       "credits": [],
       "creditsListed": [],
       "creditApplied": false,
-      "validation": "time_of_use",
-      "labelValidation": "time_of_use",
+      "validation": "match",
+      "labelValidation": "match",
       "labelMatch": "current",
       "disputed": false,
       "dispute": null,
       "priceCorrection": null,
       "listingAdvertised1000": 11.2,
-      "priceChecked": false,
+      "priceChecked": true,
       "labelAdvertised1000": 11.2,
       "labelFailure": null,
       "inferredTdu": false,
@@ -170093,22 +169719,22 @@
       "enrollUrl": "https://signup.chariotenergy.com//Home/index?ProductCode=RNR06000902&Promo=GqAtunAVIGY=",
       "feesCredits": "",
       "bills": {
-        "500": null,
-        "600": null,
-        "700": null,
-        "800": null,
-        "900": null,
-        "1000": null,
-        "1100": null,
-        "1200": null,
-        "1300": null,
-        "1400": null,
-        "1500": null,
-        "1600": null,
-        "1700": null,
-        "1800": null,
-        "1900": null,
-        "2000": null
+        "500": 62.38,
+        "600": 72.37,
+        "700": 82.35,
+        "800": 92.34,
+        "900": 102.32,
+        "1000": 112.31,
+        "1100": 122.3,
+        "1200": 132.28,
+        "1300": 142.27,
+        "1400": 152.25,
+        "1500": 162.24,
+        "1600": 172.23,
+        "1700": 182.21,
+        "1800": 192.2,
+        "1900": 202.18,
+        "2000": 212.17
       },
       "standard": {
         "schema_version": 1,
@@ -170207,49 +169833,38 @@
           }
         }
       },
-      "deepStatus": "unverified",
-      "deepVerified": false,
-      "deepReasons": [
-        {
-          "code": "time_of_use",
-          "label": "Time-of-use rates (no single rate)",
-          "detail": "The label is time-of-use, so no single energy rate describes the bill."
-        }
-      ],
+      "deepStatus": "verified",
+      "deepVerified": true,
+      "deepReasons": [],
       "deepValidation": {
-        "status": "unverified",
-        "reasons": [
-          {
-            "code": "time_of_use",
-            "detail": "The label is time-of-use, so no single energy rate describes the bill."
-          }
-        ],
+        "status": "verified",
+        "reasons": [],
         "averages": [
           {
             "usageKwh": 500,
             "stated": 12.5,
-            "computedNoCredit": null,
-            "computedWithCredit": null,
-            "diff": null,
-            "pass": null,
+            "computedNoCredit": 12.476,
+            "computedWithCredit": 12.476,
+            "diff": 0.024,
+            "pass": true,
             "usedCredit": false
           },
           {
             "usageKwh": 1000,
             "stated": 11.2,
-            "computedNoCredit": null,
-            "computedWithCredit": null,
-            "diff": null,
-            "pass": null,
+            "computedNoCredit": 11.231,
+            "computedWithCredit": 11.231,
+            "diff": 0.031,
+            "pass": true,
             "usedCredit": false
           },
           {
             "usageKwh": 2000,
             "stated": 10.6,
-            "computedNoCredit": null,
-            "computedWithCredit": null,
-            "diff": null,
-            "pass": null,
+            "computedNoCredit": 10.609,
+            "computedWithCredit": 10.609,
+            "diff": 0.008,
+            "pass": true,
             "usedCredit": false
           }
         ],
@@ -170266,8 +169881,8 @@
         },
         "advertised": {
           "price": 11.2,
-          "implied": null,
-          "labelValidation": "time_of_use"
+          "implied": 11.231,
+          "labelValidation": "match"
         }
       },
       "estimate": {
@@ -176797,14 +176412,14 @@
       "credits": [],
       "creditsListed": [],
       "creditApplied": false,
-      "validation": "time_of_use",
-      "labelValidation": "time_of_use",
+      "validation": "match",
+      "labelValidation": "match",
       "labelMatch": "current",
       "disputed": false,
       "dispute": null,
       "priceCorrection": null,
       "listingAdvertised1000": 12.4,
-      "priceChecked": false,
+      "priceChecked": true,
       "labelAdvertised1000": 12.4,
       "labelFailure": null,
       "inferredTdu": false,
@@ -176815,22 +176430,22 @@
       "enrollUrl": "https://signup.chariotenergy.com//Home/index?ProductCode=RRT24001662&Promo=GqAtunAVIGY=",
       "feesCredits": "",
       "bills": {
-        "500": null,
-        "600": null,
-        "700": null,
-        "800": null,
-        "900": null,
-        "1000": null,
-        "1100": null,
-        "1200": null,
-        "1300": null,
-        "1400": null,
-        "1500": null,
-        "1600": null,
-        "1700": null,
-        "1800": null,
-        "1900": null,
-        "2000": null
+        "500": 68.36,
+        "600": 79.54,
+        "700": 90.72,
+        "800": 101.91,
+        "900": 113.09,
+        "1000": 124.27,
+        "1100": 135.45,
+        "1200": 146.63,
+        "1300": 157.82,
+        "1400": 169,
+        "1500": 180.18,
+        "1600": 191.36,
+        "1700": 202.54,
+        "1800": 213.73,
+        "1900": 224.91,
+        "2000": 236.09
       },
       "standard": {
         "schema_version": 1,
@@ -176929,49 +176544,38 @@
           }
         }
       },
-      "deepStatus": "unverified",
-      "deepVerified": false,
-      "deepReasons": [
-        {
-          "code": "time_of_use",
-          "label": "Time-of-use rates (no single rate)",
-          "detail": "The label is time-of-use, so no single energy rate describes the bill."
-        }
-      ],
+      "deepStatus": "verified",
+      "deepVerified": true,
+      "deepReasons": [],
       "deepValidation": {
-        "status": "unverified",
-        "reasons": [
-          {
-            "code": "time_of_use",
-            "detail": "The label is time-of-use, so no single energy rate describes the bill."
-          }
-        ],
+        "status": "verified",
+        "reasons": [],
         "averages": [
           {
             "usageKwh": 500,
             "stated": 13.7,
-            "computedNoCredit": null,
-            "computedWithCredit": null,
-            "diff": null,
-            "pass": null,
+            "computedNoCredit": 13.672,
+            "computedWithCredit": 13.672,
+            "diff": 0.028,
+            "pass": true,
             "usedCredit": false
           },
           {
             "usageKwh": 1000,
             "stated": 12.4,
-            "computedNoCredit": null,
-            "computedWithCredit": null,
-            "diff": null,
-            "pass": null,
+            "computedNoCredit": 12.427,
+            "computedWithCredit": 12.427,
+            "diff": 0.027,
+            "pass": true,
             "usedCredit": false
           },
           {
             "usageKwh": 2000,
             "stated": 11.8,
-            "computedNoCredit": null,
-            "computedWithCredit": null,
-            "diff": null,
-            "pass": null,
+            "computedNoCredit": 11.805,
+            "computedWithCredit": 11.805,
+            "diff": 0.004,
+            "pass": true,
             "usedCredit": false
           }
         ],
@@ -176988,8 +176592,8 @@
         },
         "advertised": {
           "price": 12.4,
-          "implied": null,
-          "labelValidation": "time_of_use"
+          "implied": 12.427,
+          "labelValidation": "match"
         }
       },
       "estimate": {
@@ -177077,14 +176681,14 @@
       "credits": [],
       "creditsListed": [],
       "creditApplied": false,
-      "validation": "time_of_use",
-      "labelValidation": "time_of_use",
+      "validation": "match",
+      "labelValidation": "match",
       "labelMatch": "current",
       "disputed": false,
       "dispute": null,
       "priceCorrection": null,
       "listingAdvertised1000": 15.1,
-      "priceChecked": false,
+      "priceChecked": true,
       "labelAdvertised1000": 15.1,
       "labelFailure": null,
       "inferredTdu": false,
@@ -177095,22 +176699,22 @@
       "enrollUrl": "https://www.championenergyservices.com/Residential/Sign-Up?promo=powertochoose",
       "feesCredits": "",
       "bills": {
-        "500": null,
-        "600": null,
-        "700": null,
-        "800": null,
-        "900": null,
-        "1000": null,
-        "1100": null,
-        "1200": null,
-        "1300": null,
-        "1400": null,
-        "1500": null,
-        "1600": null,
-        "1700": null,
-        "1800": null,
-        "1900": null,
-        "2000": null
+        "500": 77.96,
+        "600": 92.57,
+        "700": 107.18,
+        "800": 121.79,
+        "900": 136.4,
+        "1000": 151.01,
+        "1100": 165.62,
+        "1200": 180.23,
+        "1300": 194.84,
+        "1400": 209.46,
+        "1500": 224.07,
+        "1600": 238.68,
+        "1700": 253.29,
+        "1800": 267.9,
+        "1900": 282.51,
+        "2000": 297.12
       },
       "standard": {
         "schema_version": 1,
@@ -177209,49 +176813,38 @@
           }
         }
       },
-      "deepStatus": "unverified",
-      "deepVerified": false,
-      "deepReasons": [
-        {
-          "code": "time_of_use",
-          "label": "Time-of-use rates (no single rate)",
-          "detail": "The label is time-of-use, so no single energy rate describes the bill."
-        }
-      ],
+      "deepStatus": "verified",
+      "deepVerified": true,
+      "deepReasons": [],
       "deepValidation": {
-        "status": "unverified",
-        "reasons": [
-          {
-            "code": "time_of_use",
-            "detail": "The label is time-of-use, so no single energy rate describes the bill."
-          }
-        ],
+        "status": "verified",
+        "reasons": [],
         "averages": [
           {
             "usageKwh": 500,
             "stated": 15.6,
-            "computedNoCredit": null,
-            "computedWithCredit": null,
-            "diff": null,
-            "pass": null,
+            "computedNoCredit": 15.591,
+            "computedWithCredit": 15.591,
+            "diff": 0.009,
+            "pass": true,
             "usedCredit": false
           },
           {
             "usageKwh": 1000,
             "stated": 15.1,
-            "computedNoCredit": null,
-            "computedWithCredit": null,
-            "diff": null,
-            "pass": null,
+            "computedNoCredit": 15.101,
+            "computedWithCredit": 15.101,
+            "diff": 0.001,
+            "pass": true,
             "usedCredit": false
           },
           {
             "usageKwh": 2000,
             "stated": 14.9,
-            "computedNoCredit": null,
-            "computedWithCredit": null,
-            "diff": null,
-            "pass": null,
+            "computedNoCredit": 14.856,
+            "computedWithCredit": 14.856,
+            "diff": 0.044,
+            "pass": true,
             "usedCredit": false
           }
         ],
@@ -177268,8 +176861,8 @@
         },
         "advertised": {
           "price": 15.1,
-          "implied": null,
-          "labelValidation": "time_of_use"
+          "implied": 15.101099999999999,
+          "labelValidation": "match"
         }
       },
       "estimate": {
@@ -180779,14 +180372,14 @@
       "credits": [],
       "creditsListed": [],
       "creditApplied": false,
-      "validation": "time_of_use",
-      "labelValidation": "time_of_use",
+      "validation": "match",
+      "labelValidation": "match",
       "labelMatch": "current",
       "disputed": false,
       "dispute": null,
       "priceCorrection": null,
       "listingAdvertised1000": 13.1,
-      "priceChecked": false,
+      "priceChecked": true,
       "labelAdvertised1000": 13.1,
       "labelFailure": null,
       "inferredTdu": false,
@@ -180797,22 +180390,22 @@
       "enrollUrl": "https://signup.chariotenergy.com//Home/index?ProductCode=RNR06000901&Promo=GqAtunAVIGY=",
       "feesCredits": "",
       "bills": {
-        "500": null,
-        "600": null,
-        "700": null,
-        "800": null,
-        "900": null,
-        "1000": null,
-        "1100": null,
-        "1200": null,
-        "1300": null,
-        "1400": null,
-        "1500": null,
-        "1600": null,
-        "1700": null,
-        "1800": null,
-        "1900": null,
-        "2000": null
+        "500": 74.4,
+        "600": 85.78,
+        "700": 97.16,
+        "800": 108.54,
+        "900": 119.92,
+        "1000": 131.29,
+        "1100": 142.67,
+        "1200": 154.05,
+        "1300": 165.43,
+        "1400": 176.81,
+        "1500": 188.19,
+        "1600": 199.57,
+        "1700": 210.94,
+        "1800": 222.32,
+        "1900": 233.7,
+        "2000": 245.08
       },
       "standard": {
         "schema_version": 1,
@@ -180911,49 +180504,38 @@
           }
         }
       },
-      "deepStatus": "unverified",
-      "deepVerified": false,
-      "deepReasons": [
-        {
-          "code": "time_of_use",
-          "label": "Time-of-use rates (no single rate)",
-          "detail": "The label is time-of-use, so no single energy rate describes the bill."
-        }
-      ],
+      "deepStatus": "verified",
+      "deepVerified": true,
+      "deepReasons": [],
       "deepValidation": {
-        "status": "unverified",
-        "reasons": [
-          {
-            "code": "time_of_use",
-            "detail": "The label is time-of-use, so no single energy rate describes the bill."
-          }
-        ],
+        "status": "verified",
+        "reasons": [],
         "averages": [
           {
             "usageKwh": 500,
             "stated": 14.9,
-            "computedNoCredit": null,
-            "computedWithCredit": null,
-            "diff": null,
-            "pass": null,
+            "computedNoCredit": 14.88,
+            "computedWithCredit": 14.88,
+            "diff": 0.02,
+            "pass": true,
             "usedCredit": false
           },
           {
             "usageKwh": 1000,
             "stated": 13.1,
-            "computedNoCredit": null,
-            "computedWithCredit": null,
-            "diff": null,
-            "pass": null,
+            "computedNoCredit": 13.13,
+            "computedWithCredit": 13.13,
+            "diff": 0.03,
+            "pass": true,
             "usedCredit": false
           },
           {
             "usageKwh": 2000,
             "stated": 12.3,
-            "computedNoCredit": null,
-            "computedWithCredit": null,
-            "diff": null,
-            "pass": null,
+            "computedNoCredit": 12.254,
+            "computedWithCredit": 12.254,
+            "diff": 0.046,
+            "pass": true,
             "usedCredit": false
           }
         ],
@@ -180970,8 +180552,8 @@
         },
         "advertised": {
           "price": 13.1,
-          "implied": null,
-          "labelValidation": "time_of_use"
+          "implied": 13.129499999999998,
+          "labelValidation": "match"
         }
       },
       "estimate": {
@@ -181892,14 +181474,14 @@
       "credits": [],
       "creditsListed": [],
       "creditApplied": false,
-      "validation": "time_of_use",
-      "labelValidation": "time_of_use",
+      "validation": "match",
+      "labelValidation": "match",
       "labelMatch": "current",
       "disputed": false,
       "dispute": null,
       "priceCorrection": null,
       "listingAdvertised1000": 13.5,
-      "priceChecked": false,
+      "priceChecked": true,
       "labelAdvertised1000": 13.5,
       "labelFailure": null,
       "inferredTdu": false,
@@ -181910,22 +181492,22 @@
       "enrollUrl": "https://www.championenergyservices.com/Residential/Sign-Up?promo=powertochoose",
       "feesCredits": "",
       "bills": {
-        "500": null,
-        "600": null,
-        "700": null,
-        "800": null,
-        "900": null,
-        "1000": null,
-        "1100": null,
-        "1200": null,
-        "1300": null,
-        "1400": null,
-        "1500": null,
-        "1600": null,
-        "1700": null,
-        "1800": null,
-        "1900": null,
-        "2000": null
+        "500": 69.14,
+        "600": 82.32,
+        "700": 95.5,
+        "800": 108.68,
+        "900": 121.86,
+        "1000": 135.04,
+        "1100": 148.22,
+        "1200": 161.4,
+        "1300": 174.58,
+        "1400": 187.76,
+        "1500": 200.94,
+        "1600": 214.12,
+        "1700": 227.3,
+        "1800": 240.48,
+        "1900": 253.66,
+        "2000": 266.84
       },
       "standard": {
         "schema_version": 1,
@@ -182024,49 +181606,38 @@
           }
         }
       },
-      "deepStatus": "unverified",
-      "deepVerified": false,
-      "deepReasons": [
-        {
-          "code": "time_of_use",
-          "label": "Time-of-use rates (no single rate)",
-          "detail": "The label is time-of-use, so no single energy rate describes the bill."
-        }
-      ],
+      "deepStatus": "verified",
+      "deepVerified": true,
+      "deepReasons": [],
       "deepValidation": {
-        "status": "unverified",
-        "reasons": [
-          {
-            "code": "time_of_use",
-            "detail": "The label is time-of-use, so no single energy rate describes the bill."
-          }
-        ],
+        "status": "verified",
+        "reasons": [],
         "averages": [
           {
             "usageKwh": 500,
             "stated": 13.8,
-            "computedNoCredit": null,
-            "computedWithCredit": null,
-            "diff": null,
-            "pass": null,
+            "computedNoCredit": 13.828,
+            "computedWithCredit": 13.828,
+            "diff": 0.028,
+            "pass": true,
             "usedCredit": false
           },
           {
             "usageKwh": 1000,
             "stated": 13.5,
-            "computedNoCredit": null,
-            "computedWithCredit": null,
-            "diff": null,
-            "pass": null,
+            "computedNoCredit": 13.504,
+            "computedWithCredit": 13.504,
+            "diff": 0.004,
+            "pass": true,
             "usedCredit": false
           },
           {
             "usageKwh": 2000,
             "stated": 13.3,
-            "computedNoCredit": null,
-            "computedWithCredit": null,
-            "diff": null,
-            "pass": null,
+            "computedNoCredit": 13.342,
+            "computedWithCredit": 13.342,
+            "diff": 0.042,
+            "pass": true,
             "usedCredit": false
           }
         ],
@@ -182083,8 +181654,8 @@
         },
         "advertised": {
           "price": 13.5,
-          "implied": null,
-          "labelValidation": "time_of_use"
+          "implied": 13.5038,
+          "labelValidation": "match"
         }
       },
       "estimate": {
@@ -186622,14 +186193,14 @@
       "credits": [],
       "creditsListed": [],
       "creditApplied": false,
-      "validation": "time_of_use",
-      "labelValidation": "time_of_use",
+      "validation": "match",
+      "labelValidation": "match",
       "labelMatch": "current",
       "disputed": false,
       "dispute": null,
       "priceCorrection": null,
       "listingAdvertised1000": 9.6,
-      "priceChecked": false,
+      "priceChecked": true,
       "labelAdvertised1000": 9.6,
       "labelFailure": null,
       "inferredTdu": false,
@@ -186640,22 +186211,22 @@
       "enrollUrl": "https://amigoenergy.com/lp/ptcsl/?utm_source=powertochoose&utm_medium=referral&utm_campaign=ST",
       "feesCredits": "",
       "bills": {
-        "500": null,
-        "600": null,
-        "700": null,
-        "800": null,
-        "900": null,
-        "1000": null,
-        "1100": null,
-        "1200": null,
-        "1300": null,
-        "1400": null,
-        "1500": null,
-        "1600": null,
-        "1700": null,
-        "1800": null,
-        "1900": null,
-        "2000": null
+        "500": 51.7,
+        "600": 60.55,
+        "700": 69.41,
+        "800": 78.27,
+        "900": 87.13,
+        "1000": 95.99,
+        "1100": 104.84,
+        "1200": 113.7,
+        "1300": 122.56,
+        "1400": 131.42,
+        "1500": 140.28,
+        "1600": 149.14,
+        "1700": 157.99,
+        "1800": 166.85,
+        "1900": 175.71,
+        "2000": 184.57
       },
       "standard": {
         "schema_version": 1,
@@ -186751,49 +186322,38 @@
           }
         }
       },
-      "deepStatus": "unverified",
-      "deepVerified": false,
-      "deepReasons": [
-        {
-          "code": "time_of_use",
-          "label": "Time-of-use rates (no single rate)",
-          "detail": "The label is time-of-use, so no single energy rate describes the bill."
-        }
-      ],
+      "deepStatus": "verified",
+      "deepVerified": true,
+      "deepReasons": [],
       "deepValidation": {
-        "status": "unverified",
-        "reasons": [
-          {
-            "code": "time_of_use",
-            "detail": "The label is time-of-use, so no single energy rate describes the bill."
-          }
-        ],
+        "status": "verified",
+        "reasons": [],
         "averages": [
           {
             "usageKwh": 500,
             "stated": 10.3,
-            "computedNoCredit": 11.956,
-            "computedWithCredit": 11.956,
-            "diff": 1.656,
-            "pass": false,
+            "computedNoCredit": 10.339,
+            "computedWithCredit": 10.339,
+            "diff": 0.039,
+            "pass": true,
             "usedCredit": false
           },
           {
             "usageKwh": 1000,
             "stated": 9.6,
-            "computedNoCredit": 11.216,
-            "computedWithCredit": 11.216,
-            "diff": 1.616,
-            "pass": false,
+            "computedNoCredit": 9.599,
+            "computedWithCredit": 9.599,
+            "diff": 0.001,
+            "pass": true,
             "usedCredit": false
           },
           {
             "usageKwh": 2000,
             "stated": 9.2,
-            "computedNoCredit": 10.845,
-            "computedWithCredit": 10.845,
-            "diff": 1.645,
-            "pass": false,
+            "computedNoCredit": 9.228,
+            "computedWithCredit": 9.228,
+            "diff": 0.028,
+            "pass": true,
             "usedCredit": false
           }
         ],
@@ -186810,8 +186370,8 @@
         },
         "advertised": {
           "price": 9.6,
-          "implied": null,
-          "labelValidation": "time_of_use"
+          "implied": 9.598683333333334,
+          "labelValidation": "match"
         }
       },
       "estimate": {
@@ -186899,14 +186459,14 @@
       "credits": [],
       "creditsListed": [],
       "creditApplied": false,
-      "validation": "time_of_use",
-      "labelValidation": "time_of_use",
+      "validation": "match",
+      "labelValidation": "match",
       "labelMatch": "current",
       "disputed": false,
       "dispute": null,
       "priceCorrection": null,
       "listingAdvertised1000": 10.4,
-      "priceChecked": false,
+      "priceChecked": true,
       "labelAdvertised1000": 10.4,
       "labelFailure": null,
       "inferredTdu": false,
@@ -186917,22 +186477,22 @@
       "enrollUrl": "https://signup.chariotenergy.com//Home/index?ProductCode=RNR06000899&Promo=GqAtunAVIGY=",
       "feesCredits": "",
       "bills": {
-        "500": null,
-        "600": null,
-        "700": null,
-        "800": null,
-        "900": null,
-        "1000": null,
-        "1100": null,
-        "1200": null,
-        "1300": null,
-        "1400": null,
-        "1500": null,
-        "1600": null,
-        "1700": null,
-        "1800": null,
-        "1900": null,
-        "2000": null
+        "500": 58.75,
+        "600": 67.86,
+        "700": 76.97,
+        "800": 86.08,
+        "900": 95.19,
+        "1000": 104.3,
+        "1100": 113.41,
+        "1200": 122.52,
+        "1300": 131.63,
+        "1400": 140.75,
+        "1500": 149.86,
+        "1600": 158.97,
+        "1700": 168.08,
+        "1800": 177.19,
+        "1900": 186.3,
+        "2000": 195.41
       },
       "standard": {
         "schema_version": 1,
@@ -187031,49 +186591,38 @@
           }
         }
       },
-      "deepStatus": "unverified",
-      "deepVerified": false,
-      "deepReasons": [
-        {
-          "code": "time_of_use",
-          "label": "Time-of-use rates (no single rate)",
-          "detail": "The label is time-of-use, so no single energy rate describes the bill."
-        }
-      ],
+      "deepStatus": "verified",
+      "deepVerified": true,
+      "deepReasons": [],
       "deepValidation": {
-        "status": "unverified",
-        "reasons": [
-          {
-            "code": "time_of_use",
-            "detail": "The label is time-of-use, so no single energy rate describes the bill."
-          }
-        ],
+        "status": "verified",
+        "reasons": [],
         "averages": [
           {
             "usageKwh": 500,
             "stated": 11.7,
-            "computedNoCredit": null,
-            "computedWithCredit": null,
-            "diff": null,
-            "pass": null,
+            "computedNoCredit": 11.749,
+            "computedWithCredit": 11.749,
+            "diff": 0.049,
+            "pass": true,
             "usedCredit": false
           },
           {
             "usageKwh": 1000,
             "stated": 10.4,
-            "computedNoCredit": null,
-            "computedWithCredit": null,
-            "diff": null,
-            "pass": null,
+            "computedNoCredit": 10.43,
+            "computedWithCredit": 10.43,
+            "diff": 0.03,
+            "pass": true,
             "usedCredit": false
           },
           {
             "usageKwh": 2000,
             "stated": 9.8,
-            "computedNoCredit": null,
-            "computedWithCredit": null,
-            "diff": null,
-            "pass": null,
+            "computedNoCredit": 9.771,
+            "computedWithCredit": 9.771,
+            "diff": 0.029,
+            "pass": true,
             "usedCredit": false
           }
         ],
@@ -187090,8 +186639,8 @@
         },
         "advertised": {
           "price": 10.4,
-          "implied": null,
-          "labelValidation": "time_of_use"
+          "implied": 10.4301,
+          "labelValidation": "match"
         }
       },
       "estimate": {
@@ -195925,14 +195474,14 @@
       "credits": [],
       "creditsListed": [],
       "creditApplied": false,
-      "validation": "time_of_use",
-      "labelValidation": "time_of_use",
+      "validation": "match",
+      "labelValidation": "match",
       "labelMatch": "current",
       "disputed": false,
       "dispute": null,
       "priceCorrection": null,
       "listingAdvertised1000": 10.2,
-      "priceChecked": false,
+      "priceChecked": true,
       "labelAdvertised1000": 10.2,
       "labelFailure": null,
       "inferredTdu": false,
@@ -195943,22 +195492,22 @@
       "enrollUrl": "https://justenergy.com/affiliatepartner/ptcsl/?utm_source=powertochoose&utm_medium=referral&utm_campaign=ST",
       "feesCredits": "",
       "bills": {
-        "500": null,
-        "600": null,
-        "700": null,
-        "800": null,
-        "900": null,
-        "1000": null,
-        "1100": null,
-        "1200": null,
-        "1300": null,
-        "1400": null,
-        "1500": null,
-        "1600": null,
-        "1700": null,
-        "1800": null,
-        "1900": null,
-        "2000": null
+        "500": 55.61,
+        "600": 64.91,
+        "700": 74.22,
+        "800": 83.53,
+        "900": 92.84,
+        "1000": 102.15,
+        "1100": 111.45,
+        "1200": 120.76,
+        "1300": 130.07,
+        "1400": 139.38,
+        "1500": 148.69,
+        "1600": 158,
+        "1700": 167.3,
+        "1800": 176.61,
+        "1900": 185.92,
+        "2000": 195.23
       },
       "standard": {
         "schema_version": 1,
@@ -196056,49 +195605,38 @@
           }
         }
       },
-      "deepStatus": "unverified",
-      "deepVerified": false,
-      "deepReasons": [
-        {
-          "code": "time_of_use",
-          "label": "Time-of-use rates (no single rate)",
-          "detail": "The label is time-of-use, so no single energy rate describes the bill."
-        }
-      ],
+      "deepStatus": "verified",
+      "deepVerified": true,
+      "deepReasons": [],
       "deepValidation": {
-        "status": "unverified",
-        "reasons": [
-          {
-            "code": "time_of_use",
-            "detail": "The label is time-of-use, so no single energy rate describes the bill."
-          }
-        ],
+        "status": "verified",
+        "reasons": [],
         "averages": [
           {
             "usageKwh": 500,
             "stated": 11.1,
-            "computedNoCredit": 12.474,
-            "computedWithCredit": 12.474,
-            "diff": 1.374,
-            "pass": false,
+            "computedNoCredit": 11.121,
+            "computedWithCredit": 11.121,
+            "diff": 0.021,
+            "pass": true,
             "usedCredit": false
           },
           {
             "usageKwh": 1000,
             "stated": 10.2,
-            "computedNoCredit": 11.568,
-            "computedWithCredit": 11.568,
-            "diff": 1.368,
-            "pass": false,
+            "computedNoCredit": 10.215,
+            "computedWithCredit": 10.215,
+            "diff": 0.015,
+            "pass": true,
             "usedCredit": false
           },
           {
             "usageKwh": 2000,
             "stated": 9.8,
-            "computedNoCredit": 11.114,
-            "computedWithCredit": 11.114,
-            "diff": 1.314,
-            "pass": false,
+            "computedNoCredit": 9.761,
+            "computedWithCredit": 9.761,
+            "diff": 0.039,
+            "pass": true,
             "usedCredit": false
           }
         ],
@@ -196115,8 +195653,8 @@
         },
         "advertised": {
           "price": 10.2,
-          "implied": null,
-          "labelValidation": "time_of_use"
+          "implied": 10.214683333333333,
+          "labelValidation": "match"
         }
       },
       "estimate": {
@@ -196739,14 +196277,14 @@
       "credits": [],
       "creditsListed": [],
       "creditApplied": false,
-      "validation": "time_of_use",
-      "labelValidation": "time_of_use",
+      "validation": "match",
+      "labelValidation": "match",
       "labelMatch": "current",
       "disputed": false,
       "dispute": null,
       "priceCorrection": null,
       "listingAdvertised1000": 13.3,
-      "priceChecked": false,
+      "priceChecked": true,
       "labelAdvertised1000": 13.3,
       "labelFailure": null,
       "inferredTdu": false,
@@ -196757,22 +196295,22 @@
       "enrollUrl": "https://signup.chariotenergy.com//Home/index?ProductCode=RNR36002717&Promo=GqAtunAVIGY=",
       "feesCredits": "",
       "bills": {
-        "500": null,
-        "600": null,
-        "700": null,
-        "800": null,
-        "900": null,
-        "1000": null,
-        "1100": null,
-        "1200": null,
-        "1300": null,
-        "1400": null,
-        "1500": null,
-        "1600": null,
-        "1700": null,
-        "1800": null,
-        "1900": null,
-        "2000": null
+        "500": 74.08,
+        "600": 85.92,
+        "700": 97.77,
+        "800": 109.61,
+        "900": 121.46,
+        "1000": 133.31,
+        "1100": 145.15,
+        "1200": 157,
+        "1300": 168.84,
+        "1400": 180.69,
+        "1500": 192.53,
+        "1600": 204.38,
+        "1700": 216.23,
+        "1800": 228.07,
+        "1900": 239.92,
+        "2000": 251.76
       },
       "standard": {
         "schema_version": 1,
@@ -196871,49 +196409,38 @@
           }
         }
       },
-      "deepStatus": "unverified",
-      "deepVerified": false,
-      "deepReasons": [
-        {
-          "code": "time_of_use",
-          "label": "Time-of-use rates (no single rate)",
-          "detail": "The label is time-of-use, so no single energy rate describes the bill."
-        }
-      ],
+      "deepStatus": "verified",
+      "deepVerified": true,
+      "deepReasons": [],
       "deepValidation": {
-        "status": "unverified",
-        "reasons": [
-          {
-            "code": "time_of_use",
-            "detail": "The label is time-of-use, so no single energy rate describes the bill."
-          }
-        ],
+        "status": "verified",
+        "reasons": [],
         "averages": [
           {
             "usageKwh": 500,
             "stated": 14.8,
-            "computedNoCredit": null,
-            "computedWithCredit": null,
-            "diff": null,
-            "pass": null,
+            "computedNoCredit": 14.816,
+            "computedWithCredit": 14.816,
+            "diff": 0.016,
+            "pass": true,
             "usedCredit": false
           },
           {
             "usageKwh": 1000,
             "stated": 13.3,
-            "computedNoCredit": null,
-            "computedWithCredit": null,
-            "diff": null,
-            "pass": null,
+            "computedNoCredit": 13.331,
+            "computedWithCredit": 13.331,
+            "diff": 0.031,
+            "pass": true,
             "usedCredit": false
           },
           {
             "usageKwh": 2000,
             "stated": 12.6,
-            "computedNoCredit": null,
-            "computedWithCredit": null,
-            "diff": null,
-            "pass": null,
+            "computedNoCredit": 12.588,
+            "computedWithCredit": 12.588,
+            "diff": 0.012,
+            "pass": true,
             "usedCredit": false
           }
         ],
@@ -196930,8 +196457,8 @@
         },
         "advertised": {
           "price": 13.3,
-          "implied": null,
-          "labelValidation": "time_of_use"
+          "implied": 13.3306,
+          "labelValidation": "match"
         }
       },
       "estimate": {
@@ -198608,14 +198135,14 @@
       "credits": [],
       "creditsListed": [],
       "creditApplied": false,
-      "validation": "time_of_use",
-      "labelValidation": "time_of_use",
+      "validation": "match",
+      "labelValidation": "match",
       "labelMatch": "current",
       "disputed": false,
       "dispute": null,
       "priceCorrection": null,
       "listingAdvertised1000": 14.3,
-      "priceChecked": false,
+      "priceChecked": true,
       "labelAdvertised1000": 14.3,
       "labelFailure": null,
       "inferredTdu": false,
@@ -198626,22 +198153,22 @@
       "enrollUrl": "https://signup.chariotenergy.com//Home/index?ProductCode=RNR24001664&Promo=GqAtunAVIGY=",
       "feesCredits": "",
       "bills": {
-        "500": null,
-        "600": null,
-        "700": null,
-        "800": null,
-        "900": null,
-        "1000": null,
-        "1100": null,
-        "1200": null,
-        "1300": null,
-        "1400": null,
-        "1500": null,
-        "1600": null,
-        "1700": null,
-        "1800": null,
-        "1900": null,
-        "2000": null
+        "500": 80.41,
+        "600": 93,
+        "700": 105.58,
+        "800": 118.16,
+        "900": 130.74,
+        "1000": 143.32,
+        "1100": 155.9,
+        "1200": 168.48,
+        "1300": 181.06,
+        "1400": 193.64,
+        "1500": 206.23,
+        "1600": 218.81,
+        "1700": 231.39,
+        "1800": 243.97,
+        "1900": 256.55,
+        "2000": 269.13
       },
       "standard": {
         "schema_version": 1,
@@ -198740,49 +198267,38 @@
           }
         }
       },
-      "deepStatus": "unverified",
-      "deepVerified": false,
-      "deepReasons": [
-        {
-          "code": "time_of_use",
-          "label": "Time-of-use rates (no single rate)",
-          "detail": "The label is time-of-use, so no single energy rate describes the bill."
-        }
-      ],
+      "deepStatus": "verified",
+      "deepVerified": true,
+      "deepReasons": [],
       "deepValidation": {
-        "status": "unverified",
-        "reasons": [
-          {
-            "code": "time_of_use",
-            "detail": "The label is time-of-use, so no single energy rate describes the bill."
-          }
-        ],
+        "status": "verified",
+        "reasons": [],
         "averages": [
           {
             "usageKwh": 500,
             "stated": 16.1,
-            "computedNoCredit": null,
-            "computedWithCredit": null,
-            "diff": null,
-            "pass": null,
+            "computedNoCredit": 16.083,
+            "computedWithCredit": 16.083,
+            "diff": 0.017,
+            "pass": true,
             "usedCredit": false
           },
           {
             "usageKwh": 1000,
             "stated": 14.3,
-            "computedNoCredit": null,
-            "computedWithCredit": null,
-            "diff": null,
-            "pass": null,
+            "computedNoCredit": 14.332,
+            "computedWithCredit": 14.332,
+            "diff": 0.032,
+            "pass": true,
             "usedCredit": false
           },
           {
             "usageKwh": 2000,
             "stated": 13.5,
-            "computedNoCredit": null,
-            "computedWithCredit": null,
-            "diff": null,
-            "pass": null,
+            "computedNoCredit": 13.456,
+            "computedWithCredit": 13.456,
+            "diff": 0.044,
+            "pass": true,
             "usedCredit": false
           }
         ],
@@ -198799,8 +198315,8 @@
         },
         "advertised": {
           "price": 14.3,
-          "implied": null,
-          "labelValidation": "time_of_use"
+          "implied": 14.331999999999999,
+          "labelValidation": "match"
         }
       },
       "estimate": {
@@ -216348,14 +215864,14 @@
       "credits": [],
       "creditsListed": [],
       "creditApplied": false,
-      "validation": "time_of_use",
-      "labelValidation": "time_of_use",
+      "validation": "match",
+      "labelValidation": "match",
       "labelMatch": "current",
       "disputed": false,
       "dispute": null,
       "priceCorrection": null,
       "listingAdvertised1000": 11.2,
-      "priceChecked": false,
+      "priceChecked": true,
       "labelAdvertised1000": 11.2,
       "labelFailure": null,
       "inferredTdu": false,
@@ -216366,22 +215882,22 @@
       "enrollUrl": "https://signup.chariotenergy.com//Home/index?ProductCode=RNR12002710&Promo=GqAtunAVIGY=",
       "feesCredits": "",
       "bills": {
-        "500": null,
-        "600": null,
-        "700": null,
-        "800": null,
-        "900": null,
-        "1000": null,
-        "1100": null,
-        "1200": null,
-        "1300": null,
-        "1400": null,
-        "1500": null,
-        "1600": null,
-        "1700": null,
-        "1800": null,
-        "1900": null,
-        "2000": null
+        "500": 62.74,
+        "600": 72.65,
+        "700": 82.56,
+        "800": 92.47,
+        "900": 102.39,
+        "1000": 112.3,
+        "1100": 122.21,
+        "1200": 132.12,
+        "1300": 142.03,
+        "1400": 151.94,
+        "1500": 161.85,
+        "1600": 171.76,
+        "1700": 181.67,
+        "1800": 191.58,
+        "1900": 201.49,
+        "2000": 211.4
       },
       "standard": {
         "schema_version": 1,
@@ -216480,49 +215996,38 @@
           }
         }
       },
-      "deepStatus": "unverified",
-      "deepVerified": false,
-      "deepReasons": [
-        {
-          "code": "time_of_use",
-          "label": "Time-of-use rates (no single rate)",
-          "detail": "The label is time-of-use, so no single energy rate describes the bill."
-        }
-      ],
+      "deepStatus": "verified",
+      "deepVerified": true,
+      "deepReasons": [],
       "deepValidation": {
-        "status": "unverified",
-        "reasons": [
-          {
-            "code": "time_of_use",
-            "detail": "The label is time-of-use, so no single energy rate describes the bill."
-          }
-        ],
+        "status": "verified",
+        "reasons": [],
         "averages": [
           {
             "usageKwh": 500,
             "stated": 12.5,
-            "computedNoCredit": null,
-            "computedWithCredit": null,
-            "diff": null,
-            "pass": null,
+            "computedNoCredit": 12.549,
+            "computedWithCredit": 12.549,
+            "diff": 0.049,
+            "pass": true,
             "usedCredit": false
           },
           {
             "usageKwh": 1000,
             "stated": 11.2,
-            "computedNoCredit": null,
-            "computedWithCredit": null,
-            "diff": null,
-            "pass": null,
+            "computedNoCredit": 11.23,
+            "computedWithCredit": 11.23,
+            "diff": 0.03,
+            "pass": true,
             "usedCredit": false
           },
           {
             "usageKwh": 2000,
             "stated": 10.6,
-            "computedNoCredit": null,
-            "computedWithCredit": null,
-            "diff": null,
-            "pass": null,
+            "computedNoCredit": 10.57,
+            "computedWithCredit": 10.57,
+            "diff": 0.03,
+            "pass": true,
             "usedCredit": false
           }
         ],
@@ -216539,8 +216044,8 @@
         },
         "advertised": {
           "price": 11.2,
-          "implied": null,
-          "labelValidation": "time_of_use"
+          "implied": 11.229599999999998,
+          "labelValidation": "match"
         }
       },
       "estimate": {
@@ -229348,14 +228853,14 @@
       "credits": [],
       "creditsListed": [],
       "creditApplied": false,
-      "validation": "time_of_use",
-      "labelValidation": "time_of_use",
+      "validation": "match",
+      "labelValidation": "match",
       "labelMatch": "current",
       "disputed": false,
       "dispute": null,
       "priceCorrection": null,
       "listingAdvertised1000": 13.5,
-      "priceChecked": false,
+      "priceChecked": true,
       "labelAdvertised1000": 13.5,
       "labelFailure": null,
       "inferredTdu": false,
@@ -229366,22 +228871,22 @@
       "enrollUrl": "https://www.championenergyservices.com/Residential/Sign-Up?promo=powertochoose",
       "feesCredits": "",
       "bills": {
-        "500": null,
-        "600": null,
-        "700": null,
-        "800": null,
-        "900": null,
-        "1000": null,
-        "1100": null,
-        "1200": null,
-        "1300": null,
-        "1400": null,
-        "1500": null,
-        "1600": null,
-        "1700": null,
-        "1800": null,
-        "1900": null,
-        "2000": null
+        "500": 68.59,
+        "600": 81.81,
+        "700": 95.03,
+        "800": 108.24,
+        "900": 121.46,
+        "1000": 134.68,
+        "1100": 147.9,
+        "1200": 161.12,
+        "1300": 174.33,
+        "1400": 187.55,
+        "1500": 200.77,
+        "1600": 213.99,
+        "1700": 227.21,
+        "1800": 240.42,
+        "1900": 253.64,
+        "2000": 266.86
       },
       "standard": {
         "schema_version": 1,
@@ -229480,49 +228985,38 @@
           }
         }
       },
-      "deepStatus": "unverified",
-      "deepVerified": false,
-      "deepReasons": [
-        {
-          "code": "time_of_use",
-          "label": "Time-of-use rates (no single rate)",
-          "detail": "The label is time-of-use, so no single energy rate describes the bill."
-        }
-      ],
+      "deepStatus": "verified",
+      "deepVerified": true,
+      "deepReasons": [],
       "deepValidation": {
-        "status": "unverified",
-        "reasons": [
-          {
-            "code": "time_of_use",
-            "detail": "The label is time-of-use, so no single energy rate describes the bill."
-          }
-        ],
+        "status": "verified",
+        "reasons": [],
         "averages": [
           {
             "usageKwh": 500,
             "stated": 13.7,
-            "computedNoCredit": null,
-            "computedWithCredit": null,
-            "diff": null,
-            "pass": null,
+            "computedNoCredit": 13.718,
+            "computedWithCredit": 13.718,
+            "diff": 0.018,
+            "pass": true,
             "usedCredit": false
           },
           {
             "usageKwh": 1000,
             "stated": 13.5,
-            "computedNoCredit": null,
-            "computedWithCredit": null,
-            "diff": null,
-            "pass": null,
+            "computedNoCredit": 13.468,
+            "computedWithCredit": 13.468,
+            "diff": 0.032,
+            "pass": true,
             "usedCredit": false
           },
           {
             "usageKwh": 2000,
             "stated": 13.3,
-            "computedNoCredit": null,
-            "computedWithCredit": null,
-            "diff": null,
-            "pass": null,
+            "computedNoCredit": 13.343,
+            "computedWithCredit": 13.343,
+            "diff": 0.043,
+            "pass": true,
             "usedCredit": false
           }
         ],
@@ -229539,8 +229033,8 @@
         },
         "advertised": {
           "price": 13.5,
-          "implied": null,
-          "labelValidation": "time_of_use"
+          "implied": 13.468,
+          "labelValidation": "match"
         }
       },
       "estimate": {
@@ -229628,14 +229122,14 @@
       "credits": [],
       "creditsListed": [],
       "creditApplied": false,
-      "validation": "time_of_use",
-      "labelValidation": "time_of_use",
+      "validation": "match",
+      "labelValidation": "match",
       "labelMatch": "current",
       "disputed": false,
       "dispute": null,
       "priceCorrection": null,
       "listingAdvertised1000": 13.7,
-      "priceChecked": false,
+      "priceChecked": true,
       "labelAdvertised1000": 13.7,
       "labelFailure": null,
       "inferredTdu": false,
@@ -229646,22 +229140,22 @@
       "enrollUrl": "https://signup.chariotenergy.com//Home/index?ProductCode=RNR12003362&Promo=GqAtunAVIGY=",
       "feesCredits": "",
       "bills": {
-        "500": null,
-        "600": null,
-        "700": null,
-        "800": null,
-        "900": null,
-        "1000": null,
-        "1100": null,
-        "1200": null,
-        "1300": null,
-        "1400": null,
-        "1500": null,
-        "1600": null,
-        "1700": null,
-        "1800": null,
-        "1900": null,
-        "2000": null
+        "500": 77.39,
+        "600": 89.37,
+        "700": 101.35,
+        "800": 113.32,
+        "900": 125.3,
+        "1000": 137.28,
+        "1100": 149.25,
+        "1200": 161.23,
+        "1300": 173.2,
+        "1400": 185.18,
+        "1500": 197.16,
+        "1600": 209.13,
+        "1700": 221.11,
+        "1800": 233.09,
+        "1900": 245.06,
+        "2000": 257.04
       },
       "standard": {
         "schema_version": 1,
@@ -229760,49 +229254,38 @@
           }
         }
       },
-      "deepStatus": "unverified",
-      "deepVerified": false,
-      "deepReasons": [
-        {
-          "code": "time_of_use",
-          "label": "Time-of-use rates (no single rate)",
-          "detail": "The label is time-of-use, so no single energy rate describes the bill."
-        }
-      ],
+      "deepStatus": "verified",
+      "deepVerified": true,
+      "deepReasons": [],
       "deepValidation": {
-        "status": "unverified",
-        "reasons": [
-          {
-            "code": "time_of_use",
-            "detail": "The label is time-of-use, so no single energy rate describes the bill."
-          }
-        ],
+        "status": "verified",
+        "reasons": [],
         "averages": [
           {
             "usageKwh": 500,
             "stated": 15.5,
-            "computedNoCredit": null,
-            "computedWithCredit": null,
-            "diff": null,
-            "pass": null,
+            "computedNoCredit": 15.479,
+            "computedWithCredit": 15.479,
+            "diff": 0.021,
+            "pass": true,
             "usedCredit": false
           },
           {
             "usageKwh": 1000,
             "stated": 13.7,
-            "computedNoCredit": null,
-            "computedWithCredit": null,
-            "diff": null,
-            "pass": null,
+            "computedNoCredit": 13.728,
+            "computedWithCredit": 13.728,
+            "diff": 0.028,
+            "pass": true,
             "usedCredit": false
           },
           {
             "usageKwh": 2000,
             "stated": 12.9,
-            "computedNoCredit": null,
-            "computedWithCredit": null,
-            "diff": null,
-            "pass": null,
+            "computedNoCredit": 12.852,
+            "computedWithCredit": 12.852,
+            "diff": 0.048,
+            "pass": true,
             "usedCredit": false
           }
         ],
@@ -229819,8 +229302,8 @@
         },
         "advertised": {
           "price": 13.7,
-          "implied": null,
-          "labelValidation": "time_of_use"
+          "implied": 13.7275,
+          "labelValidation": "match"
         }
       },
       "estimate": {
@@ -238815,20 +238298,10 @@
   "usageSource": "EIA Texas average month shape (August about 1.8× April); Texas Electricity Examiner home-size table (Dec 2026); 0.63 kWh per sq ft per month. Estimate only.",
   "validationReport": {
     "total": 879,
-    "verified": 817,
+    "verified": 864,
     "allIn": 10,
-    "failed": 52,
+    "failed": 5,
     "reasons": [
-      {
-        "code": "time_of_use",
-        "label": "Time-of-use rates (no single rate)",
-        "count": 41
-      },
-      {
-        "code": "tiered",
-        "label": "Rate changes with usage tiers",
-        "count": 6
-      },
       {
         "code": "no_energy",
         "label": "No energy rate found",
@@ -238845,10 +238318,10 @@
       }
     },
     "averages": {
-      "checked": 2526,
-      "matchedAt500": 827,
-      "matchedAt1000": 827,
-      "matchedAt2000": 827,
+      "checked": 2604,
+      "matchedAt500": 868,
+      "matchedAt1000": 868,
+      "matchedAt2000": 868,
       "toleranceCents": 1,
       "dateCurrentDays": 30
     }
