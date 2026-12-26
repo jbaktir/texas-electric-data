@@ -12,8 +12,8 @@
     "fixedVerified": 808,
     "allIn": 5,
     "mismatch": 0,
-    "timeOfUse": 0,
-    "tiered": 0,
+    "timeOfUse": 41,
+    "tiered": 6,
     "noEnergy": 3,
     "stale": 10,
     "ambiguous": 0,
@@ -52761,7 +52761,7 @@
       "priceChecked": false,
       "labelAdvertised1000": 19.8,
       "labelFailure": {
-        "reason": "The socket connection was closed unexpectedly. For more information, pass `verbose: true` in the second argument to fetch()",
+        "reason": "label host unreachable: pronto-gridlink.smartgridcis.net",
         "url": "https://pronto-gridlink.smartgridcis.net/Documents/Download.aspx?ProductDocumentID=925"
       },
       "inferredTdu": false,
@@ -52889,7 +52889,7 @@
         {
           "code": "label_refresh_failed",
           "label": "Fact sheet refresh failed; older label kept",
-          "detail": "The last refresh failed: The socket connection was closed unexpectedly. For more information, pass `verbose: true` in the second argument to fetch()"
+          "detail": "The last refresh failed: label host unreachable: pronto-gridlink.smartgridcis.net"
         }
       ],
       "deepValidation": {
@@ -52897,7 +52897,7 @@
         "reasons": [
           {
             "code": "label_refresh_failed",
-            "detail": "The last refresh failed: The socket connection was closed unexpectedly. For more information, pass `verbose: true` in the second argument to fetch()"
+            "detail": "The last refresh failed: label host unreachable: pronto-gridlink.smartgridcis.net"
           }
         ],
         "averages": [],
@@ -52905,7 +52905,7 @@
           "method": "unavailable",
           "status": "unavailable",
           "mismatchedFields": [],
-          "detail": "The last refresh failed: The socket connection was closed unexpectedly. For more information, pass `verbose: true` in the second argument to fetch()"
+          "detail": "The last refresh failed: label host unreachable: pronto-gridlink.smartgridcis.net"
         },
         "date": {
           "labelDate": "2026-11-16",
@@ -59911,7 +59911,7 @@
       "priceChecked": false,
       "labelAdvertised1000": 18.8,
       "labelFailure": {
-        "reason": "The socket connection was closed unexpectedly. For more information, pass `verbose: true` in the second argument to fetch()",
+        "reason": "label host unreachable: pronto-gridlink.smartgridcis.net",
         "url": "https://pronto-gridlink.smartgridcis.net/Documents/Download.aspx?ProductDocumentID=777"
       },
       "inferredTdu": false,
@@ -60039,7 +60039,7 @@
         {
           "code": "label_refresh_failed",
           "label": "Fact sheet refresh failed; older label kept",
-          "detail": "The last refresh failed: The socket connection was closed unexpectedly. For more information, pass `verbose: true` in the second argument to fetch()"
+          "detail": "The last refresh failed: label host unreachable: pronto-gridlink.smartgridcis.net"
         }
       ],
       "deepValidation": {
@@ -60047,7 +60047,7 @@
         "reasons": [
           {
             "code": "label_refresh_failed",
-            "detail": "The last refresh failed: The socket connection was closed unexpectedly. For more information, pass `verbose: true` in the second argument to fetch()"
+            "detail": "The last refresh failed: label host unreachable: pronto-gridlink.smartgridcis.net"
           }
         ],
         "averages": [],
@@ -60055,7 +60055,7 @@
           "method": "unavailable",
           "status": "unavailable",
           "mismatchedFields": [],
-          "detail": "The last refresh failed: The socket connection was closed unexpectedly. For more information, pass `verbose: true` in the second argument to fetch()"
+          "detail": "The last refresh failed: label host unreachable: pronto-gridlink.smartgridcis.net"
         },
         "date": {
           "labelDate": "2026-11-16",
@@ -91486,7 +91486,7 @@
       "priceChecked": false,
       "labelAdvertised1000": 16,
       "labelFailure": {
-        "reason": "The socket connection was closed unexpectedly. For more information, pass `verbose: true` in the second argument to fetch()",
+        "reason": "label host unreachable: pronto-gridlink.smartgridcis.net",
         "url": "https://pronto-gridlink.smartgridcis.net/Documents/Download.aspx?ProductDocumentID=830"
       },
       "inferredTdu": false,
@@ -91614,7 +91614,7 @@
         {
           "code": "label_refresh_failed",
           "label": "Fact sheet refresh failed; older label kept",
-          "detail": "The last refresh failed: The socket connection was closed unexpectedly. For more information, pass `verbose: true` in the second argument to fetch()"
+          "detail": "The last refresh failed: label host unreachable: pronto-gridlink.smartgridcis.net"
         }
       ],
       "deepValidation": {
@@ -91622,7 +91622,7 @@
         "reasons": [
           {
             "code": "label_refresh_failed",
-            "detail": "The last refresh failed: The socket connection was closed unexpectedly. For more information, pass `verbose: true` in the second argument to fetch()"
+            "detail": "The last refresh failed: label host unreachable: pronto-gridlink.smartgridcis.net"
           }
         ],
         "averages": [],
@@ -91630,7 +91630,7 @@
           "method": "unavailable",
           "status": "unavailable",
           "mismatchedFields": [],
-          "detail": "The last refresh failed: The socket connection was closed unexpectedly. For more information, pass `verbose: true` in the second argument to fetch()"
+          "detail": "The last refresh failed: label host unreachable: pronto-gridlink.smartgridcis.net"
         },
         "date": {
           "labelDate": "2026-10-29",
@@ -105644,7 +105644,7 @@
       "priceChecked": false,
       "labelAdvertised1000": 16.4,
       "labelFailure": {
-        "reason": "The socket connection was closed unexpectedly. For more information, pass `verbose: true` in the second argument to fetch()",
+        "reason": "label host unreachable: pronto-gridlink.smartgridcis.net",
         "url": "https://pronto-gridlink.smartgridcis.net/Documents/Download.aspx?ProductDocumentID=1188"
       },
       "inferredTdu": false,
@@ -105766,7 +105766,7 @@
         {
           "code": "label_refresh_failed",
           "label": "Fact sheet refresh failed; older label kept",
-          "detail": "The last refresh failed: The socket connection was closed unexpectedly. For more information, pass `verbose: true` in the second argument to fetch()"
+          "detail": "The last refresh failed: label host unreachable: pronto-gridlink.smartgridcis.net"
         }
       ],
       "deepValidation": {
@@ -105774,7 +105774,7 @@
         "reasons": [
           {
             "code": "label_refresh_failed",
-            "detail": "The last refresh failed: The socket connection was closed unexpectedly. For more information, pass `verbose: true` in the second argument to fetch()"
+            "detail": "The last refresh failed: label host unreachable: pronto-gridlink.smartgridcis.net"
           }
         ],
         "averages": [],
@@ -105782,7 +105782,7 @@
           "method": "unavailable",
           "status": "unavailable",
           "mismatchedFields": [],
-          "detail": "The last refresh failed: The socket connection was closed unexpectedly. For more information, pass `verbose: true` in the second argument to fetch()"
+          "detail": "The last refresh failed: label host unreachable: pronto-gridlink.smartgridcis.net"
         },
         "date": {
           "labelDate": "2026-10-01",
@@ -110918,7 +110918,7 @@
       "priceChecked": false,
       "labelAdvertised1000": 15.9,
       "labelFailure": {
-        "reason": "The socket connection was closed unexpectedly. For more information, pass `verbose: true` in the second argument to fetch()",
+        "reason": "label host unreachable: pronto-gridlink.smartgridcis.net",
         "url": "https://pronto-gridlink.smartgridcis.net/Documents/Download.aspx?ProductDocumentID=832"
       },
       "inferredTdu": false,
@@ -111046,7 +111046,7 @@
         {
           "code": "label_refresh_failed",
           "label": "Fact sheet refresh failed; older label kept",
-          "detail": "The last refresh failed: The socket connection was closed unexpectedly. For more information, pass `verbose: true` in the second argument to fetch()"
+          "detail": "The last refresh failed: label host unreachable: pronto-gridlink.smartgridcis.net"
         }
       ],
       "deepValidation": {
@@ -111054,7 +111054,7 @@
         "reasons": [
           {
             "code": "label_refresh_failed",
-            "detail": "The last refresh failed: The socket connection was closed unexpectedly. For more information, pass `verbose: true` in the second argument to fetch()"
+            "detail": "The last refresh failed: label host unreachable: pronto-gridlink.smartgridcis.net"
           }
         ],
         "averages": [],
@@ -111062,7 +111062,7 @@
           "method": "unavailable",
           "status": "unavailable",
           "mismatchedFields": [],
-          "detail": "The last refresh failed: The socket connection was closed unexpectedly. For more information, pass `verbose: true` in the second argument to fetch()"
+          "detail": "The last refresh failed: label host unreachable: pronto-gridlink.smartgridcis.net"
         },
         "date": {
           "labelDate": "2026-10-29",
@@ -112224,7 +112224,7 @@
       "priceChecked": false,
       "labelAdvertised1000": 16.4,
       "labelFailure": {
-        "reason": "The socket connection was closed unexpectedly. For more information, pass `verbose: true` in the second argument to fetch()",
+        "reason": "label host unreachable: pronto-gridlink.smartgridcis.net",
         "url": "https://pronto-gridlink.smartgridcis.net/Documents/Download.aspx?ProductDocumentID=1186"
       },
       "inferredTdu": false,
@@ -112346,7 +112346,7 @@
         {
           "code": "label_refresh_failed",
           "label": "Fact sheet refresh failed; older label kept",
-          "detail": "The last refresh failed: The socket connection was closed unexpectedly. For more information, pass `verbose: true` in the second argument to fetch()"
+          "detail": "The last refresh failed: label host unreachable: pronto-gridlink.smartgridcis.net"
         }
       ],
       "deepValidation": {
@@ -112354,7 +112354,7 @@
         "reasons": [
           {
             "code": "label_refresh_failed",
-            "detail": "The last refresh failed: The socket connection was closed unexpectedly. For more information, pass `verbose: true` in the second argument to fetch()"
+            "detail": "The last refresh failed: label host unreachable: pronto-gridlink.smartgridcis.net"
           }
         ],
         "averages": [],
@@ -112362,7 +112362,7 @@
           "method": "unavailable",
           "status": "unavailable",
           "mismatchedFields": [],
-          "detail": "The last refresh failed: The socket connection was closed unexpectedly. For more information, pass `verbose: true` in the second argument to fetch()"
+          "detail": "The last refresh failed: label host unreachable: pronto-gridlink.smartgridcis.net"
         },
         "date": {
           "labelDate": "2026-10-01",
