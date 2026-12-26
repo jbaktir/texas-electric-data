@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "maxDays": 14,
-  "updatedAt": "2026-12-26T03:53:49.727Z",
+  "updatedAt": "2026-12-26T06:33:22.731Z",
   "alertCount": 0,
   "lastAlert": null,
   "days": [
@@ -252,6 +252,89 @@
         "differenceUsd": -0.66,
         "beatsTodayBest": false,
         "line": "Must switch: Joe must be on a new plan from Mar 16, 2027. Plan: True Value 12 — TRUE POWER. Rate: 4.67¢/kWh. Exit fee: $300.00. First 12 months: $1,718.23. Difference: $0.66 less than today's best plan started now over 12 months. Today's best plan started now: True Value 12 — TRUE POWER, rate 4.67¢/kWh, first 12 months $1,718.89. The daily alert fires when the Mar 16 plan's rate drops below 4.67¢/kWh."
+      }
+    },
+    {
+      "date": "2026-12-26",
+      "snapshot": "2026-12-26T003216",
+      "labelsAsOfLabel": "Dec 24, 2026 · 12:15 PM CT",
+      "recordedAt": "2026-12-26T06:33:22.731Z",
+      "alert": false,
+      "alertKind": null,
+      "alertLine": "No verified plan clears the $25.00 early-exit gate at a start date Joe can sign, and no verified Mar 16 must-switch plan beats today's best rate.",
+      "startDates": [
+        {
+          "id": "today",
+          "label": "Starts today",
+          "startDate": "2026-12-26",
+          "startDateLabel": "Dec 26, 2026",
+          "stayTotalToEndUsd": 140.62,
+          "bestPlanKey": "6b1dda87c9c9",
+          "bestRep": "TRUE POWER",
+          "bestName": "True Value 12",
+          "bestTotalToEndUsd": 159.75,
+          "differenceUsd": -19.13,
+          "clearsGate": false,
+          "gapToGateUsd": 44.13,
+          "gatePossible": true,
+          "gateRateCentsPerKwh": 1.3448,
+          "clearPlanCount": 0,
+          "line": "Starts Dec 26, 2026: Plan: True Value 12 — TRUE POWER. Rate: 4.67¢/kWh. Exit fee: $300.00. First 12 months: $1,718.80. Difference: $19.13 more than staying to Mar 16, 2027. Cost to term end: $159.75. Staying costs $140.62 to Mar 16, 2027; the $25.00 gate is $44.13 away. The gate needs an energy rate of 1.34¢/kWh or lower at this start date, computed for Dec 26, 2026."
+        },
+        {
+          "id": "shop-window",
+          "label": "Starts in shop window",
+          "startDate": "2027-01-30",
+          "startDateLabel": "Jan 30, 2027",
+          "stayTotalToEndUsd": 93.49,
+          "bestPlanKey": "6b1dda87c9c9",
+          "bestRep": "TRUE POWER",
+          "bestName": "True Value 12",
+          "bestTotalToEndUsd": 108.05,
+          "differenceUsd": -14.56,
+          "clearsGate": false,
+          "gapToGateUsd": 39.56,
+          "gatePossible": true,
+          "gateRateCentsPerKwh": 0.3261,
+          "clearPlanCount": 0,
+          "line": "Starts Jan 30, 2027: Plan: True Value 12 — TRUE POWER. Rate: 4.67¢/kWh. Exit fee: $300.00. First 12 months: $1,718.23. Difference: $14.56 more than staying to Mar 16, 2027. Cost to term end: $108.05. Staying costs $93.49 to Mar 16, 2027; the $25.00 gate is $39.56 away. The gate needs an energy rate of 0.33¢/kWh or lower at this start date, computed for Jan 30, 2027."
+        },
+        {
+          "id": "shop-window-target",
+          "label": "Starts at shop window target",
+          "startDate": "2027-02-20",
+          "startDateLabel": "Feb 20, 2027",
+          "stayTotalToEndUsd": 47.62,
+          "bestPlanKey": "6b1dda87c9c9",
+          "bestRep": "TRUE POWER",
+          "bestName": "True Value 12",
+          "bestTotalToEndUsd": 54.91,
+          "differenceUsd": -7.29,
+          "clearsGate": false,
+          "gapToGateUsd": 32.29,
+          "gatePossible": false,
+          "gateRateCentsPerKwh": null,
+          "clearPlanCount": 0,
+          "line": "Starts Feb 20, 2027: Plan: True Value 12 — TRUE POWER. Rate: 4.67¢/kWh. Exit fee: $300.00. First 12 months: $1,716.48. Difference: $7.29 more than staying to Mar 16, 2027. Cost to term end: $54.91. Staying costs $47.62 to Mar 16, 2027; the $25.00 gate is $32.29 away. The $25.00 gate is impossible at this start date: even a 0.00¢/kWh energy rate cannot save $25.00 before Mar 16, 2027, computed for Feb 20, 2027."
+        }
+      ],
+      "mustSwitch": {
+        "startDate": "2027-03-16",
+        "startDateLabel": "Mar 16, 2027",
+        "planKey": "6b1dda87c9c9",
+        "rep": "TRUE POWER",
+        "name": "True Value 12",
+        "energyCentsPerKwh": 4.67,
+        "exitFeeDisplay": "$300.00",
+        "totalFirst12MonthsUsd": 1718.23,
+        "todayBestPlanKey": "6b1dda87c9c9",
+        "todayBestRep": "TRUE POWER",
+        "todayBestName": "True Value 12",
+        "todayBestEnergyCentsPerKwh": 4.67,
+        "todayBestTotalFirst12MonthsUsd": 1718.8,
+        "differenceUsd": -0.57,
+        "beatsTodayBest": false,
+        "line": "Must switch: Joe must be on a new plan from Mar 16, 2027. Plan: True Value 12 — TRUE POWER. Rate: 4.67¢/kWh. Exit fee: $300.00. First 12 months: $1,718.23. Difference: $0.57 less than today's best plan started now over 12 months. Today's best plan started now: True Value 12 — TRUE POWER, rate 4.67¢/kWh, first 12 months $1,718.80. The daily alert fires when the Mar 16 plan's rate drops below 4.67¢/kWh."
       }
     }
   ]
